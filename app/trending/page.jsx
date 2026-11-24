@@ -46,7 +46,19 @@ function stage(a, spentUsd = 0) {
   // Parked for one of two reasons, and they need different things from a
   // person, so say which.
   const atCeiling = spentUsd + TREND_PASS_ESTIMATE_USD > TREND_COST_CAP_USD;
-  if (a.status === "idea") return { label: "Parked", chip: "chip-monetise", note: atCeiling ? "Hit the 40p ceiling" : "No readable sources yet" };
+  // Read from the article itself: a passed piece with no picture was parked
+  // by the picture desk, which the old two-way label called "no readable
+  // sources" (Poundland and Co-op Live, Nov 2026, both QA-passed).
+  if (a.status === "idea") {
+    const why = !a.body
+      ? "No readable sources"
+      : a.qaPassed && !a.imageUrl
+        ? "No picture passed the gate"
+        : atCeiling
+          ? "Held by QA at the 40p ceiling"
+          : "Held by QA";
+    return { label: "Parked", chip: "chip-monetise", note: why };
+  }
   if (a.status === "drafting") return { label: a.body ? "Repairing" : "Writing", chip: "chip-content", note: null };
   if (!a.qaPassed) return { label: "Held by QA", chip: "chip-monetise", note: atCeiling ? "At the ceiling · Preview to fix" : "Preview shows why" };
   if (!a.imageUrl) return { label: "Needs a picture", chip: "chip-monetise", note: null };
