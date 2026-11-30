@@ -264,7 +264,27 @@ async function expandPerTitle(env, path) {
   }
 }
 
+/**
+ * How long one step may hold the loop, and how long the whole sweep may take.
+ *
+ * Thursday 26 November: six titles sent between 09:17 and 09:19 and the other
+ * four were never attempted. Nothing errored and nothing was logged, because a
+ * fetch with no timeout cannot fail, it can only wait. One title's request hung,
+ * the sequential loop stopped behind it, and the worker was eventually killed
+ * with three titles still unplanned-for and no record that they existed.
+ *
+ * 150s per step is comfortably past Cloudflare's own ~100s patience, so a
+ * LONG_RUNNING route still gets its usual 524 and carries on working at the
+ * app end. What it stops is waiting for ever on a request that will never
+ * answer. 12 minutes for the sweep leaves room inside the worker's lifetime to
+ * report, which is the part that was missing: a step we never reached is now
+ * named rather than silently absent.
+ */
+const STEP_TIMEOUT_MS = 150_000;
+const SWEEP_BUDGET_MS = 12 * 60_000;
+
 async function runAll(env, now = new Date(), steps = null) {
+  const startedAt = Date.now();
   const planned = steps || [...STEPS, ...scheduledExtras(now)];
 
   const plan = [];
@@ -279,16 +299,31 @@ async function runAll(env, now = new Date(), steps = null) {
   }
 
   const results = [];
-  for (const path of plan) {
+  for (const [i, path] of plan.entries()) {
+    // Out of time. Say which steps never ran rather than letting the worker be
+    // killed with them unmentioned, which is exactly how four newsletters went
+    // missing on 26 November.
+    if (Date.now() - startedAt > SWEEP_BUDGET_MS) {
+      for (const skipped of plan.slice(i)) {
+        results.push({ path: skipped, error: "not reached: the sweep ran out of time" });
+      }
+      break;
+    }
     try {
       const res = await fetch(baseUrl(env) + path, {
         headers: { Authorization: `Bearer ${env.CRON_SECRET}` },
+        // Without this a hung request stalls every step behind it.
+        signal: AbortSignal.timeout(STEP_TIMEOUT_MS),
       });
       results.push({ path, status: res.status, body: (await res.text()).slice(0, 300) });
     } catch (e) {
       // One bad step must not take the rest down with it: a LinkedIn outage
       // should never be the reason an article failed to publish.
-      results.push({ path, error: String(e).slice(0, 200) });
+      const timedOut = e?.name === "TimeoutError" || e?.name === "AbortError";
+      results.push({
+        path,
+        error: timedOut ? `no answer in ${STEP_TIMEOUT_MS / 1000}s, moved on` : String(e).slice(0, 200),
+      });
     }
   }
 
