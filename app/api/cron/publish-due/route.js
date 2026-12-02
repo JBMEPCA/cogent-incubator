@@ -279,6 +279,17 @@ export async function GET(request) {
         ...(suppliers.error || suppliers.about?.length || suppliers.created?.length ? { suppliers } : {}),
       };
     } catch (e) {
+      // A picture whose host refuses our server can never be uploaded, and
+      // retrying it every half hour changes nothing: two Senior Lifestyle
+      // pieces failed 120 times from 20 Oct to 2 Dec 2026 on a stockland.com.au
+      // image that answers 403 to Vercel. The picture is dropped instead, so
+      // the Designer finds one it can fetch and the piece publishes after it.
+      if (/^image fetch (4\d\d|5\d\d)/.test(e.message || "")) {
+        await db.article
+          .update({ where: { id: article.id }, data: { imageUrl: null, imageAlt: null, imageCredit: null, imageSource: null } })
+          .catch(() => null);
+        return { id: article.id, title: article.title.slice(0, 60), deferred: `${e.message}: picture dropped, the Designer will find another` };
+      }
       return { title: article.title, error: e.message };
     }
   };
