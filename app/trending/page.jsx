@@ -129,6 +129,7 @@ function TrendingSummary({ s, hrefForRange }) {
       <p className="micro" style={{ margin: "12px 0 0", opacity: 0.85 }}>
         Clicks and impressions: Google Search Console, all versions of each site. Google reports a day or more behind.
         {s.unmatched ? ` ${s.unmatched} live trending article${s.unmatched === 1 ? " has" : "s have"} no search data in this period yet.` : ""}
+        {s.failedTitles ? ` ⚠ Search Console did not answer for ${s.failedTitles} title${s.failedTitles === 1 ? "" : "s"}, so the totals are short.` : ""}
       </p>
     </section>
   );
@@ -155,11 +156,14 @@ export default async function TrendingPage({ searchParams }) {
       orderBy: [{ lastSeenAt: "desc" }],
       take: 200,
     }),
+    // Every commissioned trend, not the newest 150: the summary is "all time",
+    // and with 35 parked pieces in the newest 150 the oldest live articles
+    // (October's, which carry most of the clicks) fell off the end. On 2 Dec
+    // 2026 the tab showed 115 posts and 58 clicks for 220 live articles.
     prisma.trendingTopic.findMany({
       where: { status: "commissioned" },
       include: { site: true },
       orderBy: { commissionedAt: "desc" },
-      take: 150,
     }),
     prisma.trendingTopic.findFirst({ orderBy: { lastSeenAt: "desc" }, select: { lastSeenAt: true } }),
     prisma.trendingTopic.count({ where: { lastSeenAt: { gte: since }, status: "irrelevant" } }),
@@ -186,10 +190,11 @@ export default async function TrendingPage({ searchParams }) {
   // table, which is about how it is doing rather than where it has got to.
   const isLive = (t) => articleById.get(t.articleId)?.status === "published";
   const inProgress = commissioned.filter((t) => !isLive(t));
-  const live = commissioned
+  const liveAll = commissioned
     .filter(isLive)
-    .sort((x, y) => new Date(articleById.get(y.articleId).publishedAt) - new Date(articleById.get(x.articleId).publishedAt))
-    .slice(0, 150);
+    .sort((x, y) => new Date(articleById.get(y.articleId).publishedAt) - new Date(articleById.get(x.articleId).publishedAt));
+  // The Live articles table shows the newest 150; the summary counts them all.
+  const live = liveAll.slice(0, 150);
   const perf = live.length
     ? await livePerformance(
         live.map((t) => {
@@ -205,7 +210,7 @@ export default async function TrendingPage({ searchParams }) {
   const rangeStart = rangeDays ? new Date(Date.now() - rangeDays * 864e5) : null;
   const slugOf = (x) => String(x || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   const search = await trendingSearchTotals(
-    live.map((t) => {
+    liveAll.map((t) => {
       const a = articleById.get(t.articleId);
       return { siteId: t.siteId, link: perf.get(t.articleId)?.link || null, slugs: [slugOf(t.term), slugOf(a?.title)] };
     }),
@@ -224,7 +229,8 @@ export default async function TrendingPage({ searchParams }) {
     impressions: search.impressions,
     unmatched: Math.max(0, search.total - search.matched),
     cost: periodSpend._sum.costUsd || 0,
-    posts: live.filter((t) => !rangeStart || new Date(articleById.get(t.articleId).publishedAt) >= rangeStart).length,
+    posts: liveAll.filter((t) => !rangeStart || new Date(articleById.get(t.articleId).publishedAt) >= rangeStart).length,
+    failedTitles: search.failed || 0,
   };
   // Rising Articles as shown, and where each of its articles came from.
   const risingShown = rankRising(rising, params.rsort);
