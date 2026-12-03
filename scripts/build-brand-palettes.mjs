@@ -28,6 +28,13 @@ const TITLES = {
   "senior-lifestyle-business": "senior-lifestyle-business-website",
   "dental-business-news": "dental-business-news-website",
   "smart-farming-news": "smart-farming-news-website",
+  // The 17 Nov wave. Left out until 3 Dec 2026, so their newsletters fell back
+  // to Smart SME's blue under their own mastheads.
+  "data-centre-today": "data-centre-today-website",
+  "fm-weekly": "fm-weekly-website",
+  "retail-business-magazine": "retail-business-magazine-website",
+  "stadium-arena-business": "stadium-arena-business-website",
+  "travel-business-news": "travel-business-news-website",
 };
 
 const entries = [];
