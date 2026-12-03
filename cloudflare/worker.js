@@ -121,6 +121,17 @@ function scheduledExtras(now) {
   // the 06:00-19:00 UTC trigger window.
   if (hour === 14 && weekday === "Mon") extra.push("/api/cron/briefing");
 
+  // The catch-up pass, two hours after each send.
+  //
+  // Asked for by JB on 3 December, after a Thursday where six of ten titles
+  // went unsent and nobody knew until he looked. It needs no new logic: both
+  // routes already refuse any audience that has had its issue, so running them
+  // again sends only what is genuinely missing and reports the rest as skipped.
+  // That makes a missed issue self-healing within two hours instead of waiting
+  // for somebody to count the campaigns.
+  if (hour === 11 && weekday === "Thu") extra.push("/api/cron/newsletter?catchup=1");
+  if (hour === 16 && weekday === "Mon") extra.push("/api/cron/briefing?catchup=1");
+
   // One Instagram post a day at midday UK, for titles that have switched it on
   // (lib/instagram.js). The route skips every title that has not.
   if (hour === 12) extra.push("/api/cron/post-instagram");
@@ -258,7 +269,8 @@ async function expandPerTitle(env, path) {
     if (!res.ok) return [path];
     const { due } = await res.json();
     if (!Array.isArray(due) || !due.length) return [path];
-    return due.map((slug) => `${base}?site=${encodeURIComponent(slug)}`);
+    const catchup = path.includes("catchup=1") ? "&catchup=1" : "";
+    return due.map((slug) => `${base}?site=${encodeURIComponent(slug)}${catchup}`);
   } catch {
     return [path];
   }
@@ -281,7 +293,24 @@ async function expandPerTitle(env, path) {
  * named rather than silently absent.
  */
 const STEP_TIMEOUT_MS = 150_000;
-const SWEEP_BUDGET_MS = 12 * 60_000;
+// 12 minutes was too tight and it cost six newsletters on 3 December. The
+// sweep spent 9.9 of those minutes on the twelve steps that run before the
+// newsletter (the backlink sweep alone took 140s, the researcher 72s), the
+// fourth title finished 12.1 minutes in, and the budget cut the remaining six
+// off mid-queue. A budget is meant to be a backstop for a sweep that has gone
+// wrong, not something that fires on an ordinary Thursday.
+const SWEEP_BUDGET_MS = 25 * 60_000;
+
+// The steps that cannot simply run late. A newsletter happens twice a week,
+// goes to 60,000 people and cannot be retried automatically; everything else
+// in the sweep can wait an hour without anyone noticing. Ordering the plan so
+// these go first is the real fix: the budget and the per-step timeout only
+// decide how a bad sweep ends, this decides what survives one.
+const FIRST = ["/api/cron/newsletter", "/api/cron/briefing"];
+const criticalFirst = (plan) => [
+  ...plan.filter((p) => FIRST.some((f) => p.startsWith(f))),
+  ...plan.filter((p) => !FIRST.some((f) => p.startsWith(f))),
+];
 
 async function runAll(env, now = new Date(), steps = null) {
   const startedAt = Date.now();
@@ -291,20 +320,21 @@ async function runAll(env, now = new Date(), steps = null) {
   for (const path of planned) {
     if (path.startsWith("/api/cron/subscriber-drip?mode=import")) {
       plan.push(...(await expandDrip(env, path)));
-    } else if (path === "/api/cron/newsletter" || path === "/api/cron/briefing") {
+    } else if (FIRST.some((f) => path.startsWith(f))) {
       plan.push(...(await expandPerTitle(env, path)));
     } else {
       plan.push(path);
     }
   }
 
+  const ordered = criticalFirst(plan);
   const results = [];
-  for (const [i, path] of plan.entries()) {
+  for (const [i, path] of ordered.entries()) {
     // Out of time. Say which steps never ran rather than letting the worker be
     // killed with them unmentioned, which is exactly how four newsletters went
     // missing on 26 November.
     if (Date.now() - startedAt > SWEEP_BUDGET_MS) {
-      for (const skipped of plan.slice(i)) {
+      for (const skipped of ordered.slice(i)) {
         results.push({ path: skipped, error: "not reached: the sweep ran out of time" });
       }
       break;

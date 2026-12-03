@@ -42,6 +42,11 @@ export async function GET(request) {
   const health = Boolean(url.searchParams.get("health"));
   const dryRun = Boolean(url.searchParams.get("dry"));
   const only = url.searchParams.get("site");
+  // The catch-up pass, two hours after the scheduled send. It does nothing
+  // different: the guard below refuses any audience that already has its
+  // issue. It exists so a title the sweep never reached still goes out, and so
+  // that rescue is recorded rather than looking like an ordinary run.
+  const catchup = Boolean(url.searchParams.get("catchup"));
 
   // Deliberately cheap: no Mailchimp call, no story selection, just which
   // titles have a newsletter at all. The real gates (deliverability, the
@@ -57,8 +62,7 @@ export async function GET(request) {
   }
 
   try {
-    return Response.json(
-      await forEachSite(async ({ site, creds }) => {
+    const out = await forEachSite(async ({ site, creds }) => {
         if (only && site.slug !== only) return { skipped: "not selected" };
         if (!isNewsletterConfigured(creds.mailchimp)) return { skipped: "newsletter not configured" };
         // The title's OWN masthead, and no fallback to another title's, ever.
@@ -87,8 +91,15 @@ export async function GET(request) {
         }
         const result = await runNewsletter(site, { creds, dryRun, logoBase64: logo ? logo.toString("base64") : null });
         return { masthead, ...result };
-      })
-    );
+      });
+    // A rescue is the interesting case and it used to be invisible: on
+    // 3 December six issues were missing for five hours and the only sign was
+    // a human counting campaigns.
+    const rescued = (out.results || []).filter((r) => r.ok && !r.skipped && !r.error).map((r) => r.site);
+    if (catchup && rescued.length) {
+      console.error(`newsletter catch-up: rescued ${rescued.length} issue(s) the sweep never sent: ${rescued.join(", ")}`);
+    }
+    return Response.json({ ...out, catchup, rescued });
   } catch (e) {
     return Response.json({ error: e.message }, { status: 500 });
   }

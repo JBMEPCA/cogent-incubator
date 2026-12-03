@@ -25,6 +25,11 @@ export async function GET(request) {
   const url = new URL(request.url);
   const dryRun = Boolean(url.searchParams.get("dry"));
   const only = url.searchParams.get("site");
+  // The catch-up pass, two hours after the scheduled send. It does nothing
+  // different: the guard below refuses any audience that already has its
+  // issue. It exists so a title the sweep never reached still goes out, and so
+  // that rescue is recorded rather than looking like an ordinary run.
+  const catchup = Boolean(url.searchParams.get("catchup"));
 
   // Same cheap listing as the Thursday route. Monday has not lost a title yet,
   // but it is the same ten titles through the same 300s limit, so it is the
@@ -43,13 +48,19 @@ export async function GET(request) {
     .filter((s) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s));
 
   try {
-    return Response.json(
-      await forEachSite(async ({ site, creds }) => {
+    const out = await forEachSite(async ({ site, creds }) => {
         if (only && site.slug !== only) return { skipped: "not selected" };
         if (!isNewsletterConfigured(creds.mailchimp)) return { skipped: "newsletter not configured" };
         return runBriefing(site, { creds, dryRun, testEmails: testEmails.length ? testEmails : null });
-      })
-    );
+      });
+    // A rescue is the interesting case and it used to be invisible: on
+    // 3 December six issues were missing for five hours and the only sign was
+    // a human counting campaigns.
+    const rescued = (out.results || []).filter((r) => r.ok && !r.skipped && !r.error).map((r) => r.site);
+    if (catchup && rescued.length) {
+      console.error(`newsletter catch-up: rescued ${rescued.length} issue(s) the sweep never sent: ${rescued.join(", ")}`);
+    }
+    return Response.json({ ...out, catchup, rescued });
   } catch (e) {
     return Response.json({ error: e.message }, { status: 500 });
   }
