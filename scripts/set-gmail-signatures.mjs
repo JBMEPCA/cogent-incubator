@@ -26,7 +26,17 @@ const TITLES = {
   "jb@golfresortmagazine.com": { slug: "golf-resort-magazine", name: "Golf Resort Magazine", domain: "golfresortmagazine.com", accent: "#15694A", logoHeight: 28 },
   "jb@barberingbusiness.com": { slug: "barbering-business", name: "Barbering Business", domain: "barberingbusiness.com", accent: "#6E2B2B", logoHeight: 22 },
   "jb@airportbusinessmagazine.com": { slug: "airport-business-magazine", name: "Airport Business Magazine", domain: "airportbusinessmagazine.com", accent: "#123B66", logoHeight: 26 },
+  // The 17 Nov 2026 wave. Accents are each child theme's "brand" colour.
+  "jb@datacentretoday.com": { slug: "data-centre-today", name: "Data Centre Today", domain: "datacentretoday.com", accent: "#4338CA", logoHeight: 22 },
+  "jb@fmweekly.com": { slug: "fm-weekly", name: "FM Weekly", domain: "fmweekly.com", accent: "#0A8FA0", logoHeight: 24 },
+  "jb@retailbusinessmagazine.com": { slug: "retail-business-magazine", name: "Retail Business Magazine", domain: "retailbusinessmagazine.com", accent: "#E3262F", logoHeight: 28 },
+  "jb@stadiumarenabusiness.com": { slug: "stadium-arena-business", name: "Stadium and Arena Business", domain: "stadiumarenabusiness.com", accent: "#1F3FBF", logoHeight: 28 },
+  "jb@travelbusinessnews.com": { slug: "travel-business-news", name: "Travel Business News", domain: "travelbusinessnews.com", accent: "#0B5FA8", logoHeight: 26 },
 };
+
+// --only=slug,slug limits the run to those titles' mailboxes, so adding a title
+// does not re-patch every other title's signature.
+const ONLY = (process.argv.find((a) => a.startsWith("--only=")) || "").slice(7).split(",").filter(Boolean);
 
 // ver busts Gmail's image proxy when a mark is redrawn under the same URL
 // (Smart SME option A, 16 Nov 2026).
@@ -53,7 +63,7 @@ const SCOPES = [
 ];
 let failures = 0;
 
-for (const mailbox of Object.keys(TITLES)) {
+for (const mailbox of Object.keys(TITLES).filter((m) => !ONLY.length || ONLY.includes(TITLES[m].slug))) {
   const token = await getGoogleAccessToken(SCOPES, mailbox);
   const list = await fetch("https://gmail.googleapis.com/gmail/v1/users/me/settings/sendAs", {
     headers: { authorization: `Bearer ${token}` },
