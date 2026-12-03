@@ -7,6 +7,7 @@ import {
   getWeeklyTarget,
   importedThisWeek,
   countImportable,
+  reconcileImported,
 } from "@/lib/prospects";
 import { cronGuard, forEachSite } from "@/lib/cron";
 
@@ -42,7 +43,7 @@ export async function GET(request) {
 
   const url = new URL(request.url);
   const mode = url.searchParams.get("mode") ?? "stats";
-  if (!["stats", "verify", "import", "due"].includes(mode)) {
+  if (!["stats", "verify", "import", "due", "reconcile"].includes(mode)) {
     return Response.json({ error: `unknown mode "${mode}"` }, { status: 400 });
   }
 
@@ -81,6 +82,13 @@ export async function GET(request) {
           skipped: "drip needs MAILCHIMP_API_KEY and an audience id",
           stats: await prospectStats(site.id),
         };
+      }
+
+      // The repair, runnable from here because the machine that holds the
+      // script can be blocked by Mailchimp while this route is not. Read-only
+      // unless ?write=1, so it is safe to hit and look at first.
+      if (mode === "reconcile") {
+        return await reconcileImported(site, { mailchimp: creds.mailchimp, write: url.searchParams.get("write") === "1" });
       }
 
       // Retired 10 September 2026, not deleted: a bare call still works if
