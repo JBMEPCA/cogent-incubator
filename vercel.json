@@ -16,6 +16,10 @@
       "schedule": "0 5 * * *"
     },
     {
+      "path": "/api/cron/google-health",
+      "schedule": "20 5 * * *"
+    },
+    {
       "path": "/api/cron/ad-stats",
       "schedule": "15 5 * * *"
     },

@@ -10,7 +10,9 @@ import { after } from "next/server";
 import { periodFrom, DEFAULT_PERIOD, PERIODS } from "@/lib/periods";
 import { pulseForPeriod, legacyComparison } from "@/lib/pulse";
 import { domainRatingsForPanel } from "@/lib/domain-rating";
+import { readGoogleHealth } from "@/lib/google-health";
 import PulsePanel, { ComparePanel } from "./PulsePanel";
+import GoogleHealthPanel from "./GoogleHealthPanel";
 import Scroller from "@/app/components/Scroller";
 import {
   CREDITS_PER_TITLE, cachedLinkedInStats, engagementRate, freshness, linkedInPeriod, statsHook,
@@ -290,6 +292,7 @@ export default async function GroupAnalyticsPage({ searchParams }) {
   } catch {
     dr = null;
   }
+  const googleHealth = await readGoogleHealth();
 
   let data;
   try {
@@ -727,6 +730,7 @@ export default async function GroupAnalyticsPage({ searchParams }) {
 
           {!focus && (
             <section>
+              <GoogleHealthPanel health={googleHealth} names={Object.fromEntries(rows.map((r) => [r.slug || r.site?.slug, r.name || r.site?.name]))} />
               <SectionHead title="Every title" note="most visits first · click a title to filter" />
               <TitleTable rows={rows} totals={totals} pulse={pulse} colours={colours} href={href} windowLabel={windowLabel} />
             </section>
