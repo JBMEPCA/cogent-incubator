@@ -15,6 +15,12 @@ import { Widget, WidgetNote, fmtK } from "./Widget";
 // The 28-day figure adds up daily visitors, so someone who came on two days
 // counts twice; Group analytics' 28-day "users" counts them once, and reads a
 // little lower.
+//
+// The numbers are Cogent Pulse, counted first-party, so they are everyone and
+// not only the third of readers who accept analytics cookies. Average visit
+// length is the exception and still comes from GA4, because Pulse counts a
+// view after three seconds and never times one; it is hidden when GA4 has
+// nothing to say rather than drawn as 0m 0s.
 
 const TABS = [
   { key: "today", label: "Today", days: 1, phrase: "today so far" },
@@ -166,9 +172,11 @@ export default function TrafficCard({ data }) {
             {change >= 0 ? "▲" : "▼"} {Math.abs(change * 100).toFixed(1)}% {key === "today" ? "on yesterday" : "on the period before"}
           </span>
         )}
-        <span className="num dw-muted">
-          {mins}m {secs}s average visit
-        </span>
+        {p.duration > 0 && (
+          <span className="num dw-muted">
+            {mins}m {secs}s average visit
+          </span>
+        )}
         <span className="num dw-muted dw-launch">
           <b>{fmtK(sinceLaunch)}</b> since launch
         </span>
