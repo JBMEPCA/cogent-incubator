@@ -108,7 +108,7 @@ const LINKS = [
   { href: "/", label: "Home", Icon: GridIcon },
   { href: "/engine-hub", label: "Engine", Icon: RoomsIcon, also: ["/costs"] },
   { href: "/analytics", label: "Analytics", Icon: ChartIcon, also: ["/trending", "/lists"] },
-  { href: "/interviews", label: "Editorial", Icon: PressIcon, also: ["/press", "/needs-image"], badge: true },
+  { href: "/interviews", label: "Editorial", Icon: PressIcon, also: ["/press", "/newsletters", "/needs-image"], badge: true },
   { href: "/advertisers", label: "Advertising", Icon: MegaphoneIcon, also: ["/campaigns"], nested: true },
 ];
 

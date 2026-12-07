@@ -1,4 +1,5 @@
 import Header from "@/app/components/Header";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSiteContext } from "@/lib/site";
 import SubTabs, { DISTRIBUTION_TABS } from "@/app/components/SubTabs";
@@ -99,6 +100,13 @@ export default async function NewsletterStatsPage({ params }) {
             Smart SME Weekly, read live from Mailchimp. Rates are against emails delivered, so a bounce is not
             quietly counted as someone who chose not to open.
           </p>
+          {site.newsletterEnabled && (
+            <p style={{ margin: "8px 0 0", fontSize: 13.5 }}>
+              <Link href={`/newsletters?title=${site.slug}`} style={{ color: "var(--neon-cyan)" }}>
+                Choose the stories for the next issue
+              </Link>
+            </p>
+          )}
         </div>
 
         {r.error && (

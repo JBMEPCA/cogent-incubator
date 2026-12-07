@@ -7109,3 +7109,54 @@ section.gc-panel {
 .plc-month input { width: 110px; padding: 2px 6px; font-size: 11px; }
 .plc-month-x { all: unset; cursor: pointer; color: var(--muted); padding: 0 6px; border-radius: 999px; }
 .plc-month-x:hover { color: #f08c8c; }
+
+/* ---------- eNewsletter story picker (/newsletters) ---------- */
+.np-sends { display: flex; gap: 10px; flex-wrap: wrap; }
+.np-send { display: grid; gap: 2px; padding: 10px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 12.5px; }
+.np-send strong { color: var(--text); font-size: 14px; }
+.np-send.is-on { border-color: var(--neon-cyan); background: rgba(91, 141, 239, 0.1); }
+.np-titles { display: flex; gap: 6px; flex-wrap: wrap; min-width: 0; }
+.np-title { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-size: 13px; white-space: nowrap; }
+.np-title:hover, .np-send:hover { border-color: var(--line-bright); color: var(--text); }
+.np-title.is-on { color: var(--text); border-color: var(--neon-cyan); }
+.np-count { min-width: 18px; padding: 0 5px; border-radius: 9px; background: var(--neon-cyan); color: #fff; font-size: 11px; font-weight: 700; text-align: center; }
+.np-filled { font-size: 14px; font-weight: 600; color: var(--neon-cyan); font-variant-numeric: tabular-nums; }
+.np-filled.is-full { color: var(--neon-green); }
+.np-status { font-size: 12.5px; color: var(--muted); }
+.np-tools .np-error { margin: 0; }
+.np-error, .np-warn { margin: 10px 0 0; font-size: 13px; color: var(--neon-amber); }
+.np-error { color: var(--neon-red); }
+.np-link { background: none; border: 0; padding: 0; color: var(--neon-cyan); font-size: 13px; cursor: pointer; white-space: nowrap; }
+.np-link:hover { text-decoration: underline; }
+.np-list { list-style: none; counter-reset: slot; margin: 10px 0 0; padding: 0; font-size: 13.5px; display: grid; grid-auto-flow: column; grid-template-rows: repeat(var(--rows), auto); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
+.np-list li { counter-increment: slot; display: flex; align-items: center; gap: 10px; height: 28px; min-width: 0; }
+.np-list li::before { content: counter(slot); flex: none; width: 18px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.np-list .is-auto { color: var(--muted); }
+.np-list-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.np-lead { flex: none; font-size: 12.5px; color: var(--muted); }
+.np-foot { margin: 10px 0 0; }
+/* Stays in view, so the count is always there while ticking down the page. */
+.np-tools { position: sticky; top: 8px; z-index: 20; display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; padding: 8px 14px 8px 8px; border: 1px solid var(--line-bright); border-radius: 12px; background: var(--surface); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }
+.np-tools input { flex: 0 1 280px; min-width: 120px; }
+.np-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.np-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); transition: border-color 0.15s, opacity 0.15s; }
+.np-card label { display: block; cursor: pointer; flex: 1; }
+.np-card:hover { border-color: var(--line-bright); }
+.np-card.is-on { border-color: var(--neon-cyan); box-shadow: 0 0 0 1px var(--neon-cyan); }
+.np-card:focus-within { outline: 2px solid var(--neon-cyan); outline-offset: 2px; }
+.np-card.is-off { opacity: 0.5; }
+.np-card.is-off label { cursor: not-allowed; }
+.np-pic { display: block; position: relative; aspect-ratio: 16 / 9; background: var(--surface-2); }
+.np-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.np-num { position: absolute; top: 8px; left: 8px; min-width: 26px; padding: 3px 8px; border-radius: 999px; background: var(--neon-cyan); color: #fff; font-size: 12.5px; font-weight: 700; text-align: center; }
+.np-text { display: flex; gap: 10px; align-items: flex-start; padding: 11px 12px 4px; font-size: 14px; font-weight: 600; line-height: 1.35; }
+.np-text input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; padding: 0; accent-color: var(--neon-cyan); }
+.np-meta { padding: 2px 12px 12px 40px; font-size: 12px; color: var(--muted); }
+.np-meta a { color: var(--neon-cyan); }
+.np-older { margin: 0; text-align: center; }
+@media (max-width: 720px) {
+  .np-send { flex: 1; padding: 9px 12px; }
+  .np-titles { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .np-list { display: block; }
+  .np-grid { grid-template-columns: 1fr; }
+}

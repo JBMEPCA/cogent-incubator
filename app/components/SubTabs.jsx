@@ -100,6 +100,7 @@ export const FLEET_ANALYTICS_TABS = [
 export const FLEET_EDITORIAL_TABS = [
   { href: "/interviews", label: "Interviews" },
   { href: "/press", label: "PR" },
+  { href: "/newsletters", label: "eNewsletters" },
   { href: "/needs-image", label: "Needs an image" },
 ];
 
