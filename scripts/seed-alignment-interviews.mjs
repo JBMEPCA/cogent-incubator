@@ -73,20 +73,32 @@ const PERSON_TIMEOUT = Number((process.argv.find((a) => a.startsWith("--timeout=
 let sent = 0, failed = 0, skipped = 0, queued = 0;
 for (const p of PEOPLE) {
   const domain = p.companyDomain && p.companyDomain !== "none" ? p.companyDomain : null;
-  const generic = p.genericEmail && p.genericEmail !== "none" ? p.genericEmail : null;
+  const generic = p.genericEmail && !p.genericEmail.startsWith("none") ? p.genericEmail : null;
   if (takenNames.has(p.personName.toLowerCase()) || (domain && takenDomains.has(domain.toLowerCase()))) {
     console.log(`SKIP (another title has them): ${p.personName}`); skipped++; continue;
   }
   const existing = await prisma.interviewTarget.findFirst({ where: { siteId: site.id, personName: p.personName } });
   if (existing && existing.status !== "pending") { console.log(`skip (${existing.status}): ${p.personName}`); continue; }
 
+  // "none-published" means nobody could find a published inbox for this person.
+  // The contact hunter always finds SOMETHING on a company site, usually data
+  // protection or customer services, so the row is parked at "exhausted" for a
+  // human. Not "pending": the weekday drip hunts an address for every pending
+  // row. Same guard as a604222 on sme-leaders-interviews.
+  const noAddress = p.genericEmail === "none-published";
+
   const row = existing || (await prisma.interviewTarget.create({
     data: {
       siteId: site.id, personName: p.personName, personRole: p.personRole, company: p.company,
       companyDomain: domain, newsHook: p.newsHook, hookUrl: p.hookUrl,
-      questions: p.questions.join("\n"), status: "pending",
+      questions: p.questions.join("\n"),
+      ...(noAddress
+        ? { status: "exhausted", error: "No published inbox found. Needs a human to route." }
+        // Kept on the row so the drip uses this address rather than hunting one.
+        : { status: "pending", email: generic, emailSource: generic ? "generic" : null }),
     },
   }));
+  if (noAddress) { console.log(`held for a human (no published inbox): ${p.personName}`); continue; }
   queued++;
   const withAddresses = { ...row, genericEmail: generic };
 

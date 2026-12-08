@@ -1694,6 +1694,14 @@ the three questions that teach taste fastest (least favourite, what would
 embarrass you, what the automation gets wrong) come back blank when the site
 is under a month old: re-ask them at three months.
 
+From the Data Centre sheet (8 Dec 2026). When a sheet changes the territory, the
+brief is only a third of it: the standing news searches and `Site.markets` hold
+the old limit too. On a live title run `seed-news-searches.mjs` with
+`--searches-only`, or it opens every company an article ever mentioned to
+scanning. And an "actual site, no stand-ins" picture rule in the standard is not
+enforced for places: the rules check sees the picture but not the headline, and
+a site story with no real photo falls through to stock.
+
 ---
 
 ## 13. What the 17-19 November 2026 wave taught

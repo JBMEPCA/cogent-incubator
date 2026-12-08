@@ -1,0 +1,308 @@
+[
+  {
+    "personName": "Nicolas Roger",
+    "personRole": "Director of Solutions Engineering, EMEA",
+    "company": "Equinix",
+    "companyDomain": "equinix.com",
+    "genericEmail": "press@equinix.com",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and after 30 years across networks, infrastructure and data centres you have seen more customer plans than most. Our readers run the facilities those plans land in.",
+    "hookUrl": "https://datacentrecongress.com/global/speaker/nicolas-roger/",
+    "questions": [
+      "What are customers asking for now that they were not asking for two years ago?",
+      "Where do AI plans most often go wrong before any equipment arrives?",
+      "How should an operator decide how much high-density space to offer?",
+      "What does a customer misunderstand most about power and cooling?",
+      "Which part of the job has changed most in your 30 years?",
+      "What would you tell a smaller operator trying to win the same customers?",
+      "What should the industry stop promising?"
+    ]
+  },
+  {
+    "personName": "Ken Dalton",
+    "personRole": "Operations Director",
+    "company": "Global Switch",
+    "companyDomain": "globalswitch.com",
+    "genericEmail": "press@globalswitch.com",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and running operations at a large data centre business is exactly the job our readers do or want to do better.",
+    "hookUrl": "https://datacentrecongress.com/global/speakers/",
+    "questions": [
+      "What does a good week look like for an operations director?",
+      "Where have you found the biggest savings in running costs?",
+      "How do you bring new people into operations when experience is so scarce?",
+      "How do you plan upgrades in buildings with customers already in them?",
+      "Which supplier relationship matters most to you, and why?",
+      "What have you stopped doing that the industry still treats as normal?",
+      "What will operations teams need to be good at in five years?"
+    ]
+  },
+  {
+    "personName": "Tate Cantrell",
+    "personRole": "Chief Technology Officer",
+    "company": "Verne",
+    "companyDomain": "verne.co",
+    "genericEmail": "media@verne.co",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and Verne has built its business around putting heavy computing where the power and climate suit it. Our readers are weighing up the same choice.",
+    "hookUrl": "https://datacentrecongress.com/global/speakers/",
+    "questions": [
+      "What makes a location right for high-density computing?",
+      "What do customers give up, if anything, by moving away from the big hubs?",
+      "How far ahead do you design when the hardware changes every year?",
+      "Where does liquid cooling earn its cost, and where does it not?",
+      "Which technology choice are you most glad you made early?",
+      "Which one would you make differently?",
+      "What will a new facility look like five years from now?"
+    ]
+  },
+  {
+    "personName": "Liam Newcombe",
+    "personRole": "SVP Product, Energy Strategy and Innovation",
+    "company": "GreenScale",
+    "companyDomain": "greenscaledc.com",
+    "genericEmail": "info@greenscaledc.com",
+    "newsHook": "You were on the speaker line-up for Data Centre Demand in July, and energy strategy is now the first question on any new site. Our readers would value hearing how you approach it.",
+    "hookUrl": "https://www.datacentredemand.com/dcd/speakers",
+    "questions": [
+      "What does an energy strategy for a new data centre have to settle first?",
+      "How do you win over the people who live near a site?",
+      "What do operators get wrong when they talk about efficiency?",
+      "Where does flexibility on power use make commercial sense?",
+      "How do you choose between markets when power decides everything?",
+      "Which sustainability measure would you scrap?",
+      "Where does GreenScale go from here?"
+    ]
+  },
+  {
+    "personName": "Phil Collerton",
+    "personRole": "Chief Operating Officer",
+    "company": "EdgeNebula",
+    "companyDomain": "edge-nebula.com",
+    "genericEmail": "info@edge-nebula.com",
+    "newsHook": "You were on the speaker line-up for Data Centre Demand in July, and building scalable AI data centres as a younger operator is a story our readers would like to hear first hand.",
+    "hookUrl": "https://www.datacentredemand.com/dcd/speakers",
+    "questions": [
+      "What gap did EdgeNebula set out to fill?",
+      "What is the hardest part of getting a new site moving?",
+      "How do you decide what to build first and what to leave for later?",
+      "What do AI customers want from a smaller operator?",
+      "How do you build an operations team from scratch?",
+      "What has cost more than you expected?",
+      "Where do you want the business to be in three years?"
+    ]
+  },
+  {
+    "personName": "Allan Bosley",
+    "personRole": "Public Affairs Director",
+    "company": "Ark Data Centres",
+    "companyDomain": "ark-d-c.com",
+    "genericEmail": "press@ark-d-c.com",
+    "newsHook": "You were on the speaker line-up for Data Centre Demand in July, and explaining data centres to government and local communities has become part of running one.",
+    "hookUrl": "https://www.datacentredemand.com/dcd/speakers",
+    "questions": [
+      "What do ministers still misunderstand about data centres?",
+      "What changes a local community's mind about a new site?",
+      "Which single policy change would help operators most?",
+      "How early should an operator start talking to the neighbours?",
+      "What does the industry say about itself that does not help?",
+      "How do you make the case for power when households are worried about bills?",
+      "What will the public conversation be about in two years?"
+    ]
+  },
+  {
+    "personName": "Julian Hennessy",
+    "personRole": "Projects Director, Development and Construction",
+    "company": "Telehouse Europe",
+    "companyDomain": "telehouse.net",
+    "genericEmail": "telehousemedia@whiteoaks.co.uk",
+    "newsHook": "You were on the speaker line-up for Data Centre Demand in July, and delivering new space for a long-established operator is a job many of our readers are facing.",
+    "hookUrl": "https://www.datacentredemand.com/dcd/speakers",
+    "questions": [
+      "What decides whether a data centre project finishes on time?",
+      "Which items do you now order earlier than you used to?",
+      "How do you build next to live facilities without upsetting customers?",
+      "What do you look for in a main contractor?",
+      "Where do construction costs run away, and how do you stop them?",
+      "What do you ask designers to leave out?",
+      "What would you change about how the industry buys construction?"
+    ]
+  },
+  {
+    "personName": "Andreas Rathmann",
+    "personRole": "Director of Power and Energy",
+    "company": "CyrusOne",
+    "companyDomain": "cyrusone.com",
+    "genericEmail": "press@cyrusone.com",
+    "newsHook": "You were on the speaker line-up for Data Centre Demand in July, and securing power across several European markets is the problem keeping most of our readers awake.",
+    "hookUrl": "https://www.datacentredemand.com/dcd/speakers",
+    "questions": [
+      "What is the first thing you check about power on a possible site?",
+      "Which European markets are handling grid connections best, and why?",
+      "When does generating power on site make sense?",
+      "How should an operator think about long-term energy contracts now?",
+      "What do network companies need from operators that they rarely get?",
+      "Which assumption about power has turned out to be wrong?",
+      "What will operators be paying for in five years that they do not pay for today?"
+    ]
+  },
+  {
+    "personName": "Anita Goyal-Eames",
+    "personRole": "Vice President for Sustainability",
+    "company": "STACK Infrastructure",
+    "companyDomain": "stackinfra.com",
+    "genericEmail": "press-emea@stackinfra.com",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and our readers are trying to grow quickly and cut their impact at the same time, which is your job description.",
+    "hookUrl": "https://datacentrecongress.com/global/speakers/",
+    "questions": [
+      "Where does sustainability save a data centre real money?",
+      "What do customers ask for, and what do they pay for?",
+      "How do you tackle the carbon in the building itself?",
+      "Which reporting rules help, and which are just paperwork?",
+      "How do you get a construction team to care about this?",
+      "What claim does the industry make that you would like to retire?",
+      "What should an operator with no sustainability team do first?"
+    ]
+  },
+  {
+    "personName": "Neal Kalita",
+    "personRole": "Senior Director, Energy Management",
+    "company": "NTT Global Data Centers",
+    "companyDomain": "nttdata.com",
+    "genericEmail": "pressofficeuki@emeal.nttdata.com",
+    "newsHook": "You were on the speaker line-up for Data Centre Demand in July, and managing energy across a global portfolio gives you a view few of our readers have.",
+    "hookUrl": "https://www.datacentredemand.com/dcd/speakers",
+    "questions": [
+      "What does energy management cover at your scale?",
+      "Where are the savings that most operators miss?",
+      "How do you compare sites in very different climates and markets?",
+      "What do you ask of energy suppliers now that you did not before?",
+      "How do you plan for demand that keeps beating the forecast?",
+      "Which piece of data do you look at first each morning?",
+      "What will change most in how data centres buy energy?"
+    ]
+  },
+  {
+    "personName": "Oscar Thøgersen",
+    "personRole": "Chief Commercial Officer",
+    "company": "Skygard",
+    "companyDomain": "skygard.no",
+    "genericEmail": "post@skygard.no",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and a Norwegian operator selling to the rest of Europe is a story our readers will learn from.",
+    "hookUrl": "https://datacentrecongress.com/global/speakers/",
+    "questions": [
+      "What is Skygard, and who is it for?",
+      "What do customers outside Norway ask first?",
+      "How do you sell location when buyers are used to the big hubs?",
+      "How much does sovereignty matter in a real buying decision?",
+      "What has been harder than expected commercially?",
+      "How do you price high-density space?",
+      "What comes next for Skygard?"
+    ]
+  },
+  {
+    "personName": "Keith Maclean-Martin",
+    "personRole": "Technical Director",
+    "company": "Piller UK",
+    "companyDomain": "piller.com",
+    "genericEmail": "uk@piller.com",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and power protection is being rethought as AI loads arrive. Our readers are the people who have to choose the equipment.",
+    "hookUrl": "https://datacentrecongress.com/global/speakers/",
+    "questions": [
+      "How are AI loads changing what operators need from power protection?",
+      "What should a buyer ask a supplier before anything else?",
+      "Where do operators spend too much on power equipment?",
+      "How do you weigh purchase price against running cost?",
+      "What maintenance mistake do you see most?",
+      "What are lead times really like now?",
+      "What will look outdated in ten years?"
+    ]
+  },
+  {
+    "personName": "Paul Hamblyn",
+    "personRole": "Executive Director",
+    "company": "TEDOM UK",
+    "companyDomain": "tedom.com",
+    "genericEmail": "sales@tedom.co.uk",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and on-site generation has moved from a side topic to a serious option for our readers.",
+    "hookUrl": "https://datacentrecongress.com/global/speakers/",
+    "questions": [
+      "When does on-site generation stack up for a data centre?",
+      "What does an operator need in place before you can start?",
+      "How long does a project take from first call to running?",
+      "How do you answer the emissions question?",
+      "What can be done with the heat?",
+      "What do data centre customers ask that other customers do not?",
+      "How does the case change once a grid connection arrives?"
+    ]
+  },
+  {
+    "personName": "Ben Young",
+    "personRole": "EMEA Director, Data Centre Solutions",
+    "company": "Kelvion",
+    "companyDomain": "kelvion.com",
+    "genericEmail": "info@kelvion.com",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and cooling choices made this year will shape running costs for the next decade. Our readers are making them now.",
+    "hookUrl": "https://datacentrecongress.com/global/speakers/",
+    "questions": [
+      "How do you decide which cooling approach suits a facility?",
+      "What can an operator do with an older building?",
+      "Where does water use matter most, and how can it be cut?",
+      "What gets forgotten when liquid cooling is specified?",
+      "How much does local climate really change the answer?",
+      "Which running cost surprises buyers?",
+      "What will be standard in five years that is rare today?"
+    ]
+  },
+  {
+    "personName": "Jane Accomando",
+    "personRole": "Partner",
+    "company": "Morgan Lewis",
+    "companyDomain": "morganlewis.com",
+    "genericEmail": "jane.accomando@morganlewis.com",
+    "newsHook": "You co-lead Morgan Lewis's data centre initiative, and the firm's March paper on powering data centres from a constrained grid covers the decision many of our readers are facing.",
+    "hookUrl": "https://www.morganlewis.com/pubs/2026/03/powering-data-centers-energy-strategy-and-structuring-for-a-constrained-grid",
+    "questions": [
+      "What has changed most in how data centre power deals are put together?",
+      "Where do operators get caught out when they bring their own power?",
+      "How realistic is nuclear for a data centre operator today?",
+      "Which contract term deserves far more attention than it gets?",
+      "How do the rules differ for an operator building outside the US?",
+      "When should an operator bring its lawyers in?",
+      "What will power deals look like in five years?"
+    ]
+  },
+  {
+    "personName": "Stuart Allen",
+    "personRole": "CEO",
+    "company": "FusionX Group",
+    "companyDomain": "fsnx.com",
+    "genericEmail": "none-published",
+    "newsHook": "You are on the Data Center World speaker list, and our readers keep asking when fusion becomes a real option for powering a data centre.",
+    "hookUrl": "https://schedule.datacenterworld.com/speaker/allen-stuart/82209",
+    "questions": [
+      "When might fusion power a data centre?",
+      "Why are data centre companies interested now?",
+      "What would a first deal look like?",
+      "What should an operator do today, if anything?",
+      "Where is the money coming from?",
+      "What claim about fusion should readers be wary of?",
+      "What milestone should they watch for?"
+    ]
+  },
+  {
+    "personName": "John Oshodi",
+    "personRole": "Principal Data and AI Enterprise Architect",
+    "company": "AWS",
+    "companyDomain": "aws.amazon.com",
+    "genericEmail": "amazon-pr@amazon.com",
+    "newsHook": "You are on the speaker list for Data Centre Expo Global at Olympia London in February, and the way companies design their AI systems decides what our readers have to build and run.",
+    "hookUrl": "https://datacentrecongress.com/global/speaker/john-oshodi/",
+    "questions": [
+      "What are large companies really using AI for now?",
+      "How do those choices change what is needed from a data centre?",
+      "What do AI teams misunderstand about the infrastructure underneath?",
+      "Where is computing power being wasted?",
+      "What should data centre operators ask their customers earlier?",
+      "Which AI trend is overrated?",
+      "What will matter most in three years?"
+    ]
+  }
+]
