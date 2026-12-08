@@ -1694,6 +1694,17 @@ the three questions that teach taste fastest (least favourite, what would
 embarrass you, what the automation gets wrong) come back blank when the site
 is under a month old: re-ask them at three months.
 
+From the Data Centre sheet (8 Dec 2026). When a sheet changes the territory, the
+brief is only a third of it: the standing news searches and `Site.markets` hold
+the old limit too. On a live title run `seed-news-searches.mjs` with
+`--searches-only`, or it opens every company an article ever mentioned to
+scanning. And an "actual site, no stand-ins" picture rule does nothing as
+words in the standard: the rules check sees the picture but not the headline.
+Set the EngineSetting `actual_picture_only` to `on` for that title instead
+(`lib/actual-picture.js`). News about one site or person then runs a picture
+found on the pages reporting it, or waits on Needs an image. Expect to supply
+about one picture for every five news stories by hand.
+
 ---
 
 ## 13. What the 17-19 November 2026 wave taught

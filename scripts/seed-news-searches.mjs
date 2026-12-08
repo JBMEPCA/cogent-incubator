@@ -36,6 +36,7 @@ import {
   SENIOR_LIFESTYLE_BUSINESS_NEWS_SEARCHES,
   DENTAL_BUSINESS_NEWS_SEARCHES,
   SMART_FARMING_NEWS_SEARCHES,
+  DATA_CENTRE_NEWS_SEARCHES,
   searchFeedUrl,
   searchHubUrl,
 } from "../lib/news-searches.js";
@@ -54,6 +55,7 @@ const SEARCH_SETS = {
   "senior-lifestyle-business": SENIOR_LIFESTYLE_BUSINESS_NEWS_SEARCHES,
   "dental-business-news": DENTAL_BUSINESS_NEWS_SEARCHES,
   "smart-farming-news": SMART_FARMING_NEWS_SEARCHES,
+  "data-centre-today": DATA_CENTRE_NEWS_SEARCHES,
 };
 
 for (const f of [".env.local", ".env"]) {
@@ -66,6 +68,9 @@ for (const f of [".env.local", ".env"]) {
 }
 
 const DRY = process.argv.includes("--dry-run");
+// Skip the newsHubUrl backfill. On a live title it opens every company an article
+// ever mentioned to scanning: 102 on Data Centre Today, Greenpeace among them.
+const SEARCHES_ONLY = process.argv.includes("--searches-only");
 const slug = (process.argv.find((a) => a.startsWith("--site=")) || "").split("=")[1];
 
 if (!slug) {
@@ -132,7 +137,7 @@ try {
   console.log(`News searches: ${created} created, ${updated} refreshed, ${searches.length} defined`);
 
   // --- 2. backfill newsHubUrl ------------------------------------------
-  const orphans = await prisma.prBrand.findMany({
+  const orphans = SEARCHES_ONLY ? [] : await prisma.prBrand.findMany({
     where: { siteId: site.id, newsHubUrl: null, website: { not: null } },
     select: { id: true, website: true },
   });

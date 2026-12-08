@@ -20,10 +20,13 @@ import { PrismaClient } from "@prisma/client";
 const DRY = process.argv.includes("--dry-run");
 const ONLY = (process.argv.find((a) => a.startsWith("--site=")) || "").split("=")[1] || null;
 const DIR = path.resolve("scripts/alignment");
-const read = (f) => fs.readFileSync(path.join(DIR, f), "utf8").trim();
+// LF always: a Windows checkout has CRLF, which read as a change to every brief.
+const read = (f) => fs.readFileSync(path.join(DIR, f), "utf8").replace(/\r\n/g, "\n").trim();
 const prisma = new PrismaClient();
 
-const STAMP = "Alignment sheet rollout, 6 Sep 2026";
+// Dates the notes a run writes. A later sheet sets its own with `stamp`.
+const FIRST_STAMP = "Alignment sheet rollout, 6 Sep 2026";
+let STAMP = FIRST_STAMP;
 
 // ---------------------------------------------------------------- per title
 
@@ -294,6 +297,93 @@ const TITLES = {
     // The wire search JB's never rule removes. The code entry goes with it.
     removeSearches: ["Wire: insolvency and closures"],
   },
+
+  // James Burke, 8 Dec 2026. Coverage goes global, so this is the first title to
+  // pass `markets`: GB stays first because keyword claims are made in markets[0].
+  // "Data Centre Jobs" was on his search list and is left out: jobseekers are
+  // not the reader. The sheet's two Google redirect links were skipped.
+  "data-centre-today": {
+    stamp: "Alignment sheet rollout, 8 Dec 2026",
+    markets: ["GB", "US"],
+    sections: null,
+    sources: [
+      ["Jamco PR", "https://www.jamcopr.com", "PR agency", "Serves this sector (JB)."],
+      ["iMiller Public Relations", "https://www.imillerpr.com", "PR agency", "Serves this sector (JB)."],
+      ["JSA (Jaymie Scotto & Associates)", "https://www.jsa.net", "PR agency", "Serves this sector (JB)."],
+      ["Engage PR", "https://www.engagepr.com", "PR agency", "Serves this sector (JB)."],
+      ["Spa Communications", "https://spacomms.com", "PR agency", "Serves this sector (JB). Trades as Spa Comms."],
+      ["Percepture", "https://percepture.com", "PR agency", "Serves this sector (JB)."],
+      ["Milldam Public Relations", "https://milldampr.com", "PR agency", "Serves this sector (JB)."],
+      ["The PHA Group", "https://thephagroup.com", "PR agency", "Serves this sector (JB)."],
+      ["SEC Newgate UK", "https://www.secnewgate.co.uk", "PR agency", "Serves this sector (JB)."],
+      ["INK Communications Co.", "https://ink-co.com", "PR agency", "Serves this sector (JB)."],
+      ["Data Centre Demand", "https://www.datacentredemand.com", "Events", "Named by JB. Last held 8 July 2026, organised by Faversham House. Speaker list is an interview source."],
+      ["Data Center World", "https://datacenterworld.com", "Events", "Named by JB. 24 to 27 May 2027, Nashville. Speaker list is an interview source."],
+      ["Data Centre Leaders", "https://datacentreleaders.com", "Events", "Named by JB. Speaker list is an interview source. Date not confirmed: the site refuses automated reads."],
+      ["Data Centre World London", "https://www.techshowlondon.co.uk/data-centre-world", "Events", "Named by JB. 10 to 11 March 2027, Excel London, part of Tech Show London."],
+      ["World Datacentre Summit India", "https://www.datacenterinnovationseries.com/india/", "Events", "Named by JB. 16 December 2026, Hyderabad."],
+      ["TechEx Global (Data Centre Expo)", "https://datacentrecongress.com/global/", "Events", "Named by JB as techexevent.com. 3 to 4 February 2027, Olympia London. Speaker list is an interview source."],
+      ["ATxEnterprise (Asia Tech x Singapore)", "https://asiatechxsg.com/atxenterprise/", "Events", "Named by JB. 2027, Singapore."],
+      ["Data Centre Magazine", "https://datacentremagazine.com", "Sector press (competitor)", "The competitor JB rates most: looks great and ranks for searches like data centre exhibitions. Monitoring only."],
+      ["DataCentreNews UK", "https://datacentrenews.uk", "Sector press (competitor)", "Named by JB. Monitoring only."],
+      ["Data Centre Solutions", "https://datacentre.solutions", "Sector press (competitor)", "Named by JB. Carries most of the advertisers on his list. Monitoring only."],
+      ["DatacenterDynamics (DCD)", "https://www.datacenterdynamics.com", "Sector press (competitor)", "Named by JB. Arteco, Hilti and XHT advertise here. Monitoring only."],
+    ],
+    // His top four first and in his order, then the order on the sheet.
+    prospects: [
+      ["Schneider Electric", "https://www.se.com", "Power & cooling", "Wishlist #1 (JB): big name. Seen advertising on Datacentre.solutions.", "banner"],
+      ["Emerson", "https://www.emerson.com", "Automation & controls", "Wishlist #2 (JB): big name. Seen advertising on Datacentre.solutions.", "banner"],
+      ["Panduit", "https://www.panduit.com", "Cabling & racks", "Wishlist #3 (JB): big name. Seen advertising on Datacentre.solutions.", "banner"],
+      ["EnerSys", "https://www.enersys.com", "Batteries & energy storage", "Wishlist #4 (JB): big name. Seen advertising on Datacentre.solutions.", "banner"],
+      ["Castrol", "https://www.castrol.com", "Cooling fluids", "Seen advertising in Data Centre Magazine (JB, as Castrol Core).", "banner"],
+      ["Johnson Controls", "https://www.johnsoncontrols.com", "Cooling & building systems", "Seen advertising in Data Centre Magazine (JB).", "banner"],
+      ["Jabil", "https://www.jabil.com", "Manufacturing & infrastructure", "Seen advertising in Data Centre Magazine (JB).", "banner"],
+      ["451 Alliance", "https://www.451alliance.com", "Research & membership", "Seen advertising in Data Centre Magazine (JB).", "banner"],
+      ["Holophane", "https://www.holophane.co.uk", "Lighting", "Seen advertising on Datacentre.solutions (JB).", "banner"],
+      ["Ecolab", "https://www.ecolab.com", "Water & cooling", "Seen advertising on Datacentre.solutions (JB). Our piece on its cooling platform is one of his favourites.", "banner"],
+      ["Rehlko", "https://www.rehlko.com", "Backup power", "Seen advertising on Datacentre.solutions (JB).", "banner"],
+      ["Starline", "https://www.starlinepower.com", "Power distribution", "Seen advertising on Datacentre.solutions (JB). A Legrand brand.", "banner"],
+      ["Avtron Power Solutions", "https://avtronpower.com", "Load banks & testing", "Seen advertising on Datacentre.solutions (JB, as Avtron).", "banner"],
+      ["Moteurs Baudouin", "https://baudouin.com", "Backup power", "Seen advertising on Datacentre.solutions (JB).", "banner"],
+      ["Carrier (QuantumLeap)", "https://www.carrier.com", "Cooling", "Seen advertising on Datacentre.solutions (JB).", "banner"],
+      ["Power Electronics", "https://power-electronics.com", "Power conversion", "Seen advertising on Datacentre.solutions (JB).", "banner"],
+      ["Arteco", "https://www.arteco-coolants.com", "Cooling fluids", "Seen advertising on datacenterdynamics.com (JB).", "banner"],
+      ["Hilti", "https://www.hilti.com", "Construction & fixings", "Seen advertising on datacenterdynamics.com (JB).", "banner"],
+      ["XHT", null, "Unidentified", "Seen advertising on datacenterdynamics.com (JB). Company and website not identified: check the advert before approaching.", "banner"],
+    ],
+    topics: [
+      ["How Much Does It Cost to Build a Data Centre?", "Build & Supply Chain",
+        "JB's reader search: 'how expensive are data centres to build'. For a senior operator or developer pricing a scheme: cost per megawatt by region and by type (colocation, hyperscale, AI-dense), split into land, shell, power, cooling and fit-out, and what moves it. Published cost guides and named real projects only, each figure with who said it, when and in what currency. Where two sources disagree, print both.",
+        "how expensive are data centres to build"],
+      ["How to Launch a Data Centre: Power, Land, Planning, Money and Customers", "Sites & Planning",
+        "JB's reader search: 'how to launch a data centre'. The order things really happen in for a first or next site: power and the grid connection, land, planning, funding, design and contractors, customers, commissioning. Typical timescales with a named source, what stops schemes, and real examples from more than one country. No site security or resilience detail of any named facility.",
+        "how to launch a data centre"],
+      ["How to Run a Data Centre: Staff, Maintenance, Energy and Margin", "Operators & Deals",
+        "JB's reader search: 'how to run a data centre'. For the person responsible for the facility: who is on the team, planned maintenance, energy buying and efficiency, customer contracts, the rules and standards that apply, and where the money is made and lost. Named standards, suppliers and tools, attributed figures only. This is the coverage the wishlist advertisers want to sit beside. No site security or resilience detail of any named facility.",
+        "how to run a data centre"],
+      ["Data Centre Investment: Who Is Funding the Build-Out and What They Want From Operators", "Operators & Deals",
+        "JB's reader search: 'data centre investment'. Written for operators, not shareholders: the types of money coming in (infrastructure funds, private equity, sovereign wealth, bonds, hyperscaler leases), named recent deals worldwide, what each kind of backer looks for, and what that means for an operator raising money or facing a newly funded rival. Every figure names who announced it. No share tips.",
+        "data centre investment"],
+      ["UK Data Centres: The Main Operators, Where They Are and Who Is Building Next", "Sites & Planning",
+        "JB's reader search: 'UK data centres'. The map of the market by region: the established operators in each hub, the named schemes with planning or power on the record, and what is holding the rest back. Counts and capacity figures carry their source and date. Location no finer than the operator publishes, and no site security detail.",
+        "uk data centres"],
+      ["The Data Centre Industry in 2027: Size, Growth and What Operators Are Up Against", "News",
+        "JB's reader search: 'data centre industry'. A plain state of the industry for a senior operator: capacity and demand by region, power, cost, skills, regulation and sustainability, with the disagreements between forecasts shown rather than smoothed over. Named research houses and operators throughout, and what each pressure means for someone running a site.",
+        "data centre industry"],
+      ["Data Centre Exhibitions and Conferences in 2027: Dates, Venues and Who Each One Suits", "News",
+        "JB's reader search: 'data centre exhibitions', where Data Centre Magazine ranks today. A dated calendar of the shows worth an operator's time worldwide, including Data Centre Expo Global (Olympia London, February), Data Centre World (Excel London, March), Data Center World (Nashville, May) and ATxEnterprise (Singapore). Every date and venue confirmed on the organiser's own site and linked, with one line on who it suits.",
+        "data centre exhibitions"],
+    ],
+    claims: [
+      "how expensive are data centres to build",
+      "how to launch a data centre",
+      "how to run a data centre",
+      "data centre investment",
+      "uk data centres",
+      "data centre industry",
+      "data centre exhibitions",
+    ],
+  },
 };
 
 // ------------------------------------------------------------------ helpers
@@ -353,6 +443,7 @@ async function claim(site, term) {
 
 for (const [slug, cfg] of Object.entries(TITLES)) {
   if (ONLY && ONLY !== slug) continue;
+  STAMP = cfg.stamp || FIRST_STAMP;
   const site = await prisma.site.findUnique({ where: { slug } });
   if (!site) { log(`!! no site ${slug}`); continue; }
   log(`\n#### ${site.name} (${slug})${DRY ? "  [DRY RUN]" : ""}`);
@@ -364,6 +455,7 @@ for (const [slug, cfg] of Object.entries(TITLES)) {
     houseStyleMd: read(`${slug}.house-style.md`),
   };
   if (cfg.sections) data.sections = cfg.sections;
+  if (cfg.markets) data.markets = cfg.markets;
   const changed = Object.keys(data).filter((k) => JSON.stringify(site[k]) !== JSON.stringify(data[k]));
   if (changed.length) {
     if (!DRY) await prisma.site.update({ where: { id: site.id }, data });
