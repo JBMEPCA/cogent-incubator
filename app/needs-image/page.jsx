@@ -14,7 +14,8 @@ export const dynamic = "force-dynamic";
 // or a stock photo. Holding it is right and the pile is the point, but a pile
 // nobody can see is just a stalled queue. This is where it gets worked.
 //
-// Deliberately narrow, which is the whole design. Only person stories appear:
+// Deliberately narrow, which is the whole design. Only person stories appear,
+// and site stories on a title that only runs the actual place:
 // everywhere else the Designer sources its own picture and retires what it
 // cannot do, so listing those would bury the ones that actually need a human
 // under the ones that are simply mid-flight.
@@ -51,11 +52,12 @@ export default async function NeedsImagePage() {
           {rows.length ? `${rows.length} waiting on a photograph` : "Nothing waiting"}
         </h3>
         <p style={{ margin: "0 0 4px", fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>
-          Stories about a named person where no photograph of them could be found. They are held
-          rather than published under a stand-in, so each one needs a picture chosen by hand.
+          Stories about a named person, or on Data Centre Today one particular site, where no
+          photograph of them could be found. They are held rather than published under a stand-in,
+          so each one needs a picture chosen by hand.
         </p>
         <p className="rising-note">
-          only person stories appear here · everything else sources its own picture and retires what
+          only person and site stories appear here · everything else sources its own picture and retires what
           it cannot do · a photo dropped in goes straight to that title&#8217;s media library
         </p>
 
@@ -124,7 +126,7 @@ export default async function NeedsImagePage() {
                   </span>
                 )}
                 Needs a photograph of{" "}
-                <strong style={{ color: "var(--text)" }}>{a.subjectName || "the person named"}</strong>
+                <strong style={{ color: "var(--text)" }}>{a.subjectName || (a.subjectKind === "site" ? "the site" : "the person named")}</strong>
                 {a.subjectRole ? `, ${a.subjectRole}` : ""}
                 {a.subjectOrg ? `, ${a.subjectOrg}` : ""}.
               </p>
