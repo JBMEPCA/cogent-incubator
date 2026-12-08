@@ -68,6 +68,13 @@ foreach ($rows as $r) {
   if ($mode === 'apply') {
     if (!in_array($r['dropSlug'], get_post_meta($r['keep'], '_wp_old_slug'), true)) add_post_meta($r['keep'], '_wp_old_slug', $r['dropSlug']);
     if ($d->post_status === 'publish') wp_update_post(array('ID' => $r['drop'], 'post_status' => 'draft'));
+    // A header picture with the same slug catches the old address and 404s it.
+    // Only its slug changes, never the file, and --undo has no need to put it back.
+    global $wpdb;
+    foreach ($wpdb->get_col($wpdb->prepare("SELECT ID FROM $wpdb->posts WHERE post_type = 'attachment' AND post_name = %s", $r['dropSlug'])) as $pic) {
+      $wpdb->update($wpdb->posts, array('post_name' => 'picture-' . $pic), array('ID' => $pic));
+      clean_post_cache((int) $pic);
+    }
   } elseif ($mode === 'undo') {
     delete_post_meta($r['keep'], '_wp_old_slug', $r['dropSlug']);
     wp_update_post(array('ID' => $r['drop'], 'post_status' => 'publish'));
