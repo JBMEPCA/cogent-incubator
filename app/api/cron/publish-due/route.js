@@ -1,11 +1,14 @@
 import { forEachSite, cronGuard } from "@/lib/cron";
-import { isWordPressConfigured, publishToWordPress, uploadMedia, resolveCategory, authorForSite } from "@/lib/wordpress";
+import { isWordPressConfigured, uploadMedia, resolveCategory, authorForSite } from "@/lib/wordpress";
 import { stripEmDashes } from "@/lib/drafting";
 import { verifyImage } from "@/lib/qa";
 import { tagSuppliers } from "@/lib/suppliers";
+import { publishOnce } from "@/lib/publish-once";
 
 export const dynamic = "force-dynamic";
-export const maxDuration = 60;
+// Was 60. With fifteen titles in one run that is not always enough, and a run
+// cut off mid-publish is how five stories went up twice (lib/publish-once.js).
+export const maxDuration = 120;
 
 // Publishes articles whose scheduled slot has arrived. QA must have passed and
 // the image must survive one last visual check — and if it does not, the
@@ -254,7 +257,7 @@ export async function GET(request) {
       const trendSlug = trend
         ? trend.term.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80) || undefined
         : undefined;
-      const post = await publishToWordPress(wp, {
+      const post = await publishOnce(wp, db, article.id, {
         title: stripEmDashes(article.title),
         ...(trendSlug ? { slug: trendSlug } : {}),
         body,
@@ -265,10 +268,10 @@ export async function GET(request) {
         metaDesc: article.metaDesc,
         authorId,
       });
-      await db.article.update({
-        where: { id: article.id },
-        data: { status: "published", publishedAt: new Date(), wpPostId: post.id },
-      });
+      // Not a deferral: the other run is filling the slot, so nothing stands in.
+      if (post.busy || post.already) {
+        return { id: article.id, title: article.title.slice(0, 60), skipped: "another run is publishing or has published this" };
+      }
       // Join the supplier pages this article is about. Never throws.
       const suppliers = await tagSuppliers(wp, db, { article, post, title: article.title, body });
       // Surfaced, not swallowed: if the second look was skipped, the run says so.
@@ -333,6 +336,9 @@ export async function GET(request) {
         imageUrl: { not: null },
         category: { not: null },
         id: { notIn: due.map((a) => a.id) },
+        // A person publishes interviews, as in the main query above. It matters
+        // more now: publishOnce would put the WordPress draft itself live.
+        interviewTargets: { none: {} },
       },
       // ASC puts unbooked articles last, so the calendar's own order wins.
       orderBy: [{ scheduledFor: "asc" }, { createdAt: "asc" }],
