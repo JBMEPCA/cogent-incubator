@@ -7,9 +7,13 @@ import {
   getWeeklyTarget,
   importedThisWeek,
   countImportable,
+  getListCap,
+  audienceMemberCount,
   reconcileImported,
 } from "@/lib/prospects";
 import { cronGuard, forEachSite } from "@/lib/cron";
+import { forSite } from "@/lib/prisma";
+import { lastIssueHealth } from "@/lib/newsletter";
 
 export const dynamic = "force-dynamic";
 
@@ -49,22 +53,57 @@ export async function GET(request) {
 
   // Which titles have something to do, so the worker can call this once per
   // title instead of asking one invocation to do the fleet. Deliberately cheap:
-  // two counts and a setting each, no Mailchimp call, so it answers in a second
-  // and the worker can afford it before every import sweep.
+  // a few counts and settings each, plus the light Mailchimp reads below, so it
+  // answers in seconds and the worker can afford it before every import sweep.
+  //
+  // LONGEST-WAITING FIRST. The worker takes only the first two slugs of this
+  // list per tick, and in practice only the first finishes before it runs out
+  // of time, so the ORDER here decides who grows. It used to be activeSites'
+  // order, rotated by the UTC hour. With 15 titles and imports only on the
+  // 09:00-15:00 ticks, the rotation could only ever start at title 9-14 or 0:
+  // from 4 to 8 December 2026 Airport, Gym, Nursery, Senior Lifestyle, Dental
+  // and Farming (titles 4-9) had their allowance, a queue and a healthy last
+  // issue, and got nothing, while the same six titles took every slot.
+  //
+  // Ordering by the last import shares the slots fairly at any fleet size: a
+  // title that has just imported drops to the back, a title that never has
+  // (null) goes first.
+  //
+  // Which means a title that cannot import must NOT be listed: its last import
+  // never moves, so it would climb to the front and spend the first slot of
+  // every tick on "at list cap" or "previous issue unhealthy". runDrip makes
+  // both checks again; these are here only to keep such a title out of line.
+  // One cached reports call and one member count per capped title, so still
+  // cheap enough to run before every sweep.
   if (mode === "due") {
     const due = [];
     await forEachSite(async ({ site, creds }) => {
       if (!isDripConfigured(creds.mailchimp)) return { due: false };
-      const [target, used, queue] = await Promise.all([
+      const [target, used, queue, last] = await Promise.all([
         getWeeklyTarget(site.id),
         importedThisWeek(site.id),
         countImportable(site.id),
+        forSite(site.id).newsletterProspect.aggregate({ _max: { importedAt: true } }),
       ]);
       const remaining = Math.max(0, target - used);
-      if (remaining > 0 && queue > 0) due.push(site.slug);
+      const lastImport = last._max.importedAt;
+      if (!(remaining > 0 && queue > 0)) return { remaining, queue };
+      const audienceId = creds.mailchimp.audienceId;
+      const cap = await getListCap(site.id);
+      if (cap != null) {
+        const members = await audienceMemberCount(audienceId);
+        if (members == null || members >= cap) return { atCap: true, members, cap };
+      }
+      const health = await lastIssueHealth(audienceId);
+      if (!health.ok) return { unhealthy: health.reasons };
+      due.push({ slug: site.slug, lastImport });
       return { remaining, queue };
     });
-    return Response.json({ due });
+    due.sort((a, b) => (a.lastImport?.getTime() ?? 0) - (b.lastImport?.getTime() ?? 0));
+    return Response.json({
+      due: due.map((d) => d.slug),
+      waiting: due.map((d) => ({ slug: d.slug, lastImport: d.lastImport })),
+    });
   }
 
   const only = url.searchParams.get("site");
