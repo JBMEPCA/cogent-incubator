@@ -6,7 +6,7 @@ import { runLinkedIn } from "@/lib/agents/linkedin";
 import { isLinkedInConfigured, authFor } from "@/lib/linkedin";
 import { bridgeReady } from "@/lib/social-bridge";
 import { runBacklink } from "@/lib/agents/backlink";
-import { runDirector, runEditor, runDesigner, runSeo, runFinance, sweepHeldArticles, imageWorkAvailable } from "@/lib/agents/team";
+import { runDirector, runEditor, runDesigner, runSeo, runFinance, sweepHeldArticles, sweepStalledDrafts, imageWorkAvailable } from "@/lib/agents/team";
 import { withinOfficeHours } from "@/lib/site";
 import { runNearlyThere, runGapCheck, runRefreshOld, runInternalLinks } from "@/lib/agents/upkeep";
 
@@ -211,6 +211,11 @@ async function tickOne(ctx, { forced, stage }) {
   // board, so a recovered article can be written on this same tick.
   const held = await sweepHeldArticles(site);
 
+  // And free any draft whose run was killed. Must come before the Director
+  // too: it is the count of drafts in progress that decides whether there is
+  // anything to commission, and a dead draft counts.
+  const stalled = await sweepStalledDrafts(site);
+
   const ran = [];
   let directorSkipped = null;
   if (stage !== "worker") {
@@ -241,6 +246,7 @@ async function tickOne(ctx, { forced, stage }) {
       stage,
       reaped,
       held,
+      ...(stalled.freed ? { freedStalledDrafts: stalled.freed } : {}),
       ...(directorSkipped ? { directorSkipped } : {}),
       ran: ran.map((r) => ({ agent: r.agent, ok: r.ok, summary: r.summary })),
       costUsd: Number(ran.reduce((s, r) => s + (r.cost || 0), 0).toFixed(4)),
@@ -386,6 +392,7 @@ async function tickOne(ctx, { forced, stage }) {
     stage: stage || "both",
     reaped,
     held,
+    ...(stalled.freed ? { freedStalledDrafts: stalled.freed } : {}),
     ...(directorSkipped ? { directorSkipped } : {}),
     ran: ran.map((r) => ({ agent: r.agent, ok: r.ok, summary: r.summary })),
     costUsd: Number(cost.toFixed(4)),
