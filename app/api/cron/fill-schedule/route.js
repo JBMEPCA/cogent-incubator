@@ -78,8 +78,33 @@ export async function GET(request) {
         { scheduledFor: { lt: new Date(Date.now() - LOCK_MINUTES * 60000) }, imageUrl: null },
       ],
     },
-    select: { id: true, type: true, seoScore: true, scheduledFor: true, createdAt: true, imageUrl: true },
+    select: { id: true, type: true, seoScore: true, scheduledFor: true, createdAt: true, imageUrl: true, brief: true },
   });
+
+  // RESEARCHED GUIDES GO OUT ONE OR TWO A WEEK, not as fast as slots allow (JB,
+  // 11 Dec 2026, for the titles in Google recovery). Those already published
+  // this past week, or too close to move, use up the allowance; the best of the
+  // rest take what is left, and the others wait unbooked for a later run.
+  const { GUIDE_BRIEF_MARK, GUIDES_PUBLISHED_PER_WEEK } = await import("@/lib/recovery");
+  const isGuide = (a) => String(a.brief || "").startsWith(GUIDE_BRIEF_MARK);
+  const guidesUsed = await db.article.count({
+    where: {
+      brief: { startsWith: GUIDE_BRIEF_MARK },
+      OR: [
+        { status: "published", publishedAt: { gte: new Date(Date.now() - 7 * 864e5) } },
+        { status: { not: "published" }, scheduledFor: { not: null, lte: lockUntil } },
+      ],
+    },
+  });
+  const guideRoom = Math.max(0, GUIDES_PUBLISHED_PER_WEEK - guidesUsed);
+  const heldGuides = waiting
+    .filter(isGuide)
+    .sort((a, b) => (b.imageUrl ? 1 : 0) - (a.imageUrl ? 1 : 0) || (b.seoScore ?? -1) - (a.seoScore ?? -1) || new Date(a.createdAt) - new Date(b.createdAt))
+    .slice(guideRoom);
+  for (const a of heldGuides) {
+    if (a.scheduledFor) await db.article.update({ where: { id: a.id }, data: { scheduledFor: null } });
+  }
+  const heldIds = new Set(heldGuides.map((a) => a.id));
 
   // Locked articles keep their slots, so those slots are not up for grabs.
   const held = new Set(
@@ -153,7 +178,7 @@ export async function GET(request) {
     await db.article.update({ where: { id: a.id }, data: { scheduledFor: new Date() } });
     rushed++;
   }
-  const pool = waiting.filter((x) => !(trendIds.has(x.id) && x.imageUrl));
+  const pool = waiting.filter((x) => !(trendIds.has(x.id) && x.imageUrl) && !heldIds.has(x.id));
 
   const ready = {};
   const pending = {};
@@ -230,6 +255,7 @@ export async function GET(request) {
         released,
         substituted,
         rushed,
+        guidesHeld: heldGuides.length,
         inFlight,
         commissioning: "director agent",
       };

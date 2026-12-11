@@ -4,6 +4,7 @@ import { stripEmDashes } from "@/lib/drafting";
 import { verifyImage } from "@/lib/qa";
 import { tagSuppliers } from "@/lib/suppliers";
 import { publishOnce } from "@/lib/publish-once";
+import { GUIDE_BRIEF_MARK } from "@/lib/recovery";
 
 export const dynamic = "force-dynamic";
 // Was 60. With fifteen titles in one run that is not always enough, and a run
@@ -339,6 +340,9 @@ export async function GET(request) {
         // A person publishes interviews, as in the main query above. It matters
         // more now: publishOnce would put the WordPress draft itself live.
         interviewTargets: { none: {} },
+        // Nor a researched guide: those go out one or two a week (fill-schedule),
+        // and a stand-in is a way round that cap.
+        OR: [{ brief: null }, { NOT: { brief: { startsWith: GUIDE_BRIEF_MARK } } }],
       },
       // ASC puts unbooked articles last, so the calendar's own order wins.
       orderBy: [{ scheduledFor: "asc" }, { createdAt: "asc" }],
