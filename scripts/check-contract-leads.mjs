@@ -3,7 +3,7 @@
 //   node --import ./scripts/_register.mjs scripts/check-contract-leads.mjs
 import assert from "node:assert/strict";
 import { firmName, lengthOf, merge, slim, stageOf, winnerText, withoutRepeats } from "../lib/contract-notices.js";
-import { LEADS, candidates, issueFault, rowFault, strayNumbers, whyFault } from "../lib/contract-leads.js";
+import { LEADS, candidates, isAbroad, issueFault, rowFault, strayNumbers, whyFault } from "../lib/contract-leads.js";
 
 const now = new Date("2026-12-22T10:00:00Z");
 const notice = (over = {}, tender = {}) => ({
@@ -70,5 +70,8 @@ assert.equal(issueFault(issue(40), { open: 50 }, now), "");
 assert.match(issueFault(issue(8), null, now), /only 8/);
 assert.match(issueFault(issue(15), { open: 80 }, now), /down from 80/);
 assert.match(issueFault(issue(40, 2), null, now), /show first/);
+
+assert.ok(isAbroad({ where: "Vietnam", what: "Cleaning for offices" }));
+assert.ok(!isAbroad({ where: "Northern Ireland", what: "Cleaning for offices" }) && !isAbroad({ where: "Reading", what: "Cleaning" }));
 
 console.log("contract leads: all checks pass");

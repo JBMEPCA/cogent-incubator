@@ -158,11 +158,11 @@ function scheduledExtras(now) {
   // morning it reads the day's public notices, which is a few seconds' work and
   // means Tuesday starts with the week already in hand. On Tuesday it also
   // checks, publishes and emails the list. That outlasts one request, because
-  // the government's register makes callers wait, so it has six goes and each
-  // carries on from the last. The 15:00 call only asks whether it finished: a
+  // the government's register makes callers wait, so it has eight goes and each
+  // carries on from the last. The 16:00 call only asks whether it finished: a
   // long request ends in a 524 that nobody is told about, and this one does not.
-  if (hour === 8 || (weekday === "Tue" && hour >= 9 && hour <= 13)) extra.push("/api/cron/contract-leads");
-  if (weekday === "Tue" && hour === 15) extra.push("/api/cron/contract-leads?check=1");
+  if (hour === 8 || (weekday === "Tue" && hour >= 9 && hour <= 15)) extra.push("/api/cron/contract-leads");
+  if (weekday === "Tue" && hour === 16) extra.push("/api/cron/contract-leads?check=1");
 
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
