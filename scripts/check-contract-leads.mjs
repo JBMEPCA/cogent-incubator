@@ -3,7 +3,7 @@
 //   node --import ./scripts/_register.mjs scripts/check-contract-leads.mjs
 import assert from "node:assert/strict";
 import { firmName, lengthOf, merge, slim, stageOf, winnerText, withoutRepeats } from "../lib/contract-notices.js";
-import { LEADS, candidates, isAbroad, issueFault, rowFault, strayNumbers, whyFault } from "../lib/contract-leads.js";
+import { LEADS, candidates, isAbroad, issueFault, spread, rowFault, strayNumbers, whyFault } from "../lib/contract-leads.js";
 
 const now = new Date("2026-12-22T10:00:00Z");
 const notice = (over = {}, tender = {}) => ({
@@ -73,5 +73,13 @@ assert.match(issueFault(issue(40, 2), null, now), /show first/);
 
 assert.ok(isAbroad({ where: "Vietnam", what: "Cleaning for offices" }));
 assert.ok(!isAbroad({ where: "Northern Ireland", what: "Cleaning for offices" }) && !isAbroad({ where: "Reading", what: "Cleaning" }));
+
+const inTrade = (trade, day) => ({ copy: { trade }, n: { date: `2026-12-${day}` } });
+const many = [inTrade("A", "01"), inTrade("A", "02"), inTrade("A", "03"), inTrade("B", "01")];
+assert.deepEqual(spread(many, { trades: ["A", "B"], atMost: 2 }), [many[2], many[3]]);
+assert.equal(spread(many, { trades: ["A", "B"] }).length, 4);
+const priced = { stage: "open", value: 90_000, small: true, buyer: "x", codes: [], date: "2026-12-16", end: "2027-01-20T12:00:00Z" };
+const pool = { notices: { a: { ...priced, title: "a" }, b: { ...priced, title: "b", value: 0 }, c: { ...priced, title: "c", small: false }, d: { ...priced, title: "d", value: 300_000 } } };
+assert.deepEqual(candidates(pool, LEADS["smart-sme"], new Date("2026-12-17")).open.map((n) => n.title), ["a"]);
 
 console.log("contract leads: all checks pass");
