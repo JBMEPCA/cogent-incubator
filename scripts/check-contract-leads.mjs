@@ -78,8 +78,8 @@ const inTrade = (trade, day) => ({ copy: { trade }, n: { date: `2026-12-${day}` 
 const many = [inTrade("A", "01"), inTrade("A", "02"), inTrade("A", "03"), inTrade("B", "01")];
 assert.deepEqual(spread(many, { trades: ["A", "B"], atMost: 2 }), [many[2], many[3]]);
 assert.equal(spread(many, { trades: ["A", "B"] }).length, 4);
-const priced = { stage: "open", value: 90_000, small: true, buyer: "x", codes: [], date: "2026-12-16", end: "2027-01-20T12:00:00Z" };
-const pool = { notices: { a: { ...priced, title: "a" }, b: { ...priced, title: "b", value: 0 }, c: { ...priced, title: "c", small: false }, d: { ...priced, title: "d", value: 300_000 } } };
-assert.deepEqual(candidates(pool, LEADS["smart-sme"], new Date("2026-12-17")).open.map((n) => n.title), ["a"]);
+const fair = { stage: "open", value: 90_000, small: true, buyer: "x", codes: [], date: "2026-12-16", end: "2027-01-20T12:00:00Z" };
+const small = { notices: { a: { ...fair, title: "a" }, b: { ...fair, title: "b", value: 0 }, c: { ...fair, title: "c", small: false }, d: { ...fair, title: "d", value: 300_000 } } };
+assert.deepEqual(candidates(small, LEADS["smart-sme"], new Date("2026-12-17")).open.map((n) => n.title), ["a"]);
 
 console.log("contract leads: all checks pass");
