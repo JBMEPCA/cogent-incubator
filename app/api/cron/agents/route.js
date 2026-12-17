@@ -1,5 +1,5 @@
 import { forEachSite, cronGuard, activeSites } from "@/lib/cron";
-import { prisma } from "@/lib/prisma";
+import { fleetRead } from "@/lib/prisma";
 import { getSiteContext } from "@/lib/site";
 import { ensureAgents, reapStaleRuns, recoverBlocked } from "@/lib/agents/runtime";
 import { runResearcher } from "@/lib/agents/researcher";
@@ -82,7 +82,10 @@ export async function GET(request) {
   // in their own stage: counting either would push a title down the worker
   // queue for work that did not use a worker slot.
   const FLEET_DEADLINE_MS = 75_000;
-  const lastTurn = await prisma.agentRun.groupBy({
+  // fleetRead() is the one sanctioned cross-title read: the guard on tenanted
+  // models rejects an unscoped agentRun.groupBy outright, and looping fifteen
+  // titles to order fifteen titles would be absurd.
+  const lastTurn = await fleetRead().agentRun.groupBy({
     by: ["siteId"],
     where: {
       trigger: { not: "press" },
