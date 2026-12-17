@@ -1,4 +1,5 @@
 import { forEachSite, cronGuard, activeSites } from "@/lib/cron";
+import { prisma } from "@/lib/prisma";
 import { getSiteContext } from "@/lib/site";
 import { ensureAgents, reapStaleRuns, recoverBlocked } from "@/lib/agents/runtime";
 import { runResearcher } from "@/lib/agents/researcher";
@@ -60,11 +61,41 @@ export async function GET(request) {
   // loop stops STARTING titles at 75s and leaves the rest to the next tick,
   // which is half an hour away and does the same thing.
   //
-  // The order rotates by tick, because with a fixed one the titles at the end
-  // of the list would be the only ones ever deferred.
+  // LEAST RECENTLY SERVED FIRST, not a clock rotation.
+  //
+  // The order used to advance one place every thirty minutes. That shares the
+  // deadline fairly only if every title costs the same, and they do not: a full
+  // draft is 35-60s and a press check is seconds, so a title sitting behind two
+  // expensive ones was deferred again, and again, and its position moved in
+  // lockstep with the titles in front of it so it never caught up. In the week
+  // to 17 December 2026 Travel Business News averaged one worker run every 5.1
+  // hours against Stadium's 0.6 and published nothing at all for six days,
+  // while Dental managed one article.
+  //
+  // Sorting by each title's own last turn is self-correcting: whoever has
+  // waited longest leads the next tick whatever it costs, and a title that has
+  // just been served goes to the back by construction. Nothing can be starved
+  // for more than one pass of the fleet.
+  //
+  // press runs are excluded because the press desk has its own five-minute cron
+  // and never comes out of this budget, and director runs because they happen
+  // in their own stage: counting either would push a title down the worker
+  // queue for work that did not use a worker slot.
   const FLEET_DEADLINE_MS = 75_000;
-  const offset = Math.floor(Date.now() / 18e5) % contexts.length;
-  const ordered = contexts.slice(offset).concat(contexts.slice(0, offset));
+  const lastTurn = await prisma.agentRun.groupBy({
+    by: ["siteId"],
+    where: {
+      trigger: { not: "press" },
+      agentKey: { not: "director" },
+      startedAt: { gte: new Date(Date.now() - 7 * 864e5) },
+    },
+    _max: { startedAt: true },
+  });
+  // A title with no worker run in the window sorts to 0, which is the front.
+  const servedAt = new Map(lastTurn.map((r) => [r.siteId, r._max.startedAt?.getTime() ?? 0]));
+  const ordered = [...contexts].sort(
+    (a, b) => (servedAt.get(a.site.id) ?? 0) - (servedAt.get(b.site.id) ?? 0)
+  );
 
   const started = Date.now();
   const fleet = [];
