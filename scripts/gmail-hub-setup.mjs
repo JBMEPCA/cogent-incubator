@@ -1,5 +1,10 @@
 // One-time Gmail configuration for the hub inbox.
 //
+// Run scripts/hub-add-titles.mjs --apply and scripts/hub-notices.mjs --apply
+// straight after this one. The never-spam rules below put bounces and
+// newsletter auto-replies back in the inbox (see lib/hub-rules.js, 17 Dec
+// 2026), and those two scripts replace them with the versions that do not.
+//
 // To ADD A TITLE, use scripts/hub-add-titles.mjs instead: it is additive and
 // copes with forwarding that Google leaves pending. This script prunes, and is
 // kept for rebuilding the rules from scratch.

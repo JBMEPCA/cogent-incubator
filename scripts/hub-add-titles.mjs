@@ -30,6 +30,7 @@ import { PrismaClient } from "@prisma/client";
 import { decryptJson } from "../lib/crypto.js";
 import { getGoogleAccessToken } from "../lib/google.js";
 import { TITLE_LABEL } from "../lib/inbox-labels.js";
+import { BOUNCE_FROM, forwardedCopies } from "../lib/hub-rules.js";
 
 const HUB = process.env.GMAIL_HUB || "jb@smartsme.co.uk";
 const APPLY = process.argv.includes("--apply");
@@ -222,15 +223,16 @@ for (const t of titles) {
   labelId.set(t.label, made.id);
 }
 
-const feederList = feeders.map((t) => t.email).join(" OR ");
-const forwardedQuery = `to:(${feederList}) OR cc:(${feederList}) OR deliveredto:(${feederList})`;
+const forwardedQueries = forwardedCopies(feeders.map((t) => t.email));
+// The hub's own version of the interview rule: a bounced question is not a reply.
+const HUB_INTERVIEW = `${INTERVIEW_INBOUND} -${BOUNCE_FROM}`;
 
 const hubWanted = [
-  { what: "never spam: interview replies (inbound only)", criteria: { query: INTERVIEW_INBOUND }, action: { removeLabelIds: ["SPAM"] } },
-  { what: "never spam: bounces", criteria: { query: BOUNCES }, action: { removeLabelIds: ["SPAM"] } },
+  { what: "never spam: interview replies (inbound only)", criteria: { query: HUB_INTERVIEW }, action: { removeLabelIds: ["SPAM"] } },
+  // Bounces, newsletter auto-replies and website notices: scripts/hub-notices.mjs.
   // A forwarded copy is re-delivered by us, so SPF and DKIM no longer align at
   // the second hop and Gmail can score a real reply as spam. It did, on 9 Sep.
-  { what: `never spam: copies forwarded from ${feeders.length} titles`, criteria: { query: forwardedQuery }, action: { removeLabelIds: ["SPAM"] } },
+  ...forwardedQueries.map((query, i) => ({ what: `never spam: forwarded copies, part ${i + 1}`, criteria: { query }, action: { removeLabelIds: ["SPAM"] } })),
 ];
 for (const t of titles) {
   // The same press-aware form the live rules use: jb@ is the person, press@ the
@@ -256,9 +258,12 @@ await reconcile(
   (f) =>
     onlyUnspam(f) &&
     // the unsafe interview rule, by exact match
+    // these put bounces back in the inbox; see lib/hub-rules.js
     (f.criteria?.query === INTERVIEW_SUBJECTS ||
+      f.criteria?.query === INTERVIEW_INBOUND ||
+      f.criteria?.query === BOUNCES ||
       // an older forwarded-copies rule that lists fewer titles than this one
-      (/^to:\(jb@/.test(f.criteria?.query || "") && /deliveredto:\(/.test(f.criteria?.query || "") && f.criteria.query !== forwardedQuery))
+      (/^\(?to:\(jb@/.test(f.criteria?.query || "") && /deliveredto:\(/.test(f.criteria?.query || "") && !forwardedQueries.includes(f.criteria.query)))
 );
 
 const sendAs = (await api(hub, "/settings/sendAs")).sendAs || [];
