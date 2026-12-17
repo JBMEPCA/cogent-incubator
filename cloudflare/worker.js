@@ -154,6 +154,16 @@ function scheduledExtras(now) {
     extra.push("/api/cron/subscriber-drip?mode=import");
   }
 
+  // The contract list (lib/contract-leads.js, switched in App settings). Every
+  // morning it reads the day's public notices, which is a few seconds' work and
+  // means Tuesday starts with the week already in hand. On Tuesday it also
+  // checks, publishes and emails the list. That outlasts one request, because
+  // the government's register makes callers wait, so it has five goes and each
+  // carries on from the last. The 14:00 call only asks whether it finished: a
+  // long request ends in a 524 that nobody is told about, and this one does not.
+  if (hour === 8 || (weekday === "Tue" && hour >= 9 && hour <= 12)) extra.push("/api/cron/contract-leads");
+  if (weekday === "Tue" && hour === 14) extra.push("/api/cron/contract-leads?check=1");
+
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
     // credits, every run answered "only -11 verification credits left, need
@@ -394,6 +404,7 @@ async function runAll(env, now = new Date(), steps = null) {
     "/api/cron/trending",
     // Reads each title's new posts with a short model call per post; up to 240s.
     "/api/cron/supplier-catchup",
+    "/api/cron/contract-leads",
   ];
   const stillWorking = (r) => r.status === 524 && LONG_RUNNING.some((path) => r.path.startsWith(path));
   const failures = results.filter((r) => (r.error || r.status >= 400) && !stillWorking(r));
