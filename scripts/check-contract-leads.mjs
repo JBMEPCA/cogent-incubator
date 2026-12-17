@@ -61,6 +61,7 @@ assert.match(rowFault({ ...row, trade: "Plumbing" }, n, cfg), /trade/);
 assert.deepEqual(strayNumbers("Runs from April 2027 for 3 years", n), []);
 assert.match(whyFault("Three schools in one go, worth about £90,000 a year to the winner.", n), /prices/);
 assert.match(whyFault("Covers 45 buildings, which suits a firm with a mobile team.", n), /45/);
+assert.match(whyFault("A catering contract worth about 1.9m a year, open to new ideas.", n), /sum of money/);
 
 // When last week's list must stay up
 const rows = (c) => Array.from({ length: c }, (_, i) => ({ title: `t${i}`, url: `u${i}`, end: "2027-01-20T12:00:00Z" }));
