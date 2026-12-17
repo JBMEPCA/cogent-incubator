@@ -8,17 +8,19 @@ import { cronGuard, forEachSite } from "@/lib/cron";
 import { runInboxLabels, titleAddresses } from "@/lib/inbox-labels";
 
 export const dynamic = "force-dynamic";
-// 300, not 60: the sweep runs every title in turn and then labels the hub
-// inbox, and with fifteen titles it hit 60s on every run (17 Dec 2026), so the
-// labels, which come last, never happened.
+// 300 because one interview write-up can take two minutes (17 Dec 2026).
 export const maxDuration = 300;
 
 // No new title starts after this. Cloudflare stops waiting at about 100s and
 // its worker then emails JB that this step failed, so the usual run should end
-// before that with the labelling (20s at most) still to come. The 300 is for a
-// title that is part-way through drafting. activeSites() starts from a
-// different title each hour, so the ones left over lead a later run.
+// before that. The 300 is for a title that is part-way through drafting.
+// activeSites() starts from a different title each hour, so the ones left over
+// lead a later run.
 const SWEEP_MS = 60_000;
+// The hub inbox labels run alongside the sweep, on their own clock.
+const LABELS_MS = 60_000;
+
+const secs = (since) => `${((Date.now() - since) / 1000).toFixed(1)}s`;
 
 /**
  * The interview franchise, once an hour.
@@ -53,12 +55,37 @@ export async function GET(request) {
   }
 
   const startedAt = Date.now();
+
+  // The hub inbox rides along here rather than on a cron trigger of its own.
+  // It is mail work on an hourly route that already exists, and adding a
+  // trigger would mean a wrangler deploy, which has previous for wiping the
+  // worker's dashboard-set variables and taking the whole fleet's ticks with
+  // it. Fleet-wide, so it runs once, not inside the per-title loop.
+  //
+  // Started BEFORE the sweep and not waited for. It used to come last, and the
+  // sweep timed out on every run for days, so the labels never happened
+  // (17 Dec 2026). It logs its own result for the same reason: the response at
+  // the bottom is never reached on a run that is cut off. It cannot reject, so
+  // a Gmail hiccup does not turn a good sweep into a 500.
+  const labelling = runInboxLabels({ budgetMs: LABELS_MS })
+    .catch((e) => ({ available: false, reason: e.message?.slice(0, 200) }))
+    .then((inbox) => {
+      console.log(
+        `interviews: inbox ${inbox.available ? `labelled, ${inbox.messages} messages${inbox.truncated ? " (cut short)" : ""}, needs reply ${JSON.stringify(inbox.needsReply)}` : `skipped: ${inbox.reason}`}, ${secs(startedAt)}`
+      );
+      return inbox;
+    });
+
   try {
     const sweep = await forEachSite(async ({ site }) => {
         if (Date.now() - startedAt > SWEEP_MS) return { skipped: "out of time this hour" };
+        // Start as well as finish, so a run that is cut off names its culprit.
+        const titleStart = Date.now();
+        console.log(`interviews: ${site.slug} started at ${secs(startedAt)}`);
+        try {
         const { creds } = await siteCredentials(site.id);
         const db = forSite(site.id);
-        return runInterviewSweep(site, {
+        return await runInterviewSweep(site, {
           db,
           creds,
           anthropic,
@@ -67,8 +94,9 @@ export async function GET(request) {
           // Drafting is injected rather than imported inside the sweep, so the
           // sweep stays testable without a WordPress account and a model key.
           draft: creds?.wordpress
-            ? (target, ctx) =>
-                draftInterviewArticle(site, target, {
+            ? (target, ctx) => {
+                console.log(`interviews: ${site.slug} drafting ${target.company} at ${secs(startedAt)}`);
+                return draftInterviewArticle(site, target, {
                   db,
                   anthropic,
                   wp: creds.wordpress,
@@ -77,34 +105,19 @@ export async function GET(request) {
                   houseStyle: houseStyle(site),
                   publish: publishToWordPress,
                   makeArticle: (data) => db.article.create({ data }),
-                })
+                });
+              }
             : null,
         });
+        } finally {
+          console.log(`interviews: ${site.slug} finished in ${secs(titleStart)}`);
+        }
     });
 
-    // The hub inbox rides along here rather than on a cron trigger of its own.
-    // It is mail work on an hourly route that already exists, and adding a
-    // trigger would mean a wrangler deploy, which has previous for wiping the
-    // worker's dashboard-set variables and taking the whole fleet's ticks with
-    // it. Fleet-wide, so it runs once after the per-title loop, not inside it.
-    //
-    // Isolated deliberately: labelling is a convenience for JB, the interview
-    // sweep is the franchise. A Gmail hiccup must not turn a good sweep into a
-    // 500 that Cloudflare records as a failed tick.
-    let inbox;
-    try {
-      inbox = await runInboxLabels();
-    } catch (e) {
-      inbox = { available: false, reason: e.message?.slice(0, 200) };
-    }
+    const inbox = await labelling;
 
-    // One line in the logs, so whether the labels ran is not a guess.
     const notReached = sweep.results.filter((x) => x.skipped === "out of time this hour").length;
-    console.log(
-      `interviews: ${sweep.sites - notReached}/${sweep.sites} titles, ${sweep.failed} failed, ` +
-        `inbox ${inbox.available ? `${inbox.messages} messages${inbox.truncated ? " (cut short)" : ""}` : `skipped: ${inbox.reason}`}, ` +
-        `${Math.round((Date.now() - startedAt) / 1000)}s`
-    );
+    console.log(`interviews: ${sweep.sites - notReached}/${sweep.sites} titles, ${sweep.failed} failed, ${secs(startedAt)}`);
     return Response.json({ ...sweep, inbox });
   } catch (e) {
     return Response.json({ error: e.message }, { status: 500 });
