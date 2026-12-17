@@ -8,7 +8,17 @@ import { cronGuard, forEachSite } from "@/lib/cron";
 import { runInboxLabels, titleAddresses } from "@/lib/inbox-labels";
 
 export const dynamic = "force-dynamic";
-export const maxDuration = 60;
+// 300, not 60: the sweep runs every title in turn and then labels the hub
+// inbox, and with fifteen titles it hit 60s on every run (17 Dec 2026), so the
+// labels, which come last, never happened.
+export const maxDuration = 300;
+
+// No new title starts after this. Cloudflare stops waiting at about 100s and
+// its worker then emails JB that this step failed, so the usual run should end
+// before that with the labelling (20s at most) still to come. The 300 is for a
+// title that is part-way through drafting. activeSites() starts from a
+// different title each hour, so the ones left over lead a later run.
+const SWEEP_MS = 60_000;
 
 /**
  * The interview franchise, once an hour.
@@ -42,8 +52,10 @@ export async function GET(request) {
     fleetAddresses = [];
   }
 
+  const startedAt = Date.now();
   try {
     const sweep = await forEachSite(async ({ site }) => {
+        if (Date.now() - startedAt > SWEEP_MS) return { skipped: "out of time this hour" };
         const { creds } = await siteCredentials(site.id);
         const db = forSite(site.id);
         return runInterviewSweep(site, {
@@ -86,6 +98,13 @@ export async function GET(request) {
       inbox = { available: false, reason: e.message?.slice(0, 200) };
     }
 
+    // One line in the logs, so whether the labels ran is not a guess.
+    const notReached = sweep.results.filter((x) => x.skipped === "out of time this hour").length;
+    console.log(
+      `interviews: ${sweep.sites - notReached}/${sweep.sites} titles, ${sweep.failed} failed, ` +
+        `inbox ${inbox.available ? `${inbox.messages} messages${inbox.truncated ? " (cut short)" : ""}` : `skipped: ${inbox.reason}`}, ` +
+        `${Math.round((Date.now() - startedAt) / 1000)}s`
+    );
     return Response.json({ ...sweep, inbox });
   } catch (e) {
     return Response.json({ error: e.message }, { status: 500 });
