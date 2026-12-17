@@ -3,7 +3,7 @@ import FleetNav from "@/app/components/FleetNav";
 import SubTabs, { FLEET_EDITORIAL_TABS } from "@/app/components/SubTabs";
 import SiteMark from "@/app/components/SiteMark";
 import { prisma, fleetRead } from "@/lib/prisma";
-import { interviewStats, STATUS_LABEL } from "@/lib/interviews";
+import { interviewStats, needsPerson, STATUS_LABEL } from "@/lib/interviews";
 import Scroller from "@/app/components/Scroller";
 
 export const dynamic = "force-dynamic";
@@ -209,7 +209,14 @@ function FleetTable({ rows, dateField, dateLabel }) {
               <td style={{ padding: "8px 10px", color: "var(--muted)" }}>{t.company}</td>
               <td style={{ padding: "8px 10px", color: "var(--muted)" }}>{fmtDateTime(t[dateField])}</td>
               <td style={{ padding: "8px 10px" }}>
-                <span className={`chip ${STATUS_CHIP[t.status]}`}>{STATUS_LABEL[t.status]}</span>
+                {needsPerson(t) ? (
+                  <>
+                    <span className="chip chip-monetise">Needs a person</span>
+                    <div className="micro" style={{ color: "var(--muted)" }}>{needsPerson(t)}</div>
+                  </>
+                ) : (
+                  <span className={`chip ${STATUS_CHIP[t.status]}`}>{STATUS_LABEL[t.status]}</span>
+                )}
               </td>
             </tr>
           ))}

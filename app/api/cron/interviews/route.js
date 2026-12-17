@@ -55,6 +55,9 @@ export async function GET(request) {
   }
 
   const startedAt = Date.now();
+  // One write-up per run. Each takes up to two minutes, and on 17 Dec 2026
+  // three of them left time for six titles out of fifteen.
+  let draftTried = false;
 
   // The hub inbox rides along here rather than on a cron trigger of its own.
   // It is mail work on an hourly route that already exists, and adding a
@@ -94,7 +97,9 @@ export async function GET(request) {
           // Drafting is injected rather than imported inside the sweep, so the
           // sweep stays testable without a WordPress account and a model key.
           draft: creds?.wordpress
-            ? (target, ctx) => {
+            ? async (target, ctx) => {
+                if (draftTried) return { drafted: false, deferred: true };
+                draftTried = true;
                 console.log(`interviews: ${site.slug} drafting ${target.company} at ${secs(startedAt)}`);
                 return draftInterviewArticle(site, target, {
                   db,
