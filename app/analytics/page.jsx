@@ -23,7 +23,7 @@ export const dynamic = "force-dynamic";
 // The LinkedIn Refresh button waits on Make for five calls a title.
 // (It is the only thing that fetches LinkedIn figures; nothing refreshes them
 // on its own.)
-export const maxDuration = 60;
+export const maxDuration = 300;
 
 // Every title's numbers on one screen.
 //
@@ -967,11 +967,11 @@ export default async function GroupAnalyticsPage({ searchParams }) {
           {(li.errors.length > 0 || li.partial.length > 0) && (
             <div className="panel" style={{ borderColor: "rgba(251,191,36,0.4)", padding: "14px 18px" }}>
               <p style={{ margin: "0 0 6px", color: "var(--muted)", fontSize: 13 }}>
-                <strong style={{ color: "var(--neon-amber)" }}>LinkedIn did not answer everything.</strong> Totals count
-                only what came back.
+                <strong style={{ color: "var(--neon-amber)" }}>LinkedIn did not answer everything.</strong> Totals use
+                the last good figure where there is one, and leave out the rest.
               </p>
               <ul style={{ margin: 0, paddingLeft: 18, color: "var(--muted)", fontSize: 12.5 }}>
-                {[...li.errors, ...li.partial].slice(0, 8).map((e, i) => (
+                {[...li.errors, ...li.partial].map((e, i) => (
                   <li key={i} style={{ marginBottom: 3 }}>{e}</li>
                 ))}
               </ul>
