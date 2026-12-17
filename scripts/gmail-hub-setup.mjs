@@ -356,10 +356,12 @@ hubFilters.push({
 });
 
 // The certainties: an address that cannot receive a reply, and mail carrying a
-// List-Id. Neither is ever a person writing to us.
+// List-Id. Neither is ever a person writing to us, with one exception: Smart
+// SME's website sends its enquiries and subscriber alerts from noreply@ straight
+// into this mailbox, and this rule hid ten enquiries until 17 Dec 2026.
 hubFilters.push({
   what: `no-reply senders and mailing lists${noiseWord}`,
-  criteria: { query: `(from:(no-reply OR noreply OR donotreply OR do-not-reply) OR list:*) ${NEVER_BIN}` },
+  criteria: { query: `(from:(no-reply OR noreply OR donotreply OR do-not-reply) OR list:*) ${NEVER_BIN} -from:noreply@smartsme.co.uk` },
   action: noiseAction(),
 });
 
