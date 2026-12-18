@@ -166,6 +166,15 @@ function scheduledExtras(now) {
   if (hour === 8 || (listDay && hour >= 9 && hour <= 15)) extra.push("/api/cron/contract-leads");
   if (listDay && hour === 16) extra.push("/api/cron/contract-leads?check=1");
 
+  // Inspection Watch (lib/inspection-watch.js, switched in App settings). Three
+  // times a day it reads the nursery report cards Ofsted has published since,
+  // about two seconds each. On the first Monday of the month it builds and
+  // publishes the edition, with every hour from 09:00 to 15:00 to finish, and
+  // the 16:00 call only asks whether it did.
+  const firstMonday = weekday === "Mon" && Number(new Date().toLocaleDateString("en-GB", { timeZone: "Europe/London", day: "numeric" })) <= 7;
+  if ([7, 13, 19].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/inspection-watch");
+  if (firstMonday && hour === 16) extra.push("/api/cron/inspection-watch?check=1");
+
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
     // credits, every run answered "only -11 verification credits left, need
@@ -407,6 +416,7 @@ async function runAll(env, now = new Date(), steps = null) {
     // Reads each title's new posts with a short model call per post; up to 240s.
     "/api/cron/supplier-catchup",
     "/api/cron/contract-leads",
+    "/api/cron/inspection-watch",
   ];
   const stillWorking = (r) => r.status === 524 && LONG_RUNNING.some((path) => r.path.startsWith(path));
   const failures = results.filter((r) => (r.error || r.status >= 400) && !stillWorking(r));
