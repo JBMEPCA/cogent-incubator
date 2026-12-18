@@ -16,7 +16,8 @@
    "count": 26,
    "proof": "Supply of 26 x New Petrol Self-Charging Hybrid Cars for outright purchase",
    "free": 1,
-   "why": "Bought outright, new, to the maker's own specification."
+   "why": "Bought outright, new, to the maker's own specification.",
+   "winner": "Greenhous Group"
   },
   {
    "id": "115406",
@@ -25,7 +26,8 @@
    "what": "Light 4x4s",
    "who": "Nottinghamshire Fire and Rescue",
    "count": 4,
-   "proof": "4 x light 4x4 vehicles"
+   "proof": "4 x light 4x4 vehicles",
+   "winner": "Toyota (GB)"
   },
   {
    "id": "111987",
@@ -67,7 +69,8 @@
    "what": "Electric workshop van",
    "who": "Avon Fire Authority",
    "count": 1,
-   "proof": "Purchase of a replacement Electric Workshop Van"
+   "proof": "Purchase of a replacement Electric Workshop Van",
+   "winner": "Euro Commercials"
   },
   {
    "id": "111609",
@@ -85,7 +88,8 @@
    "what": "Wheelchair-accessible minibuses",
    "who": "Hertfordshire County Council",
    "count": 6,
-   "proof": "purchase/replace 6 x Mobility Wheelchair Accessible Minibuses"
+   "proof": "purchase/replace 6 x Mobility Wheelchair Accessible Minibuses",
+   "winner": "Treka Bus"
   },
   {
    "id": "110568",
@@ -104,7 +108,8 @@
    "who": "East Suffolk Services",
    "count": 2,
    "proof": "Purchase of 2 pre-owned skip lorries",
-   "used": 1
+   "used": 1,
+   "winner": "Dawsongroup Environmental Municipal Civil"
   },
   {
    "id": "111957",
@@ -113,7 +118,8 @@
    "what": "7.5-tonne refuse truck",
    "who": "Redcar and Cleveland Council",
    "count": 1,
-   "proof": "Contract to purchase 1 x NTM K-Midi refuse collection body with a barlift fully fitted to an Isuzu 7.5t Chassis cab"
+   "proof": "Contract to purchase 1 x NTM K-Midi refuse collection body with a barlift fully fitted to an Isuzu 7.5t Chassis cab",
+   "winner": "NTM-GB"
   },
   {
    "id": "119672",
@@ -122,7 +128,8 @@
    "what": "7.5-tonne refuse trucks",
    "who": "Cotswold District Council",
    "count": 2,
-   "proof": "Supply of two 7.5t Refuse Collection Vehicles (RCV)"
+   "proof": "Supply of two 7.5t Refuse Collection Vehicles (RCV)",
+   "winner": "NTM-GB"
   },
   {
    "id": "119695",
@@ -155,7 +162,8 @@
    "what": "Vauxhall vans",
    "who": "Worcestershire County Council",
    "count": 4,
-   "proof": "COR26165 Vauxhall Vans x 4"
+   "proof": "COR26165 Vauxhall Vans x 4",
+   "winner": "Enterprise Rent-A-Car UK"
   },
   {
    "id": "116830",
@@ -166,7 +174,8 @@
    "count": 16,
    "proof": "supply, installation, and commissioning of 16 AC twin socket electric vehicle charging points",
    "free": 1,
-   "why": "Fitted, with the groundworks, electrical work and a warranty in the price."
+   "why": "Fitted, with the groundworks, electrical work and a warranty in the price.",
+   "winner": "Plug (EV Stations)"
   },
   {
    "id": "111628",
@@ -175,7 +184,8 @@
    "what": "Chargers at Grays police station",
    "who": "Essex Police",
    "count": 2,
-   "proof": "Installation and remedial works for installing 2 EV Chargers"
+   "proof": "Installation and remedial works for installing 2 EV Chargers",
+   "winner": "J.W. Steele & Sons"
   },
   {
    "id": "112766",
@@ -211,7 +221,8 @@
    "what": "Vehicle tracking",
    "who": "City Hospitals Independent Commercial Enterprises",
    "count": 0,
-   "proof": "Provision of Vehicle Tracking System"
+   "proof": "Provision of Vehicle Tracking System",
+   "winner": "Samsara"
   }
  ]
 }
