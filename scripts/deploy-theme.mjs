@@ -77,7 +77,16 @@ function walk(dir, base = "") {
   return out;
 }
 
-const files = walk(from);
+// --files= uploads only the paths named, in that order, for a change that must
+// not carry the rest of the theme with it (a live parent that differs from the
+// repo in files this change does not touch). Any name that is not there stops it.
+const only = (arg("files") || "").split(",").map((f) => f.trim()).filter(Boolean);
+const missing = only.filter((f) => !fs.existsSync(path.join(from, f)));
+if (missing.length) {
+  console.error(`Not in ${from}: ${missing.join(", ")}`);
+  process.exit(1);
+}
+const files = only.length ? only : walk(from);
 const dirs = [...new Set(files.map((f) => path.posix.dirname(f)).filter((d) => d !== "."))].sort();
 // --to overrides the credential's themePath. The shared parent theme lives
 // beside the title's own directory rather than inside it, so deploying it needs

@@ -81,6 +81,7 @@ for (const slug of slugs) {
         `--site=${slug}`,
         `--from=${PARENT_DIR}`,
         `--to=${to}`,
+        ...(arg("files") ? [`--files=${arg("files")}`] : []),
         ...(DRY ? ["--dry-run"] : []),
       ],
       { cwd: repo, stdio: "inherit" }
