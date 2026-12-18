@@ -175,6 +175,14 @@ function scheduledExtras(now) {
   if ([7, 13, 19].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/inspection-watch");
   if (firstMonday && hour === 16) extra.push("/api/cron/inspection-watch?check=1");
 
+  // The UK Airport League Table (lib/airport-league.js, switched in App
+  // settings). The CAA puts out each month on no fixed day, so it looks once a
+  // day and builds the table the day both files are out. The later hours only
+  // carry on a month that was found and not finished; otherwise they cost one
+  // database read. The 16:00 call only asks whether anything is overdue.
+  if (hour >= 10 && hour <= 15) extra.push("/api/cron/airport-league");
+  if (hour === 16) extra.push("/api/cron/airport-league?check=1");
+
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
     // credits, every run answered "only -11 verification credits left, need
