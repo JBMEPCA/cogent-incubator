@@ -3,7 +3,7 @@ import Header from "@/app/components/Header";
 import SubTabs, { CONTENT_TABS } from "@/app/components/SubTabs";
 import { notFound } from "next/navigation";
 import { getSiteContext } from "@/lib/site";
-import { interviewStats, interviewSetupHint, STATUS_LABEL, EMAIL_SOURCES } from "@/lib/interviews";
+import { interviewStats, interviewSetupHint, needsPerson, STATUS_LABEL, EMAIL_SOURCES } from "@/lib/interviews";
 import Scroller from "@/app/components/Scroller";
 
 export const dynamic = "force-dynamic";
@@ -123,8 +123,17 @@ export default async function InterviewsPage({ params }) {
                     <span className="micro" style={{ color: "var(--muted)" }}>
                       {t.personRole ? `${t.personRole}, ` : ""}{t.company}
                     </span>
-                    <span className={`chip ${STATUS_CHIP[t.status]}`}>{STATUS_LABEL[t.status]}</span>
+                    {needsPerson(t) ? (
+                      <span className="chip chip-monetise">Needs a person</span>
+                    ) : (
+                      <span className={`chip ${STATUS_CHIP[t.status]}`}>{STATUS_LABEL[t.status]}</span>
+                    )}
                   </div>
+                  {needsPerson(t) && (
+                    <div className="micro" style={{ color: "var(--neon-amber)", marginTop: 4 }}>
+                      Could not be written up automatically: {needsPerson(t)}
+                    </div>
+                  )}
                   {t.replyBody && (
                     <p style={{ fontSize: 13, color: "var(--muted)", margin: "10px 0 0", whiteSpace: "pre-wrap" }}>
                       {t.replyBody.slice(0, 1200)}
