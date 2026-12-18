@@ -1,0 +1,217 @@
+{
+ "period": "between November and mid-December 2026",
+ "notes": [
+  {
+   "title": "Two councils, similar trucks, {119672-111957} apart",
+   "text": "Cotswold District Council paid {119672.each} each for two 7.5-tonne refuse trucks from {119672.winner}. Redcar and Cleveland Council paid {111957.each} for one from the same supplier. The bodies and chassis may differ, and Redcar signed in {111957.signed}, Cotswold in {119672.signed}."
+  }
+ ],
+ "picks": [
+  {
+   "id": "111464",
+   "ocid": "ocds-h6vhtk-06a841",
+   "kind": "car",
+   "what": "Petrol self-charging hybrid cars",
+   "who": "Stoke-on-Trent City Council",
+   "count": 26,
+   "proof": "Supply of 26 x New Petrol Self-Charging Hybrid Cars for outright purchase",
+   "free": 1,
+   "why": "Bought outright, new, to the maker's own specification."
+  },
+  {
+   "id": "115406",
+   "ocid": "ocds-h6vhtk-07cbc9",
+   "kind": "4x4",
+   "what": "Light 4x4s",
+   "who": "Nottinghamshire Fire and Rescue",
+   "count": 4,
+   "proof": "4 x light 4x4 vehicles"
+  },
+  {
+   "id": "111987",
+   "ocid": "ocds-h6vhtk-07c459",
+   "kind": "4x4",
+   "what": "Volvo XC60s with blue-light conversion",
+   "who": "Shropshire Fire and Rescue",
+   "count": 16,
+   "proof": "for the supply of 16 Volvo XC60 B5"
+  },
+  {
+   "id": "117491",
+   "ocid": "ocds-h6vhtk-07d045",
+   "kind": "4x4",
+   "what": "Used commercial 4x4s for an airport",
+   "who": "City of Doncaster Council",
+   "count": 4,
+   "proof": "Supply of 4 commercial 4x4 used vehicles",
+   "used": 1
+  },
+  {
+   "id": "110570",
+   "ocid": "ocds-h6vhtk-07c146",
+   "kind": "van",
+   "what": "Ford Transit Couriers, eight electric and one diesel",
+   "who": "Northumberland County Council",
+   "count": 9,
+   "proof": "Purchase of 2 x Ford Transit E-courier 210, 1 x Ford Transit Courier Diesel 1.5 & 6 x Ford Transit E-courier",
+   "numbers": [
+    2,
+    1,
+    6
+   ]
+  },
+  {
+   "id": "116369",
+   "ocid": "ocds-h6vhtk-07cdeb",
+   "kind": "van",
+   "what": "Electric workshop van",
+   "who": "Avon Fire Authority",
+   "count": 1,
+   "proof": "Purchase of a replacement Electric Workshop Van"
+  },
+  {
+   "id": "111609",
+   "ocid": "ocds-h6vhtk-07c37d",
+   "kind": "minibus",
+   "what": "17-seat minibuses",
+   "who": "Stockton-on-Tees Council",
+   "count": 5,
+   "proof": "Supply and delivery of five new 17-seat minibuses"
+  },
+  {
+   "id": "115664",
+   "ocid": "ocds-h6vhtk-07c372",
+   "kind": "minibus",
+   "what": "Wheelchair-accessible minibuses",
+   "who": "Hertfordshire County Council",
+   "count": 6,
+   "proof": "purchase/replace 6 x Mobility Wheelchair Accessible Minibuses"
+  },
+  {
+   "id": "110568",
+   "ocid": "ocds-h6vhtk-07c145",
+   "kind": "truck",
+   "what": "Iveco 7-tonne tipper",
+   "who": "Northumberland County Council",
+   "count": 1,
+   "proof": "Purchase of 1 Iveco Tipper 7T"
+  },
+  {
+   "id": "114455",
+   "ocid": "ocds-h6vhtk-07c9be",
+   "kind": "truck",
+   "what": "Used skip lorries",
+   "who": "East Suffolk Services",
+   "count": 2,
+   "proof": "Purchase of 2 pre-owned skip lorries",
+   "used": 1
+  },
+  {
+   "id": "111957",
+   "ocid": "ocds-h6vhtk-07c448",
+   "kind": "truck",
+   "what": "7.5-tonne refuse truck",
+   "who": "Redcar and Cleveland Council",
+   "count": 1,
+   "proof": "Contract to purchase 1 x NTM K-Midi refuse collection body with a barlift fully fitted to an Isuzu 7.5t Chassis cab"
+  },
+  {
+   "id": "119672",
+   "ocid": "ocds-h6vhtk-07d52d",
+   "kind": "truck",
+   "what": "7.5-tonne refuse trucks",
+   "who": "Cotswold District Council",
+   "count": 2,
+   "proof": "Supply of two 7.5t Refuse Collection Vehicles (RCV)"
+  },
+  {
+   "id": "119695",
+   "ocid": "ocds-h6vhtk-07d53c",
+   "kind": "truck",
+   "what": "Food waste trucks, one 7.5-tonne and three 12-tonne",
+   "who": "Cotswold District Council",
+   "count": 4,
+   "proof": "Supply of one 7.5t and three 12t vehicles",
+   "numbers": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "115794",
+   "ocid": "ocds-h6vhtk-0776d4",
+   "kind": "lease",
+   "what": "Wheelchair-accessible minibuses, fully maintained",
+   "who": "East Durham College",
+   "count": 5,
+   "proof": "Five (5) new minibuses",
+   "free": 1,
+   "why": "A five-year lease. Servicing, MOTs, breakdown cover and delivery are included."
+  },
+  {
+   "id": "113940",
+   "ocid": "ocds-h6vhtk-07c899",
+   "kind": "lease",
+   "what": "Vauxhall vans",
+   "who": "Worcestershire County Council",
+   "count": 4,
+   "proof": "COR26165 Vauxhall Vans x 4"
+  },
+  {
+   "id": "116830",
+   "ocid": "ocds-h6vhtk-06e19d",
+   "kind": "charger",
+   "what": "Twin-socket chargers at six sites",
+   "who": "Devon and Cornwall Police",
+   "count": 16,
+   "proof": "supply, installation, and commissioning of 16 AC twin socket electric vehicle charging points",
+   "free": 1,
+   "why": "Fitted, with the groundworks, electrical work and a warranty in the price."
+  },
+  {
+   "id": "111628",
+   "ocid": "ocds-h6vhtk-07b796",
+   "kind": "charger",
+   "what": "Chargers at Grays police station",
+   "who": "Essex Police",
+   "count": 2,
+   "proof": "Installation and remedial works for installing 2 EV Chargers"
+  },
+  {
+   "id": "112766",
+   "ocid": "ocds-h6vhtk-05f3af",
+   "kind": "tech",
+   "what": "Fleet management software",
+   "who": "Newcastle City Council",
+   "count": 0,
+   "proof": "cloud based Fleet Management System"
+  },
+  {
+   "id": "117923",
+   "ocid": "ocds-h6vhtk-07d133",
+   "kind": "tech",
+   "what": "Fleet management software",
+   "who": "Southampton City Council",
+   "count": 0,
+   "proof": "Key2 fleet management system"
+  },
+  {
+   "id": "118650",
+   "ocid": "ocds-h6vhtk-07d2dc",
+   "kind": "tech",
+   "what": "Telematics and cameras for every council vehicle",
+   "who": "Isle of Wight Council",
+   "count": 0,
+   "proof": "Fleet Telematics for all council vehicles"
+  },
+  {
+   "id": "109286",
+   "ocid": "ocds-h6vhtk-07be9c",
+   "kind": "tech",
+   "what": "Vehicle tracking",
+   "who": "City Hospitals Independent Commercial Enterprises",
+   "count": 0,
+   "proof": "Provision of Vehicle Tracking System"
+  }
+ ]
+}
