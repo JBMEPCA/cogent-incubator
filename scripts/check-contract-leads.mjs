@@ -82,4 +82,7 @@ const fair = { stage: "open", value: 90_000, small: true, buyer: "x", codes: [],
 const small = { notices: { a: { ...fair, title: "a" }, b: { ...fair, title: "b", value: 0 }, c: { ...fair, title: "c", small: false }, d: { ...fair, title: "d", value: 300_000 } } };
 assert.deepEqual(candidates(small, LEADS["smart-sme"], new Date("2026-12-17")).open.map((n) => n.title), ["a"]);
 
+const signedSmall = { ...fair, title: "w", stage: "won", small: false, signed: true, winners: ["Firm"], value: 60_000, date: new Date(Date.now() - 2 * 864e5).toISOString() };
+assert.equal(candidates({ notices: { w: signedSmall } }, LEADS["smart-sme"], new Date()).won.length, 1);
+
 console.log("contract leads: all checks pass");
