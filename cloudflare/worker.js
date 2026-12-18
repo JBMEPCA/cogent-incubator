@@ -175,6 +175,12 @@ function scheduledExtras(now) {
   if ([7, 13, 19].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/inspection-watch");
   if (firstMonday && hour === 16) extra.push("/api/cron/inspection-watch?check=1");
 
+  // Dental Inspection Watch (lib/dental-inspection-watch.js, its own switch).
+  // CQC's site is slower, about fifteen seconds a report, so it reads at 08,
+  // 14 and 20, away from Nursery's hours; the build shares the first Monday.
+  if ([8, 14, 20].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/dental-inspection-watch");
+  if (firstMonday && hour === 16) extra.push("/api/cron/dental-inspection-watch?check=1");
+
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
     // credits, every run answered "only -11 verification credits left, need
@@ -417,6 +423,7 @@ async function runAll(env, now = new Date(), steps = null) {
     "/api/cron/supplier-catchup",
     "/api/cron/contract-leads",
     "/api/cron/inspection-watch",
+    "/api/cron/dental-inspection-watch",
   ];
   const stillWorking = (r) => r.status === 524 && LONG_RUNNING.some((path) => r.path.startsWith(path));
   const failures = results.filter((r) => (r.error || r.status >= 400) && !stillWorking(r));
