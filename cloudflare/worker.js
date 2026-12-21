@@ -221,6 +221,28 @@ function scheduledExtras(now) {
   if (firstWednesday && hour >= 8 && hour <= 15) extra.push("/api/cron/green-fees");
   if (firstWednesday && hour === 16) extra.push("/api/cron/green-fees?check=1");
 
+  // Three more monthly trackers on one shared method (lib/watched-list.js), each
+  // with its own switch in App settings and its own day, with every hour from
+  // 09:00 to 15:00 to finish: gym fees on the first Tuesday, shop floor pay on
+  // the second Tuesday, retirement villages on the second Wednesday. The 16:00
+  // call only asks whether the list went up.
+  const dayOfMonth = Number(ukPart(now, { day: "numeric" }));
+  const trackers = [
+    ["gym_fees", weekday === "Tue" && dayOfMonth <= 7],
+    ["retail_pay", weekday === "Tue" && dayOfMonth > 7 && dayOfMonth <= 14],
+    ["village_tracker", weekday === "Wed" && dayOfMonth > 7 && dayOfMonth <= 14],
+  ];
+  for (const [list, due] of trackers) {
+    if (due && hour >= 9 && hour <= 15) extra.push(`/api/cron/watched-lists?list=${list}`);
+    if (due && hour === 16) extra.push(`/api/cron/watched-lists?list=${list}&check=1`);
+  }
+
+  // The UK Data Centre Pipeline (lib/dc-pipeline-auto.js, switched in App
+  // settings): the last Monday of the month, the same way.
+  const lastMonday = weekday === "Mon" && dayOfMonth + 7 > new Date(Date.UTC(Number(ukPart(now, { year: "numeric" })), Number(ukPart(now, { month: "numeric" })), 0)).getUTCDate();
+  if (lastMonday && hour >= 9 && hour <= 15) extra.push("/api/cron/dc-pipeline");
+  if (lastMonday && hour === 16) extra.push("/api/cron/dc-pipeline?check=1");
+
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
     // credits, every run answered "only -11 verification credits left, need
@@ -467,6 +489,8 @@ async function runAll(env, now = new Date(), steps = null) {
     "/api/cron/fleet-prices",
     "/api/cron/barber-prices",
     "/api/cron/green-fees",
+    "/api/cron/watched-lists",
+    "/api/cron/dc-pipeline",
   ];
   const stillWorking = (r) => r.status === 524 && LONG_RUNNING.some((path) => r.path.startsWith(path));
   const failures = results.filter((r) => (r.error || r.status >= 400) && !stillWorking(r));
