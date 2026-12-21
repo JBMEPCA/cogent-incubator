@@ -171,7 +171,7 @@ function scheduledExtras(now) {
   // about two seconds each. On the first Monday of the month it builds and
   // publishes the edition, with every hour from 09:00 to 15:00 to finish, and
   // the 16:00 call only asks whether it did.
-  const firstMonday = weekday === "Mon" && Number(new Date().toLocaleDateString("en-GB", { timeZone: "Europe/London", day: "numeric" })) <= 7;
+  const firstMonday = weekday === "Mon" && Number(ukPart(now, { day: "numeric" })) <= 7;
   if ([7, 13, 19].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/inspection-watch");
   if (firstMonday && hour === 16) extra.push("/api/cron/inspection-watch?check=1");
 
@@ -217,7 +217,7 @@ function scheduledExtras(now) {
   // politely, a few dozen a call, so it has every hour from 08:00 to 15:00 to
   // get through them; the call that reads the last one publishes the list. The
   // 16:00 call only asks whether it did.
-  const firstWednesday = weekday === "Wed" && Number(new Date().toLocaleDateString("en-GB", { timeZone: "Europe/London", day: "numeric" })) <= 7;
+  const firstWednesday = weekday === "Wed" && Number(ukPart(now, { day: "numeric" })) <= 7;
   if (firstWednesday && hour >= 8 && hour <= 15) extra.push("/api/cron/green-fees");
   if (firstWednesday && hour === 16) extra.push("/api/cron/green-fees?check=1");
 

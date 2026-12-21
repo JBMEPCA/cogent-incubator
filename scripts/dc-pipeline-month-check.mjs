@@ -78,4 +78,75 @@ const none = go(Object.fromEntries(props.map((p) => [p.id, { ok: false }])));
 assert.equal(none.edition.rows.length, rows.length);
 assert.equal(none.edition.rows.find((x) => x.key === row.key).stage, row.stage);
 assert.equal(none.edition.summary.length, 1);
+// ---- the version that runs itself (lib/dc-pipeline-auto.js) ----
+
+const A = await import("../lib/dc-pipeline-auto.js");
+const due = A.PIPELINES["data-centre-today"].due;
+assert.deepEqual(["2026-12-28", "2026-12-21", "2027-01-25", "2027-01-26", "2027-05-31", "2027-05-24"].map((d) => due(new Date(`${d}T09:00:00Z`))), [true, false, true, false, true, false]);
+
+// It has happened, or it has not
+assert.equal(A.happened("approved", ["Councillors approved the data centre at Mill Lane."]), true);
+assert.equal(A.happened("approved", ["Officers have recommended the plans for approval at Mill Lane."]), false);
+assert.equal(A.happened("approved", ["The scheme is expected to be approved next month."]), false);
+assert.equal(A.happened("under construction", ["Construction is due to have started by June."]), false);
+assert.equal(A.happened("under construction", ["Construction work has started on the site."]), true);
+assert.equal(A.happened("opened", ["The site could be operational by 2028."]), false);
+// Sizes and sums
+assert.equal(A.ownSize(90, ["The site would have 90MW of IT load."]), true);
+assert.equal(A.ownSize(400, ["It sits beside a 400MW battery energy storage scheme."]), false);
+assert.equal(A.ownSize(1000, ["A 1GW data centre campus is planned."]), true);
+assert.deepEqual(A.sums("The £1.2bn and £450 million schemes"), [1200, 450]);
+// Two titles with one owner are one source, and so are two copies of a press release
+const src = (host, quote) => ({ url: `https://${host}/a`, quotes: [quote] });
+assert.equal(A.independent([src("www.placenorthwest.co.uk", "one"), src("www.placemidlands.co.uk", "two")]), 1);
+assert.equal(A.independent([src("www.placenorthwest.co.uk", "one"), src("www.gov.uk", "two")]), 2);
+const release = "The company said that the new campus at Mill Lane would be the largest of its kind in the county.";
+assert.equal(A.independent([src("a.co.uk", release), src("b.co.uk", release)]), 1);
+
+// One change through the code's own checks
+const NOW = new Date("2027-01-25T09:00:00Z");
+const site = rows.find((x) => x.key === "avonmouth-data-centre");
+const say = (what) => `${what} the data centre at Avonmouth on 14 January 2027.`;
+const story = (passage, host = "www.constructionenquirer.com") => ({ url: `https://${host}/x`, title: "Avonmouth data centre", published: "2027-01-15", passage });
+const read2 = (x, passage, host) => {
+  const page = story(passage, host);
+  const one = { type: "change", key: site.key, field: "stage", value: "approved", date: "2027-01-14", quotes: [passage], url: page.url, ...x };
+  return A.weigh(one, structuredClone(one), page, rows, {}, NOW);
+};
+assert.equal(read2({}, say("Councillors approved")).date, "2027-01-14");
+assert.match(read2({}, say("Officers recommended approval of")).why, /do not show/);
+assert.match(read2({ value: "opened" }, say("The company opened")).why, /does not go from/);
+assert.match(read2({ value: "in planning" }, say("The company submitted plans for")).why, /already says so/);
+assert.match(read2({}, "Councillors approved the data centre at Elsewhere on 14 January 2027.").why ?? "title names it", /title names it/);
+// An ordinary step needs one newsroom; an odd one needs two sources
+const easy = read2({}, say("Councillors approved"));
+assert.equal(A.enough([easy], rows).good.length, 1);
+const odd = read2({ field: "mw", value: 400 }, "The data centre at Avonmouth will have 400MW of IT load.");
+assert.equal(odd.hard, true);
+assert.equal(A.enough([odd], rows).waiting.length, 1);
+assert.equal(A.enough([odd, { ...odd, url: "https://www.silicon.co.uk/x", quotes: ["Avonmouth is now a 400MW data centre."] }], rows).good.length, 1);
+// A figure a page contradicts, or that has barely moved, is not news (VIRTUS LONDON19, 21 December 2026)
+assert.match(read2({ field: "mw", value: 41 }, "The data centre at Avonmouth will have 41MW of IT load.").why, /much the same/);
+assert.match(read2({ field: "mw", value: 60 }, "Avonmouth has 60MW of IT load. The Avonmouth data centre has 40MW.").why, /as well/);
+// A project under its developer's name at another town is not the one we list
+const lat = { name: "Latos Carlisle data centre", operator: "Latos", place: "Carlisle", region: "North West", ref: "" };
+assert.equal(A.knownSite(lat, { ...lat, name: "Latos Manchester neural edge data centre", place: "Manchester" }), false);
+assert.equal(A.knownSite(lat, { ...lat, name: "Kingmoor data centre", place: "Kingmoor Park, Carlisle" }), true);
+// A section 35 direction is not a call-in (Longmarsh, 21 December 2026)
+assert.match(read2({ value: "called in" }, "The Secretary of State has called in the Avonmouth data centre by a section 35 direction on 14 January 2027.").why, /not a call-in/);
+// The last check can only say no
+assert.equal(A.objection({ states: true, site: true, figures: true, against: false, line: true, sameAs: "" }), "");
+assert.match(A.objection({ states: true, site: true, figures: true, line: true }), /otherwise/);
+assert.equal(A.objection(undefined), "no answer");
+// Two pages that disagree cancel out
+assert.equal(A.enough([{ ...odd, hard: false }, { ...odd, hard: false, value: 300 }], rows).good.length, 0);
+// One new site reported at two stages goes on once
+const mill = (stage, day) => ({ type: "new", name: "Mill Lane data centre", row: { name: "Mill Lane data centre", place: "Exampleton", region: "East of England", operator: "", stage, ref: "" }, url: `https://www.gov.uk/${stage}`, title: "x", published: day, quotes: [stage] });
+assert.deepEqual(A.enough([mill("proposed", "2027-01-02"), mill("approved", "2027-01-20")], rows).good.map((p) => p.row.stage), ["approved"]);
+// Words and safety
+assert.equal(A.wording(easy, rows, {}).line, "Approved: Avonmouth AI data centre was given planning approval on 14 January 2027.");
+assert.equal(A.wrong({ fewest: 60, mostStages: 1, mostNew: 1, mostMw: 1 }, { ...last, month: "2027-01" }, last, []), "");
+assert.match(A.wrong({ fewest: 60, mostStages: 1, mostNew: 1, mostMw: 1 }, { ...last, month: "2027-01" }, last, [{ field: "stage" }, { field: "stage" }]), /changed stage at once/);
+assert.equal(A.inBrief([]).length, 1);
+
 console.log("all checks pass");
