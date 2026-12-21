@@ -175,6 +175,14 @@ function scheduledExtras(now) {
   if ([7, 13, 19].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/inspection-watch");
   if (firstMonday && hour === 16) extra.push("/api/cron/inspection-watch?check=1");
 
+  // Fleet prices (lib/fleet-prices.js, switched in App settings). Every evening
+  // it reads the contracts signed that day, in the hours the contract list
+  // leaves the register alone. On the first Monday of the month it picks, proves
+  // and publishes the list, with every hour from 09:00 to 15:00 to finish, and
+  // the 16:00 call only asks whether it did.
+  if ([17, 18].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/fleet-prices");
+  if (firstMonday && hour === 16) extra.push("/api/cron/fleet-prices?check=1");
+
   // The UK Airport League Table (lib/airport-league.js, switched in App
   // settings). The CAA puts out each month on no fixed day, so it looks once a
   // day and builds the table the day both files are out. The later hours only
@@ -432,6 +440,7 @@ async function runAll(env, now = new Date(), steps = null) {
     "/api/cron/supplier-catchup",
     "/api/cron/contract-leads",
     "/api/cron/inspection-watch",
+    "/api/cron/fleet-prices",
   ];
   const stillWorking = (r) => r.status === 524 && LONG_RUNNING.some((path) => r.path.startsWith(path));
   const failures = results.filter((r) => (r.error || r.status >= 400) && !stillWorking(r));
