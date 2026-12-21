@@ -183,6 +183,13 @@ function scheduledExtras(now) {
   if (hour >= 10 && hour <= 15) extra.push("/api/cron/airport-league");
   if (hour === 16) extra.push("/api/cron/airport-league?check=1");
 
+  // The Farm Grants Tracker (lib/farm-grants.js, switched in App settings).
+  // Mondays: the first call reads the government pages and publishes the list,
+  // and the later hours only try again if it could not. The 16:00 call says
+  // what needs a person.
+  if (weekday === "Mon" && hour >= 9 && hour <= 15) extra.push("/api/cron/farm-grants");
+  if (weekday === "Mon" && hour === 16) extra.push("/api/cron/farm-grants?check=1");
+
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
     // credits, every run answered "only -11 verification credits left, need
