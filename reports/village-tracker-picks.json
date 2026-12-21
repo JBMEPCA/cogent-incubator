@@ -18,8 +18,8 @@
    "price": 0,
    "price_for": "",
    "price_quote": "",
-   "charge": "from £12.76 per sq ft a month plus deferred management charge from 5%",
-   "charge_quote": "Fees from £12.76 per sq ft/monthly + DMC from 5%",
+   "charge": "",
+   "charge_quote": "",
    "model": "Sale",
    "model_quote": "Audley retirement properties are sold on a leasehold basis, which means you are able to enjoy the benefits of property ownership without many of the associated burdens.",
    "sources": [
@@ -27,8 +27,7 @@
     "https://www.audleyvillages.co.uk/retirement-villages/headley-court/fees",
     "https://www.audleyvillages.co.uk/audley-stories/story/new-multi-site-joint-venture-octopus-and-pic"
    ],
-   "url": "https://www.audleyvillages.co.uk/retirement-villages/headley-court",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "homes = 13 cottages + 126 apartments. The July 2023 JV story said 112 apartments; the village page now says 139 homes. Page also says \"Following the successful launch of the main house and Stables last year\" and lists homes for sale (eg £885,000, £1,065,000, £1,170,000) but gives no \"from\" price. \"Opens next year\" is undated text, so the year is uncertain. Backer named in the 2023 JV press release, not on the village page.",
    "free": false,
    "why": ""
@@ -44,7 +43,7 @@
    "homes": 88,
    "homes_quote": "Approached via Melliss Avenue and set in just under two acres, The Watermark, a premium retirement living development, will deliver 88 new retirement apartments and guest suite, with communal healthcare, therapy, and leisure facilities, including a gym, swimming pool, library, and two restaurants, creating a vibrant community that supports wellbeing and engagement.",
    "stage": "building",
-   "stage_quote": "The first apartments are available for reservation now.",
+   "stage_quote": "has reached an important milestone with the ‘topping out’ of the new building",
    "stage_date": "",
    "opening": "2027",
    "opening_quote": "Opening 2027",
@@ -59,8 +58,7 @@
     "https://elysianresidences.com/our-residences/the-watermark/the-watermark-kew/",
     "https://mcaleer-rushe.co.uk/topping-out-milestone-reached-for-new-kew-retirement-development-the-watermark/"
    ],
-   "url": "https://elysianresidences.com/our-residences/the-watermark/the-watermark-kew/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Contractor McAleer & Rushe article (topping out; undated, © 2026) says \"The Watermark is expected to complete in spring 2027, with prices to be advised.\" Elysian page link /our-residences/the-watermark/ redirects to the URL given.",
    "free": true,
    "why": ""
@@ -91,8 +89,7 @@
     "https://elysianresidences.com/our-residences/the-bower-henley/",
     "https://apt.london/project/The-Bower"
    ],
-   "url": "https://elysianresidences.com/our-residences/the-bower-henley/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Stage comes from the architect (Apt) project page, which shows \"Status On Site\" and is undated. The architect calls it \"A high-end extra care residential community\" with \"100 one- and two-bedroom homes\". Address Fair Mile, Lower Assendon RG9 6AB (former Smith Centre site). Elysian page says the sales office is open but gives no prices.",
    "free": false,
    "why": ""
@@ -125,8 +122,7 @@
     "https://rangefordvillages.co.uk/villages/strawberry-fields/",
     "https://rangefordvillages.co.uk/fees-charges-strawberry-fields/"
    ],
-   "url": "https://rangefordvillages.co.uk/news/first-look-96m-strawberry-fields-later-living-complex-set-to-open-in-cambridge/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Phase one sectional completion announced 15 July 2025 (article date). On 19 November 2025 the first bungalow owners moved in (\"Hazel and John Dale are the first bungalow owners to have officially moved in.\"). Backer line: \"Rangeford Villages is supported by Octopus Capital, a leading UK specialist real estate investor.\" Fees are a monthly Community Fee plus a deferred or upfront fee; no figure in the page text.",
    "free": true,
    "why": ""
@@ -156,8 +152,7 @@
    "sources": [
     "https://rangefordvillages.co.uk/news/planning-permission-granted-for-bramston-park/"
    ],
-   "url": "https://rangefordvillages.co.uk/news/planning-permission-granted-for-bramston-park/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Press release dated 5 August 2026. Apartments and two and three bedroom bungalows. The existing Oak Lodge Care Home on the estate is separate and not counted.",
    "free": true,
    "why": ""
@@ -187,8 +182,7 @@
    "sources": [
     "https://rangefordvillages.co.uk/villages/east-grinstead/"
    ],
-   "url": "https://rangefordvillages.co.uk/villages/east-grinstead/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Announced site (Rangeford \"Future village\"), with no home count given. The site name was revealed in an October 2025 news post. It is not clear whether a planning application has been submitted.",
    "free": false,
    "why": ""
@@ -220,8 +214,7 @@
     "https://www.retirementvillages.co.uk/our-villages/botanical-place/",
     "https://www.retirementvillages.co.uk/the-thrive-living-collection/"
    ],
-   "url": "https://www.retirementvillages.co.uk/thrive-life/business-updates-developments/company-updates/a-celebratory-opening-mayoral-ribbon-cutting-at-botanical-place/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Homes quote is cut at \"one-\" because the page HTML splits the next word (\"one-<span> a</span>nd two-bedroom apartments\"). Full sentence: comprises 197 one- and two-bedroom apartments. The RVG news post is undated. Trade reports (not used as sources) put first residents in early 2026 and the official opening around June 2026. The village page also says \"Rent from £2,950/month\". The brief names AXA as backer; RVG now says BNPP AM Alts, which bought AXA IM Alts.",
    "free": false,
    "why": ""
@@ -254,8 +247,7 @@
     "https://www.retirementvillages.co.uk/thrive-life/behind-the-scenes/resident-stories/in-conversation-with-the-wyldewoods-first-residents/",
     "https://www.retirementvillages.co.uk/the-thrive-living-collection/"
    ],
-   "url": "https://chester.nub.news/news/local-news/lord-mayor-unveils-ps70m-retirement-community-in-chester-273259",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Nub News article dated 25 September 2025 (unveiling, Lord Mayor met residents). The RVG post \"This month marks an exciting chapter for Thrive Living as our newest integrated retirement community in Chester, The Wyldewoods , welcomes its first residents!\" is undated. It mentions the restaurant opening \"this spring\", and a staff profile (not read) planned first residents for January 2025. So first residents were most likely early 2025, but the exact month is unconfirmed. Checker should make sure it was not December 2024.",
    "free": false,
    "why": ""
@@ -287,8 +279,7 @@
     "https://www.retirementvillages.co.uk/our-villages/paramount-place/life-at-paramount-place/",
     "https://www.retirementvillages.co.uk/the-thrive-living-collection/"
    ],
-   "url": "https://www.retirementvillages.co.uk/our-villages/paramount-place/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "No home count on RVG pages (housingcare lists 166 flats, not verified). The village page lists rentals at £4,550 to £5,300 a month. It says \"newly opened village\" but gives no first-resident date. A 2026 construction update said \"Once complete later this year\".",
    "free": false,
    "why": ""
@@ -321,40 +312,8 @@
     "https://www.retirementvillages.co.uk/our-villages/the-willowbury/construction-update/",
     "https://www.retirementvillages.co.uk/the-thrive-living-collection/"
    ],
-   "url": "https://www.retirementvillages.co.uk/our-villages/the-willowbury/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "The village page shows \"NOW OPEN!\" and \"Now open!\" banners. The construction update is undated; the year 2026 is inferred because it refers back to an \"October 2025 construction update\". Listing on the village page: £820,000 for sale, rents £3,500 and £4,000 a month.",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Sundew Court",
-   "operator": "Untold Living",
-   "backer": "",
-   "town": "Newport",
-   "county": "Shropshire",
-   "nation": "England",
-   "type": "Retirement village",
-   "homes": 0,
-   "homes_quote": "The beautiful community, close to Newport town centre, has 61 apartments for rent and 16 bungalows to buy alongside spacious and impressive social spaces and 24/7/365 support onsite (for those that may need it).",
-   "stage": "opened",
-   "stage_quote": "Sundew Court is open to the public from Monday November 2nd 2026.",
-   "stage_date": "",
-   "opening": "November 2026",
-   "opening_quote": "Sundew Court is open to the public from Monday November 2nd 2026.",
-   "price": 0,
-   "price_for": "",
-   "price_quote": "",
-   "charge": "",
-   "charge_quote": "",
-   "model": "Rent, Sale",
-   "model_quote": "The beautiful community, close to Newport town centre, has 61 apartments for rent and 16 bungalows to buy alongside spacious and impressive social spaces and 24/7/365 support onsite (for those that may need it).",
-   "sources": [
-    "https://untoldliving.com/villages/sundew-court-retirement-village"
-   ],
-   "url": "https://untoldliving.com/villages/sundew-court-retirement-village",
-   "read": "2026-12-18",
-   "notes": "homes = 61 rented apartments + 16 bungalows for sale. The page body is rendered client-side from the page's Next.js data (__NEXT_DATA__), so a plain HTML-to-text pass shows almost nothing; the quotes are from that data. The same page still has older text: \"Construction is underway\". \"Open to the public\" may mean opening for visits as well as residents. Footer company: Ruby senior living.",
    "free": false,
    "why": ""
   },
@@ -383,8 +342,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/andover/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/andover/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -414,8 +372,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/canterbury/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/canterbury/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -445,8 +402,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/caversham/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/caversham/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -476,8 +432,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/clevedon/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/clevedon/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -507,8 +462,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/cromer/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/cromer/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -538,8 +492,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/felixstowe/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/felixstowe/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Page status label is Awaiting Planning; text says acquisition is subject to planning consent.",
    "free": false,
    "why": ""
@@ -569,8 +522,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/horsforth/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/horsforth/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -600,8 +552,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/hythe-kent/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/hythe-kent/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -631,8 +582,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/penzance/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/penzance/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). 62 = 56 apartments + 6 cottages, both in the one quoted sentence.",
    "free": false,
    "why": ""
@@ -662,8 +612,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/ringwood/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/ringwood/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -693,8 +642,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/rustington/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/rustington/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -724,8 +672,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/st-ives/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/st-ives/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -755,8 +702,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/thirsk/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/thirsk/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages).",
    "free": false,
    "why": ""
@@ -786,8 +732,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/torquay/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/torquay/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Site is in Wellswood, Torquay.",
    "free": false,
    "why": ""
@@ -817,8 +762,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/ampthill/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/ampthill/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Status label Site Identified: announced site, no application confirmed on the page.",
    "free": false,
    "why": ""
@@ -848,8 +792,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/dunstable/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/dunstable/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Status label Site Identified: announced site. Page gives no county; Bedfordshire added by researcher.",
    "free": false,
    "why": ""
@@ -879,8 +822,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/havant/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/havant/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Status label Site Identified: announced site. Page gives no county; Hampshire added by researcher.",
    "free": false,
    "why": ""
@@ -910,8 +852,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/heswall/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/heswall/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Status label Site Identified: announced site. Page says Wirral Peninsula; Merseyside added by researcher.",
    "free": false,
    "why": ""
@@ -941,8 +882,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/lee-on-the-solent/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/lee-on-the-solent/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Status label Site Identified: announced site.",
    "free": false,
    "why": ""
@@ -972,8 +912,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/littlehampton/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/littlehampton/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Status label Site Identified: announced site.",
    "free": false,
    "why": ""
@@ -1003,8 +942,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/sudbury-apartments/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/sudbury-apartments/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Status label Site Identified: announced site.",
    "free": false,
    "why": ""
@@ -1034,8 +972,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/westbury-on-trym/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/westbury-on-trym/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s retirement apartments (Churchill Lodge model, 999-year lease on its other pages). Status label Site Identified: announced site. Page spells it Westbury-on Trym.",
    "free": false,
    "why": ""
@@ -1066,8 +1003,7 @@
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/hythe-hampshire/",
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/hythe-cottages/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/hythe-hampshire/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Jones Lane site; Churchill lists the freehold cottages on a separate page. Stage quote repeats the word for on the page.",
    "free": false,
    "why": ""
@@ -1098,8 +1034,7 @@
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/otley/",
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/otley-cottages/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/otley/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Westgate site; freehold cottages listed on a separate page.",
    "free": false,
    "why": ""
@@ -1129,8 +1064,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/bude/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/bude/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Status label Planning Granted.",
    "free": false,
    "why": ""
@@ -1160,8 +1094,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/christchurch/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/christchurch/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Status label Planning Granted. Mixed scheme on the former gas holders site, Bridge Street: a separate Churchill page lists 88 open-market residential apartments on the same site (not counted here).",
    "free": false,
    "why": ""
@@ -1191,8 +1124,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/kingswinford/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/kingswinford/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Status label Planning Granted.",
    "free": false,
    "why": ""
@@ -1222,8 +1154,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/portishead/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/portishead/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Status label Planning Granted. Page also says the site is currently awaiting construction.",
    "free": false,
    "why": ""
@@ -1253,8 +1184,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/salisbury/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/salisbury/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Status label Planning Granted.",
    "free": false,
    "why": ""
@@ -1284,8 +1214,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/seaford/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/seaford/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Status label Planning Granted.",
    "free": false,
    "why": ""
@@ -1316,8 +1245,7 @@
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/bridport/",
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/bridport-cottages/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/bridport/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "South Street site; freehold two-bed cottages on a separate page. Status label Planning Granted. No home count given.",
    "free": false,
    "why": ""
@@ -1348,8 +1276,7 @@
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/faversham/",
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/faversham-cottages/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/faversham/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "homes counts the 48 apartments only; page adds \"an exclusive collection of 3 two bedroom cottages\" (51 in all).",
    "free": false,
    "why": ""
@@ -1380,8 +1307,7 @@
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/oadby/",
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/oadby-cottages/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/oadby/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "homes counts the 52 apartments only; page adds two two-bedroom cottages.",
    "free": false,
    "why": ""
@@ -1412,8 +1338,7 @@
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/st-neots/",
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/st-neots-cottages/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/st-neots/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "homes counts the 57 apartments only; page adds 16 two-bedroom cottages (73 in all). Page warns: \"The timeline of this development is under review and may affect the launch date.\"",
    "free": false,
    "why": ""
@@ -1444,8 +1369,7 @@
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/street/",
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/street-cottages/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/street/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "homes counts the 45 apartments only; page adds 11 two-bedroom cottages (56 in all). Site: The Crispin Centre.",
    "free": false,
    "why": ""
@@ -1461,7 +1385,7 @@
    "homes": 54,
    "homes_quote": "We are delighted to be bringing Avocet Lodge, a collection of 54 one and two bedroom retirement apartments in the popular seaside town of Exmouth.",
    "stage": "building",
-   "stage_quote": "Our Welcome Centre is open, and we are now TAKING OFF-PLAN RESERVATIONS.",
+   "stage_quote": "Under Construction Devon Avocet Lodge",
    "stage_date": "",
    "opening": "Summer 2027",
    "opening_quote": "Ready to move - Summer 2027",
@@ -1477,8 +1401,7 @@
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/lapwing-mews/",
     "https://www.churchill-living.co.uk/news-or-events/news/planning-approved-for-54-new-retirement-apartments-and-6-cottages-in-exmouth/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/avocet-lodge/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Status label Under Construction. homes counts the 54 apartments; Lapwing Mews adds 6 freehold two-bed cottages (60 in all). Former Jewson site, Lower Fore Street. Page also says first Residents expected to move in during 2027.",
    "free": false,
    "why": ""
@@ -1508,8 +1431,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/brunel-lodge/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/brunel-lodge/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Address on page: Page Road, Staple Hill, Bristol BS16 4FF (Staple Hill is in South Gloucestershire local authority). Sales launch event February 2027.",
    "free": false,
    "why": ""
@@ -1539,8 +1461,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/didsbury/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/didsbury/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Lapwing Lane site. No opening date given.",
    "free": false,
    "why": ""
@@ -1558,7 +1479,7 @@
    "stage": "building",
    "stage_quote": "We are delighted to announce that construction has commenced for a collection of one and two bedroom apartments in Hassocks, with first occupations anticipated in summer 2027.",
    "stage_date": "",
-   "opening": "summer 2027",
+   "opening": "Summer 2027",
    "opening_quote": "We are delighted to announce that construction has commenced for a collection of one and two bedroom apartments in Hassocks, with first occupations anticipated in summer 2027.",
    "price": 0,
    "price_for": "",
@@ -1570,8 +1491,7 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/hassocks/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/hassocks/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Keymer Road site. No home count given.",
    "free": false,
    "why": ""
@@ -1601,41 +1521,8 @@
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/larkfield/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/larkfield/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "New Hythe Lane site. Same page also says: \"The timeline of this development is under review and may affect the launch date.\" so the Summer 2027 date is soft.",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Tannery Lodge and Saddlers Mews",
-   "operator": "Churchill Living",
-   "backer": "",
-   "town": "Wigginton",
-   "county": "North Yorkshire",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 45,
-   "homes_quote": "Enjoy the best of both worlds at Tannery Lodge, an exciting new collection of 45 one and two-bedroom retirement apartments, coming soon to the sought-after village of Wigginton, North Yorkshire.",
-   "stage": "building",
-   "stage_quote": "We are now taking off plan reservations at Tannery Lodge!",
-   "stage_date": "",
-   "opening": "Summer 2027",
-   "opening_quote": "Ready to move - Summer 2027",
-   "price": 288950,
-   "price_for": "",
-   "price_quote": "Purchase from £288,950",
-   "charge": "",
-   "charge_quote": "",
-   "model": "Sale",
-   "model_quote": "Tenure: Buy",
-   "sources": [
-    "https://www.churchill-living.co.uk/find-a-home/buy/developments/tannery-lodge/",
-    "https://www.churchill-living.co.uk/find-a-home/buy/developments/wigginton-cottages/"
-   ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/tannery-lodge/",
-   "read": "2026-12-18",
-   "notes": "Over-65s (page says \"Designed exclusively for the over 65s\"). homes counts apartments only; Saddlers Mews freehold cottages from £438,950, number not stated. Status label Reserving Now. Planning won on appeal July 2023 (Churchill news).",
    "free": false,
    "why": ""
   },
@@ -1657,16 +1544,15 @@
    "price": 324950,
    "price_for": "",
    "price_quote": "Purchase from £324,950",
-   "charge": "£2,401.23 a year (1-bed), £3,601.85 a year (2-bed); no ground rent",
-   "charge_quote": "1 - Bedroom £2,401.23 £46.18",
+   "charge": "£2,401.23 a year (1-bed), £3,601.85 (2-bed)",
+   "charge_quote": "1 - Bedroom £2,401.23 £46.18 2 - Bedroom £3,601.85",
    "model": "Sale, Rent",
    "model_quote": "Tenure: Buy or rent",
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/dreton-lodge/",
     "https://www.churchill-living.co.uk/news-or-events/news/first-owners-settling-in-at-dreton-lodge/"
    ],
-   "url": "https://www.churchill-living.co.uk/news-or-events/news/first-owners-settling-in-at-dreton-lodge/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "First-owners news item dated 22nd December 2025. Rent from £1,650/pm.",
    "free": false,
    "why": ""
@@ -1689,16 +1575,15 @@
    "price": 299950,
    "price_for": "",
    "price_quote": "Purchase from £299,950",
-   "charge": "£2,880.16 a year (1-bed), £4,334.09 a year (2-bed); no ground rent",
-   "charge_quote": "1 - Bedroom £2,880.16 £55.39",
+   "charge": "£2,880.16 a year (1-bed), £4,334.09 (2-bed)",
+   "charge_quote": "1 - Bedroom £2,880.16 £55.39 2 - Bedroom £4,334.09",
    "model": "Sale, Rent",
    "model_quote": "Tenure: Buy or rent",
    "sources": [
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/clementine-lodge/",
     "https://www.churchill-living.co.uk/news-or-events/news/first-owners-enjoy-independence-in-the-heart-of-town-at-clementine-lodge/"
    ],
-   "url": "https://www.churchill-living.co.uk/news-or-events/news/first-owners-enjoy-independence-in-the-heart-of-town-at-clementine-lodge/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "First-owners news item dated 18th June 2026 (the item does not give the move-in month). Stage quote keeps the page's space before the comma. Rent from £1,750/pm.",
    "free": false,
    "why": ""
@@ -1721,8 +1606,8 @@
    "price": 299950,
    "price_for": "",
    "price_quote": "Purchase from £299,950",
-   "charge": "£2,838.70 a year (1-bed), £4,258.05 (2-bed), £5,677.40 (3-bed); no ground rent",
-   "charge_quote": "1 - Bedroom £2,838.70 £54.59",
+   "charge": "£2,838.70 a year (1-bed), £4,258.05 (2-bed), £5,677.40 (3-bed)",
+   "charge_quote": "1 - Bedroom £2,838.70 £54.59 2 - Bedroom £4,258.05 £81.89 3 - Bedroom £5,677.40",
    "model": "Sale, Rent",
    "model_quote": "Tenure: Buy or rent",
    "sources": [
@@ -1730,138 +1615,8 @@
     "https://www.churchill-living.co.uk/news-or-events/news/mayor-joins-churchill-living-to-celebrate-grand-opening-of-atterbury-lodge-in-newport-pagnell/",
     "https://www.churchill-living.co.uk/find-a-home/buy/developments/newport-pagnell-cottages/"
    ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/atterbury-lodge/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Grand Opening news item dated 18th June 2026. One, two and three-bed apartments plus three freehold cottages (separate page, one left). No apartment count found. Rent from £2,250/pm.",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Adam Lock Lodge",
-   "operator": "Churchill Living",
-   "backer": "",
-   "town": "Wells",
-   "county": "Somerset",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 47,
-   "homes_quote": "Adam Lock Lodge is a development of 47 one and two bedroom retirement apartments, centrally located in the historic city of Wells, and with so much nearby, they won’t be around for long!",
-   "stage": "opened",
-   "stage_quote": "Ready to move into",
-   "stage_date": "",
-   "opening": "",
-   "opening_quote": "",
-   "price": 314950,
-   "price_for": "",
-   "price_quote": "Purchase from £314,950",
-   "charge": "£2,693.29 a year (1-bed), £4,039.93 a year (2-bed); no ground rent",
-   "charge_quote": "1 - Bedroom £2,693.29 £51.79",
-   "model": "Sale, Rent",
-   "model_quote": "Tenure: Buy or rent",
-   "sources": [
-    "https://www.churchill-living.co.uk/find-a-home/buy/developments/adam-lock-lodge/",
-    "https://www.churchill-living.co.uk/news-or-events/news/date-brick-unveiled-at-churchill-livings-adam-lock-lodge-in-wells/"
-   ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/adam-lock-lodge/",
-   "read": "2026-12-18",
-   "notes": "Stage evidence is the page field \"Completion: Ready to move into\" plus status label Show Complex Open; no page explicitly confirms the first residents have moved in. Glastonbury Road site. Rent from £1,700/pm.",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Saxon Lodge",
-   "operator": "Churchill Living",
-   "backer": "",
-   "town": "Little Common, Bexhill-on-Sea",
-   "county": "East Sussex",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 34,
-   "homes_quote": "Saxon Lodge is a stunning collection of 34 one and two bedroom retirement apartments, designed to create a relaxing, social and private retirement environment, perfectly located in the quaint costal village of Little Common.",
-   "stage": "opened",
-   "stage_quote": "Ready to move into",
-   "stage_date": "",
-   "opening": "",
-   "opening_quote": "",
-   "price": 342950,
-   "price_for": "",
-   "price_quote": "Purchase from £342,950",
-   "charge": "£3,033.15 a year (1-bed), £4,549.73 a year (2-bed); no ground rent",
-   "charge_quote": "1 - Bedroom £3,033.15 £58.33",
-   "model": "Sale, Rent",
-   "model_quote": "Tenure: Buy or rent",
-   "sources": [
-    "https://www.churchill-living.co.uk/find-a-home/buy/developments/saxon-lodge/",
-    "https://www.churchill-living.co.uk/news-or-events/news/pupils-get-a-taste-of-construction-life-during-visit-to-new-churchill-living-site-in-bexhill-on-sea/"
-   ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/saxon-lodge/",
-   "read": "2026-12-18",
-   "notes": "Stage evidence is \"Completion: Ready to move into\" plus \"Show Complex is now open\"; first residents not explicitly confirmed. Home count conflict: development page says 34, the January 2026 news item says 35. Rent from £2,000/pm.",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Hobsons Lodge",
-   "operator": "Churchill Living",
-   "backer": "",
-   "town": "Penketh, Warrington",
-   "county": "Cheshire",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 56,
-   "homes_quote": "Discover a relaxed and fulfilling retirement at Hobsons Lodge, an exclusive collection of 56 one and two-bedroom retirement apartments in the sought-after town of Penketh, Warrington.",
-   "stage": "opened",
-   "stage_quote": "Ready to move into",
-   "stage_date": "",
-   "opening": "",
-   "opening_quote": "",
-   "price": 249950,
-   "price_for": "",
-   "price_quote": "Purchase from £249,950",
-   "charge": "£2,405.59 a year (1-bed), £3,608.38 a year (2-bed); no ground rent",
-   "charge_quote": "1 - Bedroom £2,405.59 £46.26",
-   "model": "Sale",
-   "model_quote": "Tenure: Buy",
-   "sources": [
-    "https://www.churchill-living.co.uk/find-a-home/buy/developments/penketh/",
-    "https://www.churchill-living.co.uk/news-or-events/news/pupils-gain-insight-into-construction-during-visit-to-churchill-living-development-in-penketh/"
-   ],
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/penketh/",
-   "read": "2026-12-18",
-   "notes": "Weakest of the opened rows: page shows \"Completion: Ready to move into\" and status Reserving Now; a 19 February 2026 news item still described it as under construction. No statement that residents have moved in. Could be reclassed building if the checker wants first-resident proof.",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Hartley Wintney",
-   "operator": "Beechcroft",
-   "backer": "The Carlyle Group (acquired Beechcroft from Alchemy Partners, per Beechcroft news)",
-   "town": "Hartley Wintney",
-   "county": "Hampshire",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 35,
-   "homes_quote": "The forthcoming development, located on the site of the former Grey House School in Mount Pleasant, will provide 35 elegant new homes, designed exclusively for the over 55s.",
-   "stage": "building",
-   "stage_quote": "FORTHCOMING - UNDER CONSTRUCTION",
-   "stage_date": "",
-   "opening": "Sales launch summer 2027",
-   "opening_quote": "Construction is due to begin in summer 2026, with the first homes expected to be released for sale during the summer of 2027.",
-   "price": 0,
-   "price_for": "",
-   "price_quote": "",
-   "charge": "",
-   "charge_quote": "",
-   "model": "",
-   "model_quote": "",
-   "sources": [
-    "https://www.beechcroft.co.uk/news/beechcroft-secures-funding-for-new-retirement-development-in-hatley-wintney/",
-    "https://www.beechcroft.co.uk/retirement-homes/hampshire/hartley-wintney/hartley-wintney/",
-    "https://www.beechcroft.co.uk/news/the-carlyle-group-acquires-beechcroft-developments/"
-   ],
-   "url": "https://www.beechcroft.co.uk/news/beechcroft-secures-funding-for-new-retirement-development-in-hatley-wintney/",
-   "read": "2026-12-18",
-   "notes": "Over-55s; 31 two-bed apartments and four houses. The UNDER CONSTRUCTION tag sits on this development's card (the label text is shared by other cards). Conflict: the development page itself still says \"Planning permission approved\". Funded by £15.9m from Paragon Bank.",
    "free": false,
    "why": ""
   },
@@ -1876,7 +1631,7 @@
    "homes": 95,
    "homes_quote": "At Wilton Park, Beechcroft is creating a collection of 95 generously proportioned apartments designed exclusively for the over 55s and set within four new buildings in a beautifully landscaped, fully maintained, setting.",
    "stage": "building",
-   "stage_quote": "FORTHCOMING - UNDER CONSTRUCTION",
+   "stage_quote": "Wilton Park Beaconsfield, Buckinghamshire Anticipated launch summer 2027 Explore FORTHCOMING - UNDER CONSTRUCTION",
    "stage_date": "",
    "opening": "Sales launch summer 2027",
    "opening_quote": "Anticipated launch summer 2027",
@@ -1892,8 +1647,7 @@
     "https://www.beechcroft.co.uk/news/beechcroft-secures-backing-for-its-flagship-scheme-at-wilton-park/",
     "https://www.beechcroft.co.uk/news/the-carlyle-group-acquires-beechcroft-developments/"
    ],
-   "url": "https://www.beechcroft.co.uk/retirement-homes/buckinghamshire/beaconsfield/wilton-park/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Stage and launch come from this development's card tag (label text shared with other cards). Older news expected a winter 2026 sales launch. Part of a wider estate with a 75-bed care home; one news item calls the 95 homes \"assisted living homes\", other pages say apartments for the over 55s. £30m Paragon facility.",
    "free": false,
    "why": ""
@@ -1909,7 +1663,7 @@
    "homes": 40,
    "homes_quote": "When creating its new development of 40 elegant retirement apartments on Eridge Road, overlooking Tunbridge Wells Common, the Beechcroft team was keen to acknowledge the architects who had shaped the town and the obvious choice was John Montier, an architect and surveyor, who remodelled Eridge Castle in 1825 and designed many of the estate houses and village school.",
    "stage": "building",
-   "stage_quote": "FORTHCOMING - UNDER CONSTRUCTION",
+   "stage_quote": "Montier Place Tunbridge Wells, Kent Anticipated launch 2027 Explore FORTHCOMING - UNDER CONSTRUCTION",
    "stage_date": "",
    "opening": "First show home 2027",
    "opening_quote": "We anticipate that the first show home will launch in 2027 and guide prices will start from £595,000.",
@@ -1924,8 +1678,7 @@
     "https://www.beechcroft.co.uk/retirement-homes/kent/tunbridge-wells/montier-place/",
     "https://www.beechcroft.co.uk/news/the-carlyle-group-acquires-beechcroft-developments/"
    ],
-   "url": "https://www.beechcroft.co.uk/retirement-homes/kent/tunbridge-wells/montier-place/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-55s, one and two-bed apartments. Stage from this development's card tag (label text shared with other cards). Price is a guide price. model sale inferred from Beechcroft being a for-sale developer; no tenure quote on page.",
    "free": false,
    "why": ""
@@ -1958,8 +1711,7 @@
     "https://www.beechcroft.co.uk/news/beechcroft-receives-backing-from-paragon-development-finance-for-its-latest-retirement-development-in-shenley/",
     "https://www.beechcroft.co.uk/news/the-carlyle-group-acquires-beechcroft-developments/"
    ],
-   "url": "https://www.beechcroft.co.uk/retirement-homes/hertfordshire/shenley/shenley/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Planning won at appeal. The later Paragon news says \"88 houses and apartments in addition to affordable housing\"; 103 is the planning-news total. Paragon news (date not captured) says construction due to begin \"later this year\", so it may now be on site; card tag still says Planning approved. £44.8m Paragon facility.",
    "free": false,
    "why": ""
@@ -1991,8 +1743,7 @@
     "https://www.beechcroft.co.uk/news/beechcroft-returns-to-west-horsley/",
     "https://www.beechcroft.co.uk/news/the-carlyle-group-acquires-beechcroft-developments/"
    ],
-   "url": "https://www.beechcroft.co.uk/retirement-homes/surrey/west-horsley/west-horsley/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-55s two-bed houses and apartments. Development page says Guildford Road; the news item says Epsom Road.",
    "free": false,
    "why": ""
@@ -2008,7 +1759,7 @@
    "homes": 0,
    "homes_quote": "",
    "stage": "approved",
-   "stage_quote": "Specialist retirement developer, Beechcroft, has achieved a resolution to grant planning permission, subject to a S106 agreement being completed, for the redevelopment of Caversham Park.",
+   "stage_quote": "Caversham Park Caversham, Berkshire Anticipated launch Summer 2027 Explore FORTHCOMING - PLANNING APPROVED",
    "stage_date": "",
    "opening": "Sales launch summer 2027",
    "opening_quote": "Anticipated launch Summer 2027",
@@ -2024,8 +1775,7 @@
     "https://www.beechcroft.co.uk/retirement-homes/berkshire/caversham/caversham-park/",
     "https://www.beechcroft.co.uk/news/the-carlyle-group-acquires-beechcroft-developments/"
    ],
-   "url": "https://www.beechcroft.co.uk/news/resolution-planning-permission-caversham-park/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Former BBC Monitoring HQ. News lists 65 assisted living apartments in the converted house, 41 new homes for over-55s, 4 converted homes, a 64-bed care home and 27 affordable family homes; homes left null because the later-living total is not stated in one place. Card tag reads FORTHCOMING - PLANNING APPROVED; the news item only records a resolution to grant subject to S106.",
    "free": false,
    "why": ""
@@ -2056,8 +1806,7 @@
     "https://www.scottishconstructionnow.com/articles/former-edinburgh-school-to-be-transformed-into-extra-care-community",
     "https://projectscot.com/2026/03/plans-progress-for-25m-edinburgh-retirement-village/"
    ],
-   "url": "https://www.scottishconstructionnow.com/articles/former-edinburgh-school-to-be-transformed-into-extra-care-community",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Coltbridge Terrace, former St George's School campus. Council was \"minded to approve\" in March 2026 (projectscot, 26 Mar 2026); detailed permission July 2026 per Scottish Construction Now (30 Oct 2026), which also says \"Redevelopment work is expected to begin in the new year.\" Listed-building refurbishment plus new build. Tenure not stated. Vivere describes it as extra care (24/7 care), not a care home.",
    "free": false,
    "why": ""
@@ -2087,8 +1836,7 @@
    "sources": [
     "https://my.torus.co.uk/news/post/work-starts-270-home-eco-extra-care-schemes-sefton-torus-invests-95m"
    ],
-   "url": "https://my.torus.co.uk/news/post/work-starts-270-home-eco-extra-care-schemes-sefton-torus-invests-95m",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "141 = 118 in main extra care block, 18 in two independent living buildings, 5 mews houses. Contractor Caddick Construction. The 270 figure in the stage quote covers both Torus Sefton sites (this one and Maghull). Scheme name not given; row named by street.",
    "free": false,
    "why": ""
@@ -2118,8 +1866,7 @@
    "sources": [
     "https://my.torus.co.uk/news/post/work-starts-270-home-eco-extra-care-schemes-sefton-torus-invests-95m"
    ],
-   "url": "https://my.torus.co.uk/news/post/work-starts-270-home-eco-extra-care-schemes-sefton-torus-invests-95m",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Contractor Eric Wright Construction. Homes England grant over £10m. Scheme also serves people with supported housing needs, not only older people. Scheme name not given; row named by street.",
    "free": false,
    "why": ""
@@ -2149,8 +1896,7 @@
    "sources": [
     "https://www.sefton.gov.uk/mysefton-news/latest-news/brand-new-ainsdale-extra-care-facility-due-to-open-in-march-2027/"
    ],
-   "url": "https://www.sefton.gov.uk/mysefton-news/latest-news/brand-new-ainsdale-extra-care-facility-due-to-open-in-march-2027/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Homes figure is approximate (\"Around 90\"). Same site has an 8-bed short-term unit (Willow View) for people with learning disabilities/autism and 40 general affordable homes; neither counted. £33.9m development, £13.3m Homes England capital. Tenure not stated. Opening quote has no space after the comma on the page.",
    "free": false,
    "why": ""
@@ -2180,8 +1926,7 @@
    "sources": [
     "https://news.leeds.gov.uk/news/extra-care-housing-scheme-is-laying-the-foundations-for-independent-living"
    ],
-   "url": "https://news.leeds.gov.uk/news/extra-care-housing-scheme-is-laying-the-foundations-for-independent-living",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Built by Morgan Sindall Construction. Stage news is May 2025; no later item found, so it may be near completion.",
    "free": false,
    "why": ""
@@ -2211,8 +1956,7 @@
    "sources": [
     "https://www.lincolnshire.gov.uk/news/article/2274/new-housing-with-extra-care-welcomes-first-resident"
    ],
-   "url": "https://www.lincolnshire.gov.uk/news/article/2274/new-housing-with-extra-care-welcomes-first-resident",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "72 = 62 rented apartments + 10 OPSO bungalows. Partnership with Lincolnshire County Council and West Lindsey District Council; £5.6m Homes England grant. LACE quote elsewhere on the page says 62 homes (apartments only).",
    "free": false,
    "why": ""
@@ -2242,8 +1986,7 @@
    "sources": [
     "https://stockporthomes.org/about-us/news/corporate-news/brookhead-lodge-officially-opens-bringing-high-quality-extra-care-living-to-stockport/"
    ],
-   "url": "https://stockporthomes.org/about-us/news/corporate-news/brookhead-lodge-officially-opens-bringing-high-quality-extra-care-living-to-stockport/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Official opening 17 June 2026; the item says a buffet was laid on \"for residents\" but does not give the date the first residents moved in. Care by Valley Care. Built by Rowlinson Construction on a former sheltered scheme site.",
    "free": false,
    "why": ""
@@ -2266,7 +2009,7 @@
    "price": 375000,
    "price_for": "",
    "price_quote": "From 375,000",
-   "charge": "approximately £4,200 per year, or £350 per month",
+   "charge": "about £4,200 a year",
    "charge_quote": "The service charge is approximately £4,200 per year, or £350 per month.",
    "model": "Sale",
    "model_quote": "The properties are leasehold with a 999-year term.",
@@ -2275,8 +2018,7 @@
     "https://www.constructionviewonline.co.uk/2026/02/04/new-21m-retirement-village-opens-in-kent/",
     "https://villafont.com/find-your-home/herne-bay-gardens"
    ],
-   "url": "https://southeastbusiness.com/2026/01/20/21m-retirement-village-opens-in-kent/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Canterbury Road. Village also includes Dunham Care's 67-bed Herne Bay Manor care home, not counted. Officially opened by the Lord Mayor of Canterbury (southeastbusiness 20 Jan 2026; constructionviewonline reposted 4 Feb 2026). Over-60s; Villafont FAQ says purchasers must be 60+. Price quote on Villafont page renders without the £ sign in extracted text (\"From 375,000\"); individual listings show £375,000.",
    "free": false,
    "why": ""
@@ -2308,8 +2050,7 @@
     "https://adlington.co.uk/locations/exeter/",
     "https://adlington.co.uk/locations-developments/"
    ],
-   "url": "https://adlington.co.uk/as-soon-as-i-came-here-i-felt-like-i-was-living-again/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Weirfield Road. Price quote is from the Adlington locations page, where \"For sale from £209,950\" sits directly under \"Radford House, Weirfield Road\". The Exeter page shows individual apartments from £272,950 with \"(other charges apply)\"; service charge amount not stated.",
    "free": false,
    "why": ""
@@ -2332,16 +2073,15 @@
    "price": 0,
    "price_for": "",
    "price_quote": "",
-   "charge": "rent from £322.61 per week including all service charges",
-   "charge_quote": "Apartments are available to rent from £322.61 per week including all service charges.",
+   "charge": "",
+   "charge_quote": "",
    "model": "Rent",
    "model_quote": "These beautiful apartments are available to rent with Progress Housing Group, an award winning, accredited and regulated not-for-profit housing provider.",
    "sources": [
     "https://www.progressgroup.org.uk/news-and-events/councillor-visits-new-flagship-extra-care-housing-development-in-lancaster-to-see-how-it-meets-local-housing-need/",
     "https://www.progressgroup.org.uk/find-a-home/independent-living-and-extra-care/st-martins-court/"
    ],
-   "url": "https://www.progressgroup.org.uk/news-and-events/councillor-visits-new-flagship-extra-care-housing-development-in-lancaster-to-see-how-it-meets-local-housing-need/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "On former University of Cumbria land. Built by Caddick Construction. Weekly figure is rent plus service charges combined (one-bed).",
    "free": false,
    "why": ""
@@ -2372,8 +2112,7 @@
     "https://www.karbonhomes.co.uk/about-us/media-centre/news/work-underway-on-morpeth-extra-care-housing-project/",
     "https://www.karbonhomes.co.uk/extra-care-schemes/merlay-house-morpeth/"
    ],
-   "url": "https://www.karbonhomes.co.uk/about-us/media-centre/news/work-underway-on-morpeth-extra-care-housing-project/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Former St George's Hospital site (King Edward's Park). Start on site news dated 6 Mar 2025; Karbon's scheme page read 18 Dec 2026 still shows \"Coming soon\" and \"Applications are not yet open.\" Scheme page lists 31 two-bed + 52 one-bed (83) though headline says 84.",
    "free": false,
    "why": ""
@@ -2403,8 +2142,7 @@
    "sources": [
     "https://cardiffdaily.co.uk/local/st-mellons/cardiff-council-unveils-llys-y-goetre-60-new-homes-for-seniors-in-st-mellons/"
    ],
-   "url": "https://cardiffdaily.co.uk/local/st-mellons/cardiff-council-unveils-llys-y-goetre-60-new-homes-for-seniors-in-st-mellons/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Council-owned \"housing with care\"/community living scheme on Crickhowell Road, built by Lovell; £12.7m Welsh Government grant. Officially opened late Jan 2026 with tenants due to move in over following weeks; actual first move-in not confirmed. A council, not a housing association. Source is Cardiff Daily (local news site).",
    "free": false,
    "why": ""
@@ -2422,7 +2160,7 @@
    "stage": "building",
    "stage_quote": "Vistry has started work on the specialist housing provider’s £18.5m, 80-flat extra care scheme off Pasture Road in Moreton, part of a wider 124-home project that also features properties from Magenta Living.",
    "stage_date": "2025-11-28",
-   "opening": "summer 2027",
+   "opening": "Summer 2027",
    "opening_quote": "The scheme will be ready for occupation by the summer of 2027.",
    "price": 0,
    "price_for": "",
@@ -2434,8 +2172,7 @@
    "sources": [
     "https://www.placenorthwest.co.uk/alpha-underway-in-wirral-with-largest-project-to-date/"
    ],
-   "url": "https://www.placenorthwest.co.uk/alpha-underway-in-wirral-with-largest-project-to-date/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "One- and two-bed apartments for over 55s. Magenta Living's 44 homes on the same site are not stated to be age-restricted and are not counted. Tenure of the extra care flats not stated on this page (search results describe them as affordable).",
    "free": false,
    "why": ""
@@ -2466,8 +2203,7 @@
     "https://www.housing21.org.uk/schemes/roman-court/",
     "https://www.housing21.org.uk/news/oundle-extra-care-scheme-celebrates-milestone/"
    ],
-   "url": "https://www.housing21.org.uk/schemes/roman-court/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Scheme page lists indicative weekly rent, service and support charges in a table (label and figure on separate lines), so service charge left null. Housing 21 news listing dates the topping-out article 4 Sep 2025.",
    "free": false,
    "why": ""
@@ -2500,8 +2236,7 @@
     "https://www.housing21.org.uk/news/cleckheaton-extra-care-scheme-reaches-topping-out-milestone/",
     "https://www.housing21.org.uk/news/new-extra-care-scheme-officially-opens/"
    ],
-   "url": "https://www.housing21.org.uk/schemes/mowat-gardens/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Official opening article dated 9 Dec 2026 on the Housing 21 news listing.",
    "free": false,
    "why": ""
@@ -2532,8 +2267,7 @@
     "https://www.housing21.org.uk/schemes/potter-court/",
     "https://www.housing21.org.uk/news/housing-21-reveals-name-for-all-electric-retirement-living-scheme/"
    ],
-   "url": "https://www.housing21.org.uk/schemes/potter-court/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Retirement Living (no on-site care); 56 = 13 bungalows + 43 apartments.",
    "free": false,
    "why": ""
@@ -2564,8 +2298,7 @@
     "https://www.housing21.org.uk/schemes/moorland-pearl-court/",
     "https://www.housing21.org.uk/news/grand-opening-of-new-scheme-in-leek/"
    ],
-   "url": "https://www.housing21.org.uk/news/grand-opening-of-new-scheme-in-leek/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Grand opening article dated 10 Dec 2026 on the Housing 21 news listing; date of first move-ins not stated (residents described as beginning to make it home). Retirement Living, no on-site care.",
    "free": false,
    "why": ""
@@ -2596,8 +2329,7 @@
     "https://www.housing21.org.uk/news/grand-opening-in-truro/",
     "https://www.housing21.org.uk/schemes/lowarth-morbies/"
    ],
-   "url": "https://www.housing21.org.uk/news/grand-opening-in-truro/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "price_from is for a 10% shared-ownership share, not full value; scheme page says shared ownership is sold out. Grand opening article dated 19 May 2026 on the news listing; first move-in date not stated.",
    "free": false,
    "why": ""
@@ -2628,8 +2360,7 @@
     "https://www.housing21.org.uk/schemes/south-hayling-court/",
     "https://www.housing21.org.uk/news/open-day-success-in-hayling-island/"
    ],
-   "url": "https://www.housing21.org.uk/schemes/south-hayling-court/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "price_from is for a 10% shared-ownership share. Opening month derived from the article date on the Housing 21 news listing (19 Dec 2025), not stated on the page itself.",
    "free": false,
    "why": ""
@@ -2661,8 +2392,7 @@
     "https://www.housing21.org.uk/news/open-day-success-in-faringdon/",
     "https://www.housing21.org.uk/news/housing-21-marks-significant-milestone-with-topping-out-ceremony-in-faringdon/"
    ],
-   "url": "https://www.housing21.org.uk/schemes/fern-meadows/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "price_from is for a 10% shared-ownership share. Official grand opening article dated 16 Apr 2026.",
    "free": false,
    "why": ""
@@ -2693,8 +2423,7 @@
     "https://www.housing21.org.uk/news/open-day-success-in-thurston/",
     "https://www.housing21.org.uk/news/thurston-extra-care-scheme-reaches-topping-out-milestone/"
    ],
-   "url": "https://www.housing21.org.uk/news/open-day-success-in-thurston/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Stage quote is truncated deliberately: the page text renders the next word as \"ope ned\" (split by markup).",
    "free": false,
    "why": ""
@@ -2725,8 +2454,7 @@
     "https://www.housing21.org.uk/news/open-day-success-in-huyton/",
     "https://www.housing21.org.uk/news/naming-and-topping-off-ceremony-held-for-retirement-living-development-in-huyton/"
    ],
-   "url": "https://www.housing21.org.uk/news/open-day-success-in-huyton/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Official opening open-day article dated 21 Apr 2026; actual first move-in date not stated (expected early 2025). Retirement Living.",
    "free": false,
    "why": ""
@@ -2757,8 +2485,7 @@
     "https://www.housing21.org.uk/news/topping-out-ceremony-in-hampshire/",
     "https://www.housing21.org.uk/news/ground-breaking-ceremony-takes-place-for-new-extra-care-scheme-in-petersfield/"
    ],
-   "url": "https://www.housing21.org.uk/news/topping-out-ceremony-in-hampshire/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Topped out (article dated 9 Sep 2026). Ground-breaking page said Spring 2027.",
    "free": false,
    "why": ""
@@ -2776,7 +2503,7 @@
    "stage": "building",
    "stage_quote": "A topping-out ceremony was held to mark a major milestone in the development of 61 brand-new Extra Care homes for people aged 55 and over in Stalham",
    "stage_date": "",
-   "opening": "spring 2027",
+   "opening": "Spring 2027",
    "opening_quote": "It is scheduled to open in the spring of 2027.",
    "price": 0,
    "price_for": "",
@@ -2788,8 +2515,7 @@
    "sources": [
     "https://www.housing21.org.uk/news/stalham-scheme-reaches-topping-out/"
    ],
-   "url": "https://www.housing21.org.uk/news/stalham-scheme-reaches-topping-out/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Topping-out article dated 9 Jun 2026.",
    "free": false,
    "why": ""
@@ -2807,7 +2533,7 @@
    "stage": "building",
    "stage_quote": "A ground-breaking ceremony has taken place to mark the commencement of work at a new Extra Care scheme in South Wootton on the edge of King’s Lynn.",
    "stage_date": "",
-   "opening": "early 2028",
+   "opening": "Early 2028",
    "opening_quote": "It is scheduled to open in early 2028.",
    "price": 0,
    "price_for": "",
@@ -2820,8 +2546,7 @@
     "https://www.housing21.org.uk/news/south-wootton-ground-breaking-cermeony/",
     "https://www.housing21.org.uk/news/naming-ceremony-for-south-wootton-scheme/"
    ],
-   "url": "https://www.housing21.org.uk/news/south-wootton-ground-breaking-cermeony/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Ground-breaking article dated 18 Feb 2026; name Saltern View announced at naming ceremony (6 Aug 2026).",
    "free": true,
    "why": ""
@@ -2851,8 +2576,7 @@
    "sources": [
     "https://www.housing21.org.uk/news/ground-breaking-in-thorpe-st-andrew/"
    ],
-   "url": "https://www.housing21.org.uk/news/ground-breaking-in-thorpe-st-andrew/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Ground-breaking article dated 7 Aug 2026; no opening date or scheme name given. Contractor Clegg Construction.",
    "free": false,
    "why": ""
@@ -2883,8 +2607,7 @@
     "https://www.housing21.org.uk/news/ground-breaking-in-gateshead/",
     "https://www.housing21.org.uk/schemes/clarke-chapman-court/"
    ],
-   "url": "https://www.housing21.org.uk/news/ground-breaking-in-gateshead/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Retirement Living; 55 = 43 apartments + 12 bungalows. Ground-breaking article dated 5 Aug 2025. Contractor Esh Construction.",
    "free": false,
    "why": ""
@@ -2902,7 +2625,7 @@
    "stage": "building",
    "stage_quote": "A topping-out ceremony was held to mark a major milestone in the development of 68 brand-new Extra Care homes for people aged 55 and over in Bridlington.",
    "stage_date": "",
-   "opening": "late Winter 2027",
+   "opening": "Late winter 2027",
    "opening_quote": "A new Extra Care scheme is opening in Bridlington, late Winter 2027.",
    "price": 0,
    "price_for": "",
@@ -2915,8 +2638,7 @@
     "https://www.housing21.org.uk/news/topping-out-ceremony-in-bridlington/",
     "https://www.housing21.org.uk/schemes/maple-lodge/"
    ],
-   "url": "https://www.housing21.org.uk/news/topping-out-ceremony-in-bridlington/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Topping-out article dated 25 Nov 2026.",
    "free": false,
    "why": ""
@@ -2947,8 +2669,7 @@
     "https://www.housing21.org.uk/news/topping-out-ceremony-in-banbury/",
     "https://www.housing21.org.uk/schemes/jacob-lodge/"
    ],
-   "url": "https://www.housing21.org.uk/news/topping-out-ceremony-in-banbury/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "CONFLICT on timing: topping-out article (5 Nov 2026) says opening Autumn 2027; scheme page says \"due to be completed in Summer 2028\". Retirement Living, social rent.",
    "free": false,
    "why": ""
@@ -2978,8 +2699,7 @@
    "sources": [
     "https://www.housing21.org.uk/news/extra-care-scheme-taking-shape-in-lambeth/"
    ],
-   "url": "https://www.housing21.org.uk/news/extra-care-scheme-taking-shape-in-lambeth/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Article dated 11 Dec 2026. Scheme has no published name yet.",
    "free": false,
    "why": ""
@@ -3010,8 +2730,7 @@
     "https://www.anchor.org.uk/news-events-blogs/news/anchor-residents-celebrate-wharfs-first-anniversary",
     "https://www.anchor.org.uk/news-events-blogs/news/wharf-rochester-kent-reaches-practical-completion"
    ],
-   "url": "https://www.anchor.org.uk/news-events-blogs/news/anchor-residents-celebrate-wharfs-first-anniversary",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "price_from is for a 25% shared-ownership share. Practical completion page dated Jan 2025 (sitemap); anniversary page says first anniversary celebrated on 16th April.",
    "free": false,
    "why": ""
@@ -3042,8 +2761,7 @@
     "https://www.anchor.org.uk/news-events-blogs/news/mulberry-house-hosts-festive-crafting-workshop-open-art-box",
     "https://www.anchor.org.uk/media/press-room/topping-out-ceremony-marks-successful-completion-mulberry-house"
    ],
-   "url": "https://www.anchor.org.uk/news-events-blogs/news/mulberry-house-hosts-festive-crafting-workshop-open-art-box",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Completion/topping-out page dated Sep 2025 (sitemap); residents in place by Dec 2026. First move-in date not stated, but after Sep 2025 completion. Part of Hazel Park neighbourhood.",
    "free": false,
    "why": ""
@@ -3073,8 +2791,7 @@
    "sources": [
     "https://www.anchor.org.uk/news-events-blogs/news/anchor-opens-piers-lodge-development-essex"
    ],
-   "url": "https://www.anchor.org.uk/news-events-blogs/news/anchor-opens-piers-lodge-development-essex",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Official opening page dated 22 Sep 2026 (sitemap); phase one completion Sep 2025.",
    "free": false,
    "why": ""
@@ -3105,8 +2822,7 @@
     "https://www.anchor.org.uk/media/press-room/anchor-opens-affordable-housing-development-later-life-peterborough",
     "https://www.anchor.org.uk/media/press-room/topping-out-ceremony-marks-successful-milestone-brambles"
    ],
-   "url": "https://www.anchor.org.uk/media/press-room/anchor-opens-affordable-housing-development-later-life-peterborough",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Over-60s. Opening page dated Jun 2026 (sitemap).",
    "free": false,
    "why": ""
@@ -3136,8 +2852,7 @@
    "sources": [
     "https://www.anchor.org.uk/media/press-room/anchor-unveils-stowe-central-development-wichelstowe"
    ],
-   "url": "https://www.anchor.org.uk/media/press-room/anchor-unveils-stowe-central-development-wichelstowe",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "price_from is for a 25% shared-ownership share. Opening page dated 8 Jun 2026 (sitemap).",
    "free": false,
    "why": ""
@@ -3167,8 +2882,7 @@
    "sources": [
     "https://www.anchor.org.uk/media/press-room/anchor-opens-affordable-housing-development-hackney"
    ],
-   "url": "https://www.anchor.org.uk/media/press-room/anchor-opens-affordable-housing-development-hackney",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "price_from is for a 10% shared-ownership share. Redevelopment of previous housing on site; returning residents. Rental part is branded Osprey Heights. Opening page dated 29 May 2026 (sitemap).",
    "free": false,
    "why": ""
@@ -3199,8 +2913,7 @@
     "https://www.anchor.org.uk/media/press-room/customers-welcomed-new-later-living-development-stockport",
     "https://www.anchor.org.uk/our-properties/peaks-rented-properties-woodford"
    ],
-   "url": "https://www.anchor.org.uk/media/press-room/customers-welcomed-new-later-living-development-stockport",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Home count not stated on pages read. First residents \"this month\" in a page dated Feb 2026 (sitemap lastmod 2026-02-10).",
    "free": false,
    "why": ""
@@ -3231,8 +2944,7 @@
     "https://www.anchor.org.uk/media/press-room/anchor-opens-80-affordable-homes-edwalton",
     "https://www.anchor.org.uk/media/press-room/anchor-marks-completion-its-blossom-house-development-edwalton"
    ],
-   "url": "https://www.anchor.org.uk/media/press-room/anchor-opens-80-affordable-homes-edwalton",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Launch event Friday 9 October (2026); half of homes occupied at that point per page.",
    "free": false,
    "why": ""
@@ -3263,8 +2975,7 @@
     "https://www.anchor.org.uk/media/press-room/local-mp-opens-new-affordable-housing-development-sutton-coldfield",
     "https://www.anchor.org.uk/news-events-blogs/news/anchor-marks-completion-its-coles-house-and-mill-place-developments-sutton"
    ],
-   "url": "https://www.anchor.org.uk/media/press-room/local-mp-opens-new-affordable-housing-development-sutton-coldfield",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Official opening page dated 17 Dec 2026 (sitemap); £35.9m scheme.",
    "free": true,
    "why": ""
@@ -3294,8 +3005,7 @@
    "sources": [
     "https://www.anchor.org.uk/media/press-room/anchor-secures-planning-100-affordable-extra-care-scheme-london-borough-newham"
    ],
-   "url": "https://www.anchor.org.uk/media/press-room/anchor-secures-planning-100-affordable-extra-care-scheme-london-borough-newham",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Extension (37 new homes) to an existing 1990s scheme, taking it to 70 homes; replaces a day centre. Planning page dated Nov 2025 (sitemap); no start-on-site news found, so \"approved\" assumes not yet started.",
    "free": false,
    "why": ""
@@ -3327,8 +3037,7 @@
     "https://www.platformhg.com/article/first-christmas-lunch-residents-herefords-new-retirement-village",
     "https://www.platformhg.com/article/new-hereford-retirement-village-will-be-called-cathedral-park"
    ],
-   "url": "https://www.platformhg.com/article/first-christmas-lunch-residents-herefords-new-retirement-village",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Retirement village with extra care facilities (staff on site 24 hours). Handover reported April 2025 (search result, not read on page); first Christmas lunch article is from Dec 2025.",
    "free": false,
    "why": ""
@@ -3360,8 +3069,7 @@
     "https://www.sanctuary-supported-living.co.uk/news/blackberry-court-celebrates-award-win-and-official-opening",
     "https://www.sanctuary-supported-living.co.uk/retirement-communities/blackberry-court-lichfield"
    ],
-   "url": "https://www.sanctuary-supported-living.co.uk/news/streethay-retirement-community-opens-its-doors-and-welcomes-its-first-resident",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "CHECK home count: opening release says 138 new homes; award release lists 78 retirement apartments plus adjacent bungalows (138 likely = 78 apartments + 60 bungalows, not confirmed on pages read). Extra care (24-hour care staff on site). Opened 2025 per search results (Aug/Sep 2025); pages read carry no date.",
    "free": false,
    "why": ""
@@ -3392,8 +3100,7 @@
     "https://www.placesforpeople.co.uk/news/all-news/new-independent-living-community-opens-in-hunstanton/",
     "https://www.placesforpeople.co.uk/find-a-home/homes-to-rent/lavender-view/"
    ],
-   "url": "https://www.placesforpeople.co.uk/news/all-news/new-independent-living-community-opens-in-hunstanton/",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Opening news datePublished 28 Sep 2026. Housing LIN says 61 apartments handed over on 17 August 2026.",
    "free": false,
    "why": ""
@@ -3424,8 +3131,7 @@
     "https://www.placesforpeople.co.uk/find-a-home/homes-to-rent/meadowcroft-lodge/",
     "https://www.surreycc.gov.uk/community/news/categories/your-council/new-extra-care-homes-reach-topping-out-milestone"
    ],
-   "url": "https://www.surreycc.gov.uk/community/news/categories/your-council/new-extra-care-homes-reach-topping-out-milestone",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Pond Meadow area of Guildford; £23m; care by Apex Prime Care.",
    "free": false,
    "why": ""
@@ -3455,8 +3161,7 @@
    "sources": [
     "https://www.stmonicatrust.org.uk/our-expertise/news-and-blog/2026/millstream-opening-completes-trusts-redevelopment-of-former-chocolate-factory"
    ],
-   "url": "https://www.stmonicatrust.org.uk/our-expertise/news-and-blog/2026/millstream-opening-completes-trusts-redevelopment-of-former-chocolate-factory",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "New block (formerly \"Block D\") added to The Chocolate Quarter retirement village (opened 2018). 18 of 44 are affordable units for council nominees; remainder presumably for sale (page gives a sales team contact but does not state tenure) so model left empty. Article in the Trust's 2026 news folder.",
    "free": false,
    "why": ""
@@ -3486,8 +3191,7 @@
    "sources": [
     "https://www.belong.org.uk/news/2026/10/belong-birkdale-apartments-released-ahead-of-early-2027-opening"
    ],
-   "url": "https://www.belong.org.uk/news/2026/10/belong-birkdale-apartments-released-ahead-of-early-2027-opening",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Counts only the 30 independent living apartments; the village also has six care households (residential, nursing and dementia care) which are excluded. Earlier documents had said spring 2026.",
    "free": false,
    "why": ""
@@ -3518,8 +3222,7 @@
     "https://www.rctcbc.gov.uk/EN/GetInvolved/RCTInvestProgramme/ResidentialandExtraCare/ResidentialandExtraCare.aspx",
     "https://www.rctcbc.gov.uk/EN/Newsroom/PressReleases/2026/February/ExpressinganinteresttobecomeatenantatthenewextracarehousinginPorth.aspx"
    ],
-   "url": "https://www.rctcbc.gov.uk/EN/GetInvolved/RCTInvestProgramme/ResidentialandExtraCare/ResidentialandExtraCare.aspx",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "For people aged 50+ with care and support needs. Council page calls the 60 apartments \"extra care beds\". Model \"rent\" inferred from \"tenants\" (tenure not stated as rent). Care by Radis Community Care. Codi Group own pages are JavaScript-only and could not be read.",
    "free": false,
    "why": ""
@@ -3549,12 +3252,11 @@
    "sources": [
     "https://www.rctcbc.gov.uk/EN/GetInvolved/RCTInvestProgramme/ResidentialandExtraCare/ResidentialandExtraCare.aspx"
    ],
-   "url": "https://www.rctcbc.gov.uk/EN/GetInvolved/RCTInvestProgramme/ResidentialandExtraCare/ResidentialandExtraCare.aspx",
-   "read": "2026-12-18",
+   "read": "2026-12-21",
    "notes": "Mixed site: extra care apartments, dementia care beds (excluded - care home element) and Later Living bungalows; home counts not stated on page read. Codi news page \"work-begins-on-new-extra-care-development-in-mountain-ash\" exists but is JavaScript-only.",
    "free": false,
    "why": ""
   }
  ],
- "note": "Hand-checked first edition, 18 Dec 2026. Every quote is checked word for word against its source by scripts/village-tracker.mjs. 15 rows rechecked blind; 3 dropped and 1 date blanked as a result."
+ "note": "Checked by hand 18 and 21 Dec 2026. Every quote is found word for word on its source by scripts/village-tracker.mjs. 15 rows rechecked blind on 18 Dec (3 dropped, 1 date blanked); all stages audited 21 Dec (6 dropped)."
 }

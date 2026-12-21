@@ -16,6 +16,7 @@
 import fs from "node:fs";
 
 const SLUG = "senior-lifestyle-business";
+const PAGE = "retirement-village-tracker";
 const AGENT = "CogentBot/1.0 (+https://seniorlifestylebusiness.com)";
 const STAGES = ["planning", "approved", "building", "opened"];
 const FACTS = {
@@ -120,6 +121,7 @@ function figureInQuote(key, row) {
   const q = fold(row[FACTS[key]]).replace(/,/g, "");
   if (key === "homes") return new RegExp(`\\b${row.homes}\\b`).test(q);
   if (key === "price") return q.includes(String(row.price)) || q.includes(`£${row.price / 1000}k`) || q.includes(String(row.price).replace(/000$/, ",000"));
+  if (key === "charge") return (fold(row.charge).replace(/,/g, "").match(/£[\d.]+/g) || []).every((n) => q.includes(n));
   return true;
 }
 
@@ -154,6 +156,8 @@ async function prove(from, to, sample) {
         if (key === "price") out.price_for = "";
       }
     }
+    // Figures can sit on a second page, so every page that proves one is linked.
+    out.more = [...new Set(Object.values(out.found))].filter((u) => u !== out.url);
     rows.push(out);
   }
 
@@ -176,8 +180,8 @@ async function prove(from, to, sample) {
   }
 
   const issue = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/London" });
-  const keep = ["name", "operator", "town", "county", "nation", "type", "homes", "stage", "opening", "price", "price_for", "charge", "model", "url", "read", "free", "why"];
-  const clean = rows.map((r) => Object.fromEntries(keep.map((k) => [k, Array.isArray(r[k]) ? r[k].join(", ") : r[k] ?? ""])));
+  const keep = ["name", "operator", "town", "county", "nation", "type", "homes", "stage", "opening", "price", "price_for", "charge", "model", "url", "more", "read", "free", "why"];
+  const clean = rows.map((r) => Object.fromEntries(keep.map((k) => [k, k !== "more" && Array.isArray(r[k]) ? r[k].join(", ") : r[k] ?? ""])));
   if (to) {
     fs.writeFileSync(to, JSON.stringify({ issue, rows: clean }, null, 1));
     fs.writeFileSync(to.replace(/\.json$/, ".proof.json"), JSON.stringify({ issue, refused, blanked, rows }, null, 1));
@@ -186,26 +190,38 @@ async function prove(from, to, sample) {
   if (refused.length) process.exitCode = 2;
 }
 
-async function load(file) {
+async function load(file, dry) {
   const { getSiteContext } = await import("@/lib/site.js");
   const wordpress = (await getSiteContext(SLUG))?.creds?.wordpress;
   if (!wordpress?.url) throw new Error(`no WordPress credential for ${SLUG}`);
-  const res = await fetch(`${wordpress.url.replace(/\/$/, "")}/wp-json/senior/v1/villages`, {
-    method: "POST",
-    headers: {
-      authorization: `Basic ${Buffer.from(`${wordpress.username}:${wordpress.appPassword}`).toString("base64")}`,
-      "content-type": "application/json",
-      "user-agent": "CogentBot/1.0",
-    },
-    body: fs.readFileSync(file, "utf8"),
-    signal: AbortSignal.timeout(60_000),
-  });
-  console.log(res.status, await res.text());
-  if (!res.ok) process.exitCode = 1;
+  const base = wordpress.url.replace(/\/$/, "");
+  const headers = {
+    authorization: `Basic ${Buffer.from(`${wordpress.username}:${wordpress.appPassword}`).toString("base64")}`,
+    "content-type": "application/json",
+    "user-agent": "CogentBot/1.0",
+  };
+  const call = async (path, body) => {
+    const res = await fetch(base + path, { headers, method: body ? "POST" : "GET", body, signal: AbortSignal.timeout(60_000) });
+    const text = await res.text();
+    if (!res.ok) throw new Error(`${path.split("?")[0]}: ${res.status} ${text.slice(0, 300)}`);
+    return JSON.parse(text);
+  };
+
+  const list = fs.readFileSync(file, "utf8");
+  const found = await call(`/wp-json/wp/v2/pages?slug=${PAGE}&status=publish,draft,private&context=edit`);
+  console.log(`${JSON.parse(list).rows.length} schemes for ${new URL(base).host}; page ${found.length ? `exists (${found[0].id}, ${found[0].status})` : "to be created"}`);
+  if (dry) return console.log("Dry run: nothing changed.");
+
+  // The list first, so the page is never public with nothing on it.
+  console.log(JSON.stringify(await call("/wp-json/senior/v1/villages", list)));
+  if (!found.length) {
+    const made = await call("/wp-json/wp/v2/pages", JSON.stringify({ slug: PAGE, title: "Retirement Village Tracker", status: "publish", content: "" }));
+    console.log(`Page created: ${made.link}`);
+  }
 }
 
 const [, self, a, b, c] = process.argv;
 if (/village-tracker\.mjs$/.test(self || "")) {
   const sample = Number((c || "").match(/^--sample=(\d+)$/)?.[1] || 0);
-  await (a === "--load" ? load(b) : prove(a, b, sample));
+  await (a === "--load" ? load(b, c === "--dry-run") : prove(a, b, sample));
 }
