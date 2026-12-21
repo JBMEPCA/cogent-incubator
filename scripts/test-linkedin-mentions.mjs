@@ -7,7 +7,9 @@
  *
  * Run: node --env-file=.env scripts/test-linkedin-mentions.mjs
  */
-import { vanityCandidates, nameCandidates, sameName, renderCommentary, escapeCommentary } from "../lib/linkedin-mentions.js";
+import { vanityCandidates, nameCandidates, sameName, renderCommentary, escapeCommentary, pageFor, organisationForHost } from "../lib/linkedin-mentions.js";
+import { askOrganisation, LookupUnavailable } from "../lib/social-bridge.js";
+import { prisma } from "../lib/prisma.js";
 
 let failed = 0;
 const check = (name, got, want) => {
@@ -83,6 +85,40 @@ check(
   renderCommentary("The DWP's report is out.", [{ urn: "urn:li:organization:163529", name: "Department for Work and Pensions (DWP)", written: "DWP" }]),
   "The @[Department for Work and Pensions \\(DWP\\)](urn:li:organization:163529)'s report is out."
 );
+
+// Page names are paid for once (three Make credits each), misses included.
+{
+  let asked = 0;
+  const cache = {};
+  const budget = { left: 2 };
+  const ask = async (v) => (asked++, v === "acme" ? { id: 1, localizedName: "Acme", localizedWebsite: "https://acme.com", extra: "x" } : null);
+  const go = (v) => pageFor(v, { cache, budget, ask });
+  await go("acme"); await go("acme"); await go("nobody"); await go("nobody");
+  check("each page name asked once", asked, 2);
+  check("budget spent only on real asks", budget.left, 0);
+  check("over budget is not an answer", [await go("third"), "vanity:third" in cache], [undefined, false]);
+  const c2 = {};
+  await pageFor("x1", { cache: c2, budget: { left: 5 }, ask: async () => { throw new LookupUnavailable("off"); } }).catch(() => {});
+  check("a refused ask is not remembered", c2, {});
+  const memo = { "vanity:acme": { org: { id: 1, localizedName: "Acme", localizedWebsite: "https://other.com" }, at: Date.now() } };
+  check("website must still match", await organisationForHost("t", "acme.com", memo, [], { left: 0 }), null);
+}
+
+// Make answers a plain "Accepted" when out of credits. That is not "no page".
+{
+  const realFetch = globalThis.fetch;
+  const realFind = prisma.globalSetting.findUnique;
+  try {
+    Object.defineProperty(prisma.globalSetting, "findUnique", { value: async () => ({ value: "https://hook.eu1.make.com/test" }), configurable: true, writable: true });
+    globalThis.fetch = async () => new Response("Accepted", { status: 200 });
+    check("Accepted is refused, not a miss", await askOrganisation("x").catch((e) => e instanceof LookupUnavailable), true);
+    globalThis.fetch = async () => Response.json({ elements: [] });
+    check("an empty list is a real miss", await askOrganisation("x"), null);
+  } finally {
+    globalThis.fetch = realFetch;
+    Object.defineProperty(prisma.globalSetting, "findUnique", { value: realFind, configurable: true, writable: true });
+  }
+}
 
 console.log(failed ? `\n${failed} FAILED` : "\nall passed");
 process.exit(failed ? 1 : 0);
