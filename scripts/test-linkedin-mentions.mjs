@@ -114,9 +114,9 @@ check(
   check("website remembered", [(await pagesOnSite("anchor.org.uk", cache, get)).pages[0], gets], ["anchor-hanover", 1]);
   check("odd hosts never fetched", [(await pagesOnSite("127.0.0.1", {}, get)).loaded, (await pagesOnSite("localhost", {}, get)).loaded, gets], [false, false, 1]);
   const anchor = { name: "Anchor", official: "Anchor Hanover Group", website: "anchor.org.uk" };
-  check("stated page first, then one guess", pagesToTry(anchor, [{ loaded: true, pages: ["anchor-hanover"] }], ["anchor.org.uk"]), ["anchor-hanover", "anchor"]);
+  check("stated page, no guess on top", pagesToTry(anchor, [{ loaded: true, pages: ["anchor-hanover"] }], ["anchor.org.uk"]), ["anchor-hanover"]);
   check("site states no page: two guesses", pagesToTry(anchor, [{ loaded: true, pages: [] }], ["anchor.org.uk"]).length, 2);
-  check("site unreadable: three guesses", pagesToTry(anchor, [{ loaded: false, pages: [] }], ["anchor.org.uk"]).length, 3);
+  check("site unreadable: two guesses", pagesToTry(anchor, [{ loaded: false, pages: [] }], ["anchor.org.uk"]).length, 2);
   check("run-together name tried second", pagesToTry({ name: "Close Brothers", official: "", website: "" })[1], "closebrothers");
 }
 
