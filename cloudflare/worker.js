@@ -156,13 +156,13 @@ function scheduledExtras(now) {
 
   // The contract list (lib/contract-leads.js, switched in App settings). Every
   // morning it reads the day's public notices, which is a few seconds' work and
-  // means the day itself starts with the week in hand. On Tuesday (FM Weekly)
-  // and Wednesday (Smart SME) it also
+  // means the day itself starts with the week in hand. On Tuesday (FM Weekly),
+  // Wednesday (Smart SME) and Thursday (Stadium) it also
   // checks, publishes and emails the list. That outlasts one request, because
   // the government's register makes callers wait, so it has eight goes and each
   // carries on from the last. The 16:00 call only asks whether it finished: a
   // long request ends in a 524 that nobody is told about, and this one does not.
-  const listDay = weekday === "Tue" || weekday === "Wed";
+  const listDay = weekday === "Tue" || weekday === "Wed" || weekday === "Thu";
   if (hour === 8 || (listDay && hour >= 9 && hour <= 15)) extra.push("/api/cron/contract-leads");
   if (listDay && hour === 16) extra.push("/api/cron/contract-leads?check=1");
 
@@ -174,6 +174,29 @@ function scheduledExtras(now) {
   const firstMonday = weekday === "Mon" && Number(new Date().toLocaleDateString("en-GB", { timeZone: "Europe/London", day: "numeric" })) <= 7;
   if ([7, 13, 19].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/inspection-watch");
   if (firstMonday && hour === 16) extra.push("/api/cron/inspection-watch?check=1");
+
+  // Fleet prices (lib/fleet-prices.js, switched in App settings). Every evening
+  // it reads the contracts signed that day, in the hours the contract list
+  // leaves the register alone. On the first Monday of the month it picks, proves
+  // and publishes the list, with every hour from 09:00 to 15:00 to finish, and
+  // the 16:00 call only asks whether it did.
+  if ([17, 18].includes(hour) || (firstMonday && hour >= 9 && hour <= 15)) extra.push("/api/cron/fleet-prices");
+  if (firstMonday && hour === 16) extra.push("/api/cron/fleet-prices?check=1");
+
+  // The UK Airport League Table (lib/airport-league.js, switched in App
+  // settings). The CAA puts out each month on no fixed day, so it looks once a
+  // day and builds the table the day both files are out. The later hours only
+  // carry on a month that was found and not finished; otherwise they cost one
+  // database read. The 16:00 call only asks whether anything is overdue.
+  if (hour >= 10 && hour <= 15) extra.push("/api/cron/airport-league");
+  if (hour === 16) extra.push("/api/cron/airport-league?check=1");
+
+  // The Farm Grants Tracker (lib/farm-grants.js, switched in App settings).
+  // Mondays: the first call reads the government pages and publishes the list,
+  // and the later hours only try again if it could not. The 16:00 call says
+  // what needs a person.
+  if (weekday === "Mon" && hour >= 9 && hour <= 15) extra.push("/api/cron/farm-grants");
+  if (weekday === "Mon" && hour === 16) extra.push("/api/cron/farm-grants?check=1");
 
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
@@ -417,6 +440,7 @@ async function runAll(env, now = new Date(), steps = null) {
     "/api/cron/supplier-catchup",
     "/api/cron/contract-leads",
     "/api/cron/inspection-watch",
+    "/api/cron/fleet-prices",
   ];
   const stillWorking = (r) => r.status === 524 && LONG_RUNNING.some((path) => r.path.startsWith(path));
   const failures = results.filter((r) => (r.error || r.status >= 400) && !stillWorking(r));
