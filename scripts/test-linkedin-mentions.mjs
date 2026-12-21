@@ -7,7 +7,9 @@
  *
  * Run: node --env-file=.env scripts/test-linkedin-mentions.mjs
  */
-import { vanityCandidates, nameCandidates, sameName, renderCommentary, escapeCommentary } from "../lib/linkedin-mentions.js";
+import { vanityCandidates, nameCandidates, sameName, renderCommentary, escapeCommentary, pageFor, pagesInHtml, pagesOnSite, pagesToTry } from "../lib/linkedin-mentions.js";
+import { askOrganisation, LookupUnavailable } from "../lib/social-bridge.js";
+import { prisma } from "../lib/prisma.js";
 
 let failed = 0;
 const check = (name, got, want) => {
@@ -83,6 +85,56 @@ check(
   renderCommentary("The DWP's report is out.", [{ urn: "urn:li:organization:163529", name: "Department for Work and Pensions (DWP)", written: "DWP" }]),
   "The @[Department for Work and Pensions \\(DWP\\)](urn:li:organization:163529)'s report is out."
 );
+
+// Page names are paid for once (three Make credits each), misses included.
+{
+  let asked = 0;
+  const cache = {};
+  const budget = { left: 2 };
+  const ask = async (v) => (asked++, v === "acme" ? { id: 1, localizedName: "Acme", localizedWebsite: "https://acme.com", extra: "x" } : null);
+  const go = (v) => pageFor(v, { cache, budget, ask });
+  await go("acme"); await go("acme"); await go("nobody"); await go("nobody");
+  check("each page name asked once", asked, 2);
+  check("budget spent only on real asks", budget.left, 0);
+  check("over budget is not an answer", [await go("third"), "vanity:third" in cache], [undefined, false]);
+  const c2 = {};
+  await pageFor("x1", { cache: c2, budget: { left: 5 }, ask: async () => { throw new LookupUnavailable("off"); } }).catch(() => {});
+  check("a refused ask is not remembered", c2, {});
+}
+
+// A company's own website states its LinkedIn page, which beats any guess.
+{
+  const html = `<a href="https://www.linkedin.com/company/anchor-hanover/">x</a> <a href="https://uk.linkedin.com/company/ANCHOR-hanover?trk=1">y</a>
+    {"sameAs":"https:\\/\\/www.linkedin.com\\/company\\/care-page"} <a href="https://linkedin.com/company/5263"> <a href="https://linkedin.com/in/someone">`;
+  check("pages read from a website", pagesInHtml(html), ["anchor-hanover", "care-page"]);
+  let gets = 0;
+  const cache = {};
+  const get = async () => (gets++, new Response(html, { status: 200 }));
+  await pagesOnSite("anchor.org.uk", cache, get);
+  check("website remembered", [(await pagesOnSite("anchor.org.uk", cache, get)).pages[0], gets], ["anchor-hanover", 1]);
+  check("odd hosts never fetched", [(await pagesOnSite("127.0.0.1", {}, get)).loaded, (await pagesOnSite("localhost", {}, get)).loaded, gets], [false, false, 1]);
+  const anchor = { name: "Anchor", official: "Anchor Hanover Group", website: "anchor.org.uk" };
+  check("stated page first, then one guess", pagesToTry(anchor, [{ loaded: true, pages: ["anchor-hanover"] }], ["anchor.org.uk"]), ["anchor-hanover", "anchor"]);
+  check("site states no page: two guesses", pagesToTry(anchor, [{ loaded: true, pages: [] }], ["anchor.org.uk"]).length, 2);
+  check("site unreadable: three guesses", pagesToTry(anchor, [{ loaded: false, pages: [] }], ["anchor.org.uk"]).length, 3);
+  check("run-together name tried second", pagesToTry({ name: "Close Brothers", official: "", website: "" })[1], "closebrothers");
+}
+
+// Make answers a plain "Accepted" when out of credits. That is not "no page".
+{
+  const realFetch = globalThis.fetch;
+  const realFind = prisma.globalSetting.findUnique;
+  try {
+    Object.defineProperty(prisma.globalSetting, "findUnique", { value: async () => ({ value: "https://hook.eu1.make.com/test" }), configurable: true, writable: true });
+    globalThis.fetch = async () => new Response("Accepted", { status: 200 });
+    check("Accepted is refused, not a miss", await askOrganisation("x").catch((e) => e instanceof LookupUnavailable), true);
+    globalThis.fetch = async () => Response.json({ elements: [] });
+    check("an empty list is a real miss", await askOrganisation("x"), null);
+  } finally {
+    globalThis.fetch = realFetch;
+    Object.defineProperty(prisma.globalSetting, "findUnique", { value: realFind, configurable: true, writable: true });
+  }
+}
 
 console.log(failed ? `\n${failed} FAILED` : "\nall passed");
 process.exit(failed ? 1 : 0);
