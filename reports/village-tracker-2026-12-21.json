@@ -1,5 +1,5 @@
 {
- "issue": "2026-12-18",
+ "issue": "2026-12-21",
  "rows": [
   {
    "name": "Audley Headley Court",
@@ -13,10 +13,13 @@
    "opening": "",
    "price": 0,
    "price_for": "",
-   "charge": "from £12.76 per sq ft a month plus deferred management charge from 5%",
+   "charge": "",
    "model": "Sale",
    "url": "https://www.audleyvillages.co.uk/retirement-villages/headley-court",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.audleyvillages.co.uk/retirement-villages/headley-court/fees"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -34,8 +37,11 @@
    "price_for": "",
    "charge": "",
    "model": "Sale",
-   "url": "https://elysianresidences.com/our-residences/the-watermark/the-watermark-kew/",
-   "read": "2026-12-18",
+   "url": "https://mcaleer-rushe.co.uk/topping-out-milestone-reached-for-new-kew-retirement-development-the-watermark/",
+   "more": [
+    "https://elysianresidences.com/our-residences/the-watermark/the-watermark-kew/"
+   ],
+   "read": "2026-12-21",
    "free": true,
    "why": ""
   },
@@ -54,7 +60,8 @@
    "charge": "",
    "model": "",
    "url": "https://elysianresidences.com/our-residences/the-bower-henley/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -73,7 +80,12 @@
    "charge": "",
    "model": "Sale",
    "url": "https://rangefordvillages.co.uk/news/first-look-96m-strawberry-fields-later-living-complex-set-to-open-in-cambridge/",
-   "read": "2026-12-18",
+   "more": [
+    "https://rangefordvillages.co.uk/news/first-bungalow-owners-move-into-strawberry-fields-stapleford/",
+    "https://rangefordvillages.co.uk/villages/strawberry-fields/",
+    "https://rangefordvillages.co.uk/fees-charges-strawberry-fields/"
+   ],
+   "read": "2026-12-21",
    "free": true,
    "why": ""
   },
@@ -92,7 +104,8 @@
    "charge": "",
    "model": "",
    "url": "https://rangefordvillages.co.uk/news/planning-permission-granted-for-bramston-park/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": true,
    "why": ""
   },
@@ -111,7 +124,8 @@
    "charge": "",
    "model": "",
    "url": "https://rangefordvillages.co.uk/villages/east-grinstead/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -130,7 +144,10 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.retirementvillages.co.uk/thrive-life/business-updates-developments/company-updates/a-celebratory-opening-mayoral-ribbon-cutting-at-botanical-place/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.retirementvillages.co.uk/our-villages/botanical-place/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -149,7 +166,10 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://chester.nub.news/news/local-news/lord-mayor-unveils-ps70m-retirement-community-in-chester-273259",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.retirementvillages.co.uk/our-villages/the-wyldewoods/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -168,7 +188,10 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.retirementvillages.co.uk/our-villages/paramount-place/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.retirementvillages.co.uk/our-villages/paramount-place/life-at-paramount-place/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -187,26 +210,10 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.retirementvillages.co.uk/our-villages/the-willowbury/",
-   "read": "2026-12-18",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Sundew Court",
-   "operator": "Untold Living",
-   "town": "Newport",
-   "county": "Shropshire",
-   "nation": "England",
-   "type": "Retirement village",
-   "homes": 0,
-   "stage": "opened",
-   "opening": "November 2026",
-   "price": 0,
-   "price_for": "",
-   "charge": "",
-   "model": "Rent, Sale",
-   "url": "https://untoldliving.com/villages/sundew-court-retirement-village",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.retirementvillages.co.uk/thrive-life/business-updates-developments/company-updates/the-launch-of-the-willowbury/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -225,7 +232,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/andover/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -244,7 +252,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/canterbury/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -263,7 +272,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/caversham/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -282,7 +292,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/clevedon/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -301,7 +312,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/cromer/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -320,7 +332,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/felixstowe/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -339,7 +352,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/horsforth/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -358,7 +372,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/hythe-kent/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -377,7 +392,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/penzance/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -396,7 +412,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/ringwood/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -415,7 +432,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/rustington/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -434,7 +452,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/st-ives/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -453,7 +472,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/thirsk/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -472,7 +492,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/torquay/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -491,7 +512,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/ampthill/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -510,7 +532,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/dunstable/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -529,7 +552,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/havant/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -548,7 +572,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/heswall/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -567,7 +592,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/lee-on-the-solent/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -586,7 +612,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/littlehampton/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -605,7 +632,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/sudbury-apartments/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -624,7 +652,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/westbury-on-trym/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -643,7 +672,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/hythe-hampshire/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -662,7 +692,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/otley/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -681,7 +712,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/bude/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -700,7 +732,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/christchurch/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -719,7 +752,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/kingswinford/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -738,7 +772,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/portishead/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -757,7 +792,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/salisbury/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -776,7 +812,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/seaford/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -795,7 +832,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/bridport/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -814,7 +852,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/faversham/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -833,7 +872,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/oadby/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -852,7 +892,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/st-neots/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -871,7 +912,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/street/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -889,8 +931,11 @@
    "price_for": "",
    "charge": "",
    "model": "Sale",
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/avocet-lodge/",
-   "read": "2026-12-18",
+   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/lapwing-mews/",
+   "more": [
+    "https://www.churchill-living.co.uk/find-a-home/buy/developments/avocet-lodge/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -909,7 +954,8 @@
    "charge": "",
    "model": "Sale",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/brunel-lodge/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -928,7 +974,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/didsbury/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -941,13 +988,14 @@
    "type": "Retirement apartments",
    "homes": 0,
    "stage": "building",
-   "opening": "summer 2027",
+   "opening": "Summer 2027",
    "price": 0,
    "price_for": "",
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/hassocks/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -966,26 +1014,8 @@
    "charge": "",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/larkfield/",
-   "read": "2026-12-18",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Tannery Lodge and Saddlers Mews",
-   "operator": "Churchill Living",
-   "town": "Wigginton",
-   "county": "North Yorkshire",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 45,
-   "stage": "building",
-   "opening": "Summer 2027",
-   "price": 288950,
-   "price_for": "",
-   "charge": "",
-   "model": "Sale",
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/tannery-lodge/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1001,10 +1031,13 @@
    "opening": "",
    "price": 324950,
    "price_for": "",
-   "charge": "£2,401.23 a year (1-bed), £3,601.85 a year (2-bed); no ground rent",
+   "charge": "£2,401.23 a year (1-bed), £3,601.85 (2-bed)",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/news-or-events/news/first-owners-settling-in-at-dreton-lodge/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.churchill-living.co.uk/find-a-home/buy/developments/dreton-lodge/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1020,10 +1053,13 @@
    "opening": "",
    "price": 299950,
    "price_for": "",
-   "charge": "£2,880.16 a year (1-bed), £4,334.09 a year (2-bed); no ground rent",
+   "charge": "£2,880.16 a year (1-bed), £4,334.09 (2-bed)",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/news-or-events/news/first-owners-enjoy-independence-in-the-heart-of-town-at-clementine-lodge/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.churchill-living.co.uk/find-a-home/buy/developments/clementine-lodge/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1039,86 +1075,11 @@
    "opening": "",
    "price": 299950,
    "price_for": "",
-   "charge": "£2,838.70 a year (1-bed), £4,258.05 (2-bed), £5,677.40 (3-bed); no ground rent",
+   "charge": "£2,838.70 a year (1-bed), £4,258.05 (2-bed), £5,677.40 (3-bed)",
    "model": "Sale, Rent",
    "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/atterbury-lodge/",
-   "read": "2026-12-18",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Adam Lock Lodge",
-   "operator": "Churchill Living",
-   "town": "Wells",
-   "county": "Somerset",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 47,
-   "stage": "opened",
-   "opening": "",
-   "price": 314950,
-   "price_for": "",
-   "charge": "£2,693.29 a year (1-bed), £4,039.93 a year (2-bed); no ground rent",
-   "model": "Sale, Rent",
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/adam-lock-lodge/",
-   "read": "2026-12-18",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Saxon Lodge",
-   "operator": "Churchill Living",
-   "town": "Little Common, Bexhill-on-Sea",
-   "county": "East Sussex",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 34,
-   "stage": "opened",
-   "opening": "",
-   "price": 342950,
-   "price_for": "",
-   "charge": "£3,033.15 a year (1-bed), £4,549.73 a year (2-bed); no ground rent",
-   "model": "Sale, Rent",
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/saxon-lodge/",
-   "read": "2026-12-18",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Hobsons Lodge",
-   "operator": "Churchill Living",
-   "town": "Penketh, Warrington",
-   "county": "Cheshire",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 56,
-   "stage": "opened",
-   "opening": "",
-   "price": 249950,
-   "price_for": "",
-   "charge": "£2,405.59 a year (1-bed), £3,608.38 a year (2-bed); no ground rent",
-   "model": "Sale",
-   "url": "https://www.churchill-living.co.uk/find-a-home/buy/developments/penketh/",
-   "read": "2026-12-18",
-   "free": false,
-   "why": ""
-  },
-  {
-   "name": "Hartley Wintney",
-   "operator": "Beechcroft",
-   "town": "Hartley Wintney",
-   "county": "Hampshire",
-   "nation": "England",
-   "type": "Retirement apartments",
-   "homes": 35,
-   "stage": "building",
-   "opening": "Sales launch summer 2027",
-   "price": 0,
-   "price_for": "",
-   "charge": "",
-   "model": "",
-   "url": "https://www.beechcroft.co.uk/news/beechcroft-secures-funding-for-new-retirement-development-in-hatley-wintney/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1137,7 +1098,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.beechcroft.co.uk/retirement-homes/buckinghamshire/beaconsfield/wilton-park/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1156,7 +1118,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.beechcroft.co.uk/retirement-homes/kent/tunbridge-wells/montier-place/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1175,7 +1138,10 @@
    "charge": "",
    "model": "Sale, Discounted market sale",
    "url": "https://www.beechcroft.co.uk/retirement-homes/hertfordshire/shenley/shenley/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.beechcroft.co.uk/news/beechcroft-acquires-planning-permission-in-shenley/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1194,7 +1160,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.beechcroft.co.uk/retirement-homes/surrey/west-horsley/west-horsley/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1213,7 +1180,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.beechcroft.co.uk/news/resolution-planning-permission-caversham-park/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1232,7 +1200,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.scottishconstructionnow.com/articles/former-edinburgh-school-to-be-transformed-into-extra-care-community",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1251,7 +1220,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://my.torus.co.uk/news/post/work-starts-270-home-eco-extra-care-schemes-sefton-torus-invests-95m",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1270,7 +1240,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://my.torus.co.uk/news/post/work-starts-270-home-eco-extra-care-schemes-sefton-torus-invests-95m",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1289,7 +1260,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.sefton.gov.uk/mysefton-news/latest-news/brand-new-ainsdale-extra-care-facility-due-to-open-in-march-2027/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1308,7 +1280,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://news.leeds.gov.uk/news/extra-care-housing-scheme-is-laying-the-foundations-for-independent-living",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1327,7 +1300,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.lincolnshire.gov.uk/news/article/2274/new-housing-with-extra-care-welcomes-first-resident",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1346,7 +1320,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://stockporthomes.org/about-us/news/corporate-news/brookhead-lodge-officially-opens-bringing-high-quality-extra-care-living-to-stockport/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1362,10 +1337,14 @@
    "opening": "",
    "price": 375000,
    "price_for": "",
-   "charge": "approximately £4,200 per year, or £350 per month",
+   "charge": "about £4,200 a year",
    "model": "Sale",
    "url": "https://southeastbusiness.com/2026/01/20/21m-retirement-village-opens-in-kent/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.constructionviewonline.co.uk/2026/02/04/new-21m-retirement-village-opens-in-kent/",
+    "https://villafont.com/find-your-home/herne-bay-gardens"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1384,7 +1363,10 @@
    "charge": "",
    "model": "Sale",
    "url": "https://adlington.co.uk/as-soon-as-i-came-here-i-felt-like-i-was-living-again/",
-   "read": "2026-12-18",
+   "more": [
+    "https://adlington.co.uk/locations/exeter/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1400,10 +1382,13 @@
    "opening": "July 2026",
    "price": 0,
    "price_for": "",
-   "charge": "rent from £322.61 per week including all service charges",
+   "charge": "",
    "model": "Rent",
    "url": "https://www.progressgroup.org.uk/news-and-events/councillor-visits-new-flagship-extra-care-housing-development-in-lancaster-to-see-how-it-meets-local-housing-need/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.progressgroup.org.uk/find-a-home/independent-living-and-extra-care/st-martins-court/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1422,7 +1407,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.karbonhomes.co.uk/about-us/media-centre/news/work-underway-on-morpeth-extra-care-housing-project/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.karbonhomes.co.uk/extra-care-schemes/merlay-house-morpeth/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1441,7 +1429,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://cardiffdaily.co.uk/local/st-mellons/cardiff-council-unveils-llys-y-goetre-60-new-homes-for-seniors-in-st-mellons/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1454,13 +1443,14 @@
    "type": "Extra care housing",
    "homes": 80,
    "stage": "building",
-   "opening": "summer 2027",
+   "opening": "Summer 2027",
    "price": 0,
    "price_for": "",
    "charge": "",
    "model": "",
    "url": "https://www.placenorthwest.co.uk/alpha-underway-in-wirral-with-largest-project-to-date/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1479,7 +1469,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.housing21.org.uk/schemes/roman-court/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1498,7 +1489,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/schemes/mowat-gardens/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.housing21.org.uk/news/ground-breaking-ceremony-takes-place-for-a-20-million-extra-care-scheme-in-cleckheaton-kirklees/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1517,7 +1511,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/schemes/potter-court/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1536,7 +1531,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/grand-opening-of-new-scheme-in-leek/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.housing21.org.uk/schemes/moorland-pearl-court/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1555,7 +1553,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.housing21.org.uk/news/grand-opening-in-truro/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1574,7 +1573,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.housing21.org.uk/schemes/south-hayling-court/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1593,7 +1593,10 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.housing21.org.uk/schemes/fern-meadows/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.housing21.org.uk/news/open-day-success-in-faringdon/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1612,7 +1615,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.housing21.org.uk/news/open-day-success-in-thurston/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1631,7 +1635,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/open-day-success-in-huyton/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1650,7 +1655,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/topping-out-ceremony-in-hampshire/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.housing21.org.uk/news/ground-breaking-ceremony-takes-place-for-new-extra-care-scheme-in-petersfield/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1663,13 +1671,14 @@
    "type": "Extra care housing",
    "homes": 0,
    "stage": "building",
-   "opening": "spring 2027",
+   "opening": "Spring 2027",
    "price": 0,
    "price_for": "",
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/stalham-scheme-reaches-topping-out/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1682,13 +1691,14 @@
    "type": "Extra care housing",
    "homes": 77,
    "stage": "building",
-   "opening": "early 2028",
+   "opening": "Early 2028",
    "price": 0,
    "price_for": "",
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/south-wootton-ground-breaking-cermeony/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": true,
    "why": ""
   },
@@ -1707,7 +1717,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/ground-breaking-in-thorpe-st-andrew/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1726,7 +1737,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/ground-breaking-in-gateshead/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.housing21.org.uk/schemes/clarke-chapman-court/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1739,13 +1753,16 @@
    "type": "Extra care housing",
    "homes": 68,
    "stage": "building",
-   "opening": "late Winter 2027",
+   "opening": "Late winter 2027",
    "price": 0,
    "price_for": "",
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/topping-out-ceremony-in-bridlington/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.housing21.org.uk/schemes/maple-lodge/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1764,7 +1781,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/topping-out-ceremony-in-banbury/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1783,7 +1801,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.housing21.org.uk/news/extra-care-scheme-taking-shape-in-lambeth/",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1802,7 +1821,10 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.anchor.org.uk/news-events-blogs/news/anchor-residents-celebrate-wharfs-first-anniversary",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.anchor.org.uk/news-events-blogs/news/wharf-rochester-kent-reaches-practical-completion"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1821,7 +1843,10 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.anchor.org.uk/news-events-blogs/news/mulberry-house-hosts-festive-crafting-workshop-open-art-box",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.anchor.org.uk/media/press-room/topping-out-ceremony-marks-successful-completion-mulberry-house"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1840,7 +1865,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.anchor.org.uk/news-events-blogs/news/anchor-opens-piers-lodge-development-essex",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1859,7 +1885,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.anchor.org.uk/media/press-room/anchor-opens-affordable-housing-development-later-life-peterborough",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1878,7 +1905,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.anchor.org.uk/media/press-room/anchor-unveils-stowe-central-development-wichelstowe",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1897,7 +1925,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.anchor.org.uk/media/press-room/anchor-opens-affordable-housing-development-hackney",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1916,7 +1945,10 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.anchor.org.uk/media/press-room/customers-welcomed-new-later-living-development-stockport",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.anchor.org.uk/our-properties/peaks-rented-properties-woodford"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1935,7 +1967,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.anchor.org.uk/media/press-room/anchor-opens-80-affordable-homes-edwalton",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1954,7 +1987,8 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.anchor.org.uk/media/press-room/local-mp-opens-new-affordable-housing-development-sutton-coldfield",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": true,
    "why": ""
   },
@@ -1973,7 +2007,8 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.anchor.org.uk/media/press-room/anchor-secures-planning-100-affordable-extra-care-scheme-london-borough-newham",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -1992,7 +2027,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.platformhg.com/article/first-christmas-lunch-residents-herefords-new-retirement-village",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.platformhg.com/article/handover-new-retirement-village-hereford"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -2011,7 +2049,10 @@
    "charge": "",
    "model": "Rent, Shared ownership",
    "url": "https://www.sanctuary-supported-living.co.uk/news/streethay-retirement-community-opens-its-doors-and-welcomes-its-first-resident",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.sanctuary-supported-living.co.uk/news/blackberry-court-celebrates-award-win-and-official-opening"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -2030,7 +2071,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.placesforpeople.co.uk/news/all-news/new-independent-living-community-opens-in-hunstanton/",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.placesforpeople.co.uk/find-a-home/homes-to-rent/lavender-view/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -2049,7 +2093,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.surreycc.gov.uk/community/news/categories/your-council/new-extra-care-homes-reach-topping-out-milestone",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.placesforpeople.co.uk/find-a-home/homes-to-rent/meadowcroft-lodge/"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -2068,7 +2115,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.stmonicatrust.org.uk/our-expertise/news-and-blog/2026/millstream-opening-completes-trusts-redevelopment-of-former-chocolate-factory",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -2087,7 +2135,8 @@
    "charge": "",
    "model": "Rent, Sale",
    "url": "https://www.belong.org.uk/news/2026/10/belong-birkdale-apartments-released-ahead-of-early-2027-opening",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -2106,7 +2155,10 @@
    "charge": "",
    "model": "Rent",
    "url": "https://www.rctcbc.gov.uk/EN/GetInvolved/RCTInvestProgramme/ResidentialandExtraCare/ResidentialandExtraCare.aspx",
-   "read": "2026-12-18",
+   "more": [
+    "https://www.rctcbc.gov.uk/EN/Newsroom/PressReleases/2026/February/ExpressinganinteresttobecomeatenantatthenewextracarehousinginPorth.aspx"
+   ],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   },
@@ -2125,7 +2177,8 @@
    "charge": "",
    "model": "",
    "url": "https://www.rctcbc.gov.uk/EN/GetInvolved/RCTInvestProgramme/ResidentialandExtraCare/ResidentialandExtraCare.aspx",
-   "read": "2026-12-18",
+   "more": [],
+   "read": "2026-12-21",
    "free": false,
    "why": ""
   }

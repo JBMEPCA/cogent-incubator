@@ -132,6 +132,18 @@ async function prove(from, to, sample) {
   const blanked = [];
   const unread = new Set();
 
+  // Every page once: sites side by side, but one page at a time on each site.
+  const byHost = new Map();
+  for (const url of new Set(picks.rows.flatMap((row) => row.sources || []))) {
+    const { host } = new URL(url);
+    byHost.set(host, [...(byHost.get(host) || []), url]);
+  }
+  await Promise.all(
+    [...byHost.values()].map(async (urls) => {
+      for (const url of urls) await read(url);
+    })
+  );
+
   for (const row of picks.rows) {
     const urls = row.sources || [];
     const label = `${row.name}, ${row.town} (${row.operator})`;
