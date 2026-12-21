@@ -43,11 +43,11 @@ if (pages && !fs.existsSync(file("pool"))) {
 const site = { id: "trial", slug: "dental-business-news", name: "Dental Business News" };
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 let cost = 0;
-const think = async ({ system, user, model, maxTokens }) => {
+const think = async ({ system, user, model, maxTokens, effort }) => {
   for (let go = 0; ; go++) {
     try {
       const res = await client.messages
-        .stream({ model, max_tokens: maxTokens, thinking: { type: "adaptive" }, system, messages: [{ role: "user", content: user }] })
+        .stream({ model, max_tokens: maxTokens, thinking: { type: "adaptive" }, ...(effort ? { output_config: { effort } } : {}), system, messages: [{ role: "user", content: user }] })
         .finalMessage();
       cost += costOf(model, res.usage);
       if (res.stop_reason === "max_tokens") throw new Error("reply cut off");
