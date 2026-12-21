@@ -7,7 +7,7 @@
  *
  * Run: node --env-file=.env scripts/test-linkedin-mentions.mjs
  */
-import { vanityCandidates, nameCandidates, sameName, renderCommentary, escapeCommentary, pageFor, organisationForHost } from "../lib/linkedin-mentions.js";
+import { vanityCandidates, nameCandidates, sameName, renderCommentary, escapeCommentary, pageFor, pagesInHtml, pagesOnSite, pagesToTry } from "../lib/linkedin-mentions.js";
 import { askOrganisation, LookupUnavailable } from "../lib/social-bridge.js";
 import { prisma } from "../lib/prisma.js";
 
@@ -100,8 +100,24 @@ check(
   const c2 = {};
   await pageFor("x1", { cache: c2, budget: { left: 5 }, ask: async () => { throw new LookupUnavailable("off"); } }).catch(() => {});
   check("a refused ask is not remembered", c2, {});
-  const memo = { "vanity:acme": { org: { id: 1, localizedName: "Acme", localizedWebsite: "https://other.com" }, at: Date.now() } };
-  check("website must still match", await organisationForHost("t", "acme.com", memo, [], { left: 0 }), null);
+}
+
+// A company's own website states its LinkedIn page, which beats any guess.
+{
+  const html = `<a href="https://www.linkedin.com/company/anchor-hanover/">x</a> <a href="https://uk.linkedin.com/company/ANCHOR-hanover?trk=1">y</a>
+    {"sameAs":"https:\\/\\/www.linkedin.com\\/company\\/care-page"} <a href="https://linkedin.com/company/5263"> <a href="https://linkedin.com/in/someone">`;
+  check("pages read from a website", pagesInHtml(html), ["anchor-hanover", "care-page"]);
+  let gets = 0;
+  const cache = {};
+  const get = async () => (gets++, new Response(html, { status: 200 }));
+  await pagesOnSite("anchor.org.uk", cache, get);
+  check("website remembered", [(await pagesOnSite("anchor.org.uk", cache, get)).pages[0], gets], ["anchor-hanover", 1]);
+  check("odd hosts never fetched", [(await pagesOnSite("127.0.0.1", {}, get)).loaded, (await pagesOnSite("localhost", {}, get)).loaded, gets], [false, false, 1]);
+  const anchor = { name: "Anchor", official: "Anchor Hanover Group", website: "anchor.org.uk" };
+  check("stated page first, then one guess", pagesToTry(anchor, [{ loaded: true, pages: ["anchor-hanover"] }], ["anchor.org.uk"]), ["anchor-hanover", "anchor"]);
+  check("site states no page: two guesses", pagesToTry(anchor, [{ loaded: true, pages: [] }], ["anchor.org.uk"]).length, 2);
+  check("site unreadable: three guesses", pagesToTry(anchor, [{ loaded: false, pages: [] }], ["anchor.org.uk"]).length, 3);
+  check("run-together name tried second", pagesToTry({ name: "Close Brothers", official: "", website: "" })[1], "closebrothers");
 }
 
 // Make answers a plain "Accepted" when out of credits. That is not "no page".
