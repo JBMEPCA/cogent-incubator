@@ -1,0 +1,4060 @@
+{
+ "month": "2026-12",
+ "label": "December 2026",
+ "built": "2026-12-21",
+ "read": 358,
+ "rows": [
+  {
+   "key": "colt-hayes-digital-park-lon6-8",
+   "name": "Hayes Digital Park expansion (London 6, 7 and 8)",
+   "operator": "Colt Data Centre Services (Colt DCS)",
+   "place": "Hayes Digital Park, Hayes, London Borough of Hillingdon",
+   "region": "London",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": 97,
+   "mwNote": "Added IT power, taking the campus to 160MW, says Colt DCS",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£2.5bn",
+   "investmentBy": "Colt DCS",
+   "power": "National Grid power contracts secured; high voltage supply due by October 2027, says Colt DCS",
+   "aigz": "",
+   "opening": "London 6 early 2029; construction to start mid-2026",
+   "ref": "",
+   "confidence": "high",
+   "why": "The committee resolved to grant; we have not seen the issued decision.",
+   "latest": "2025-11-04",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Colt DCS",
+     "url": "https://www.coltdatacentres.net/en-GB/press-releases/data-centres/2025/11/colt-dcs-london-hayes-expansion",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "ada-docklands-data-centre-campus",
+   "name": "Docklands Data Centre Campus",
+   "operator": "Ada Infrastructure (with GLP Capital Partners)",
+   "place": "Former paint factory site next to Tate & Lyle, Royal Docks, London Borough of Newham",
+   "region": "London",
+   "stage": "approved",
+   "stageDate": "2024-12",
+   "mw": 210,
+   "mwNote": "Campus of three 70MW buildings, as reported by the Newham Recorder; not stated whether IT or total",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "First building ready for occupation by the end of 2028",
+   "ref": "24/02660/REM (reserved matters, multi-function building only)",
+   "confidence": "medium",
+   "why": "McLaren named in February 2026 to build the shell of the first building. No start on site reported.",
+   "latest": "2026-03-06",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Royal Docks",
+     "url": "https://royaldocks.london/articles/docklands-data-centre-campus-update",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Newham Recorder",
+     "url": "https://www.newhamrecorder.co.uk/news/24439978.royal-docks-host-one-londons-largest-data-centres/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "The Construction Index",
+     "url": "https://www.theconstructionindex.co.uk/news/view/mclaren-lands-docklands-data-centre",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "London Build",
+     "url": "https://www.londonbuildexpo.com/news/mclaren-construction-appointed-contractor-70mw-first-phase-ada-infrastructures-flagship-docklands-data-centre-campus",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "bidder-street-canning-town",
+   "name": "Bidder Street hyperscale data centre",
+   "operator": "L&G, Goldacre and sineQN",
+   "place": "Bidder Street, Canning Town, London Borough of Newham",
+   "region": "London",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": 80,
+   "mwNote": "IT power, says the L&G, Goldacre and sineQN release",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£750m",
+   "investmentBy": "L&G, Goldacre and sineQN",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "Our latest source is from October 2024. No start on site found.",
+   "latest": "2024-10-16",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "L&G",
+     "url": "https://group.legalandgeneral.com/newsroom/press-releases/2024/10/planning-consent-secured-by-l-g-goldacre-and-sineqn-for-750m-hyperscale-data-centre-investment-in-newham-london/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "east-havering-data-centre-campus",
+   "name": "East Havering Data Centre Campus",
+   "operator": "Digital Reef",
+   "place": "North Ockendon, east of the M25 on the Thurrock boundary, London Borough of Havering",
+   "region": "London",
+   "stage": "in planning",
+   "stageDate": "2026-03-06",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Up to 400,000 square meters",
+   "investment": "£5.3bn",
+   "investmentBy": "Havering Council Cabinet (November 2022)",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "This is a council planning order that would grant permission in advance. Consultation closed in April 2026; no adoption found. The £5.3bn dates from 2022.",
+   "latest": "2026-04-12",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Havering Council",
+     "url": "https://www.havering.gov.uk/news/article/1717/havering-local-planning-authority-opens-consultation-on-proposed-ldo-for-east-havering-data-centre-",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Havering Council",
+     "url": "https://www.havering.gov.uk/regeneration-3/east-havering-datacentre-ecology-park",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Havering Council",
+     "url": "https://www.havering.gov.uk/planning-3/east-havering-data-centre-consultation",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "enfield-m25-j24-green-belt",
+   "name": "Orbital Data Centres, M25 Junction 24",
+   "operator": "Orbital Data Centres",
+   "place": "Land south east of M25 Junction 24, The Ridgeway, Enfield (part in Hertsmere)",
+   "region": "London",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "50,000 square foot",
+   "investment": "£1.5bn",
+   "investmentBy": "Orbital Data Centres, as reported by The Barnet Society",
+   "power": "Own grid connection and substation due by 2030, says Orbital",
+   "aigz": "",
+   "opening": "Construction due to be completed by 2030",
+   "ref": "26/04732/SCOP",
+   "confidence": "medium",
+   "why": "No planning application found yet. The floor area is as reported and looks small for the sum.",
+   "latest": "2026-12-16",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning notice",
+     "url": "https://planning.org.uk/app/58/TOBV4ZJN05500",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Enfield Dispatch",
+     "url": "https://enfielddispatch.co.uk/tag/data-centres/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Hertsmere Council",
+     "url": "https://www.hertsmere.gov.uk/asset-library/Documents/09-Planning-Building-Control/Planning-Policy/Local-Plan/Land-to-the-South-East-of-Junction-24-Site-Plan.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "The Barnet Society",
+     "url": "https://www.barnetsociety.org.uk/fields-next-to-junction-24-as-well-as-junction-23-alongside-m25-motorway-are-being-proposed-as-sites-for-new-data-centres/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "truman-brewery-brick-lane",
+   "name": "Truman Brewery redevelopment, Brick Lane (includes data centre)",
+   "operator": "Truman Estates and Zeloof LLP (applicants)",
+   "place": "Truman Brewery, Brick Lane, London Borough of Tower Hamlets",
+   "region": "London",
+   "stage": "approved",
+   "stageDate": "2026-07",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "5,200 sq m",
+   "investment": "£500m",
+   "investmentBy": "LocalGov and LBC reports; figure is for the whole mixed-use scheme",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "The data centre is one part of a mixed scheme, and the £500m covers all of it.",
+   "latest": "2026-08-05",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "LBC",
+     "url": "https://www.lbc.co.uk/article/government-approves-data-centre-brick-lane-5Hjdfdf_2/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Construction Management",
+     "url": "https://constructionmanagement.co.uk/government-approves-truman-brewery-mixed-use-plan/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "LocalGov",
+     "url": "https://www.localgov.co.uk/Ministers-call-in-500m-Brick-Lane-data-centre-plan-/64551",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "segro-pure-premier-park-lon02",
+   "name": "Premier Park data centre (LON02)",
+   "operator": "SEGRO and Pure Data Centres Group joint venture (SEGRO Pure Premier Park Data Centre Limited)",
+   "place": "Unit F, 6 Premier Park Road, Park Royal NW10 (London Borough of Brent), OPDC area",
+   "region": "London",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": 56,
+   "mwNote": "Says Pure DC (IT or total load not stated)",
+   "mwCounts": true,
+   "floor": "25,281sqm (GEA)",
+   "investment": "About £1bn gross",
+   "investmentBy": "Pure DC and SEGRO",
+   "power": "70 MVA of incoming power via a new dedicated substation, says SEGRO and Pure DC",
+   "aigz": "",
+   "opening": "",
+   "ref": "25/0196/FUMOPDC",
+   "confidence": "high",
+   "why": "Committee approval, subject to referral to the Mayor of London.",
+   "latest": "2026-05-05",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "SEGRO stock exchange notice",
+     "url": "https://www.investegate.co.uk/announcement/rns/segro--sgro/data-centre-update-/9474656",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "OPDC, London",
+     "url": "https://www.london.gov.uk/moderngovopdc/documents/s63035/05%20Premier%20Park%20-%2025.0196.FUMOPDC%20-%20Committee%20report%20-%20FINAL.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Pure DC announcement",
+     "url": "https://www.globenewswire.com/news-release/2026/03/25/3262408/0/en/Pure-DC-and-SEGRO-Unlock-Major-AI-Infrastructure-Development-in-London.html",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "kao-data-park-royal-frogmore",
+   "name": "Kao Data Park Royal (former Frogmore Industrial Estate)",
+   "operator": "Kao Data (KD 9 Limited)",
+   "place": "Frogmore Industrial Estate, Acton Lane, Park Royal NW10 (London Borough of Ealing), OPDC area",
+   "region": "London",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "12,869 sqm (GIA)",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "2029",
+   "ref": "26/0198/FUMOPDC",
+   "confidence": "high",
+   "why": "Application checked in on 9 November 2026. No decision yet.",
+   "latest": "2026-12-10",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "OPDC, London",
+     "url": "https://www.london.gov.uk/moderngovopdc/documents/s63629/6.%20Committee%20Report%20-%20Frogmore%20App%202%20-%2026.0119.FUMOPDC%20rev.%201_FINAL.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Buildington",
+     "url": "https://www.buildington.co.uk/buildings/news/view/21644",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Kao Data",
+     "url": "https://kaodata.com/discover/news/kao-data-acquires-new-industrial-site-in-park-royal-west-london/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "vantage-chandos-road-park-royal",
+   "name": "Vantage Data Centres Chandos Road campus (phase 2)",
+   "operator": "Vantage Data Centres",
+   "place": "Chandos Road Trading Estate, Park Royal NW10 (London Borough of Ealing), OPDC area",
+   "region": "London",
+   "stage": "under construction",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Up to 52,000 sq.m (whole outline permission)",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "21/0013/OUTOPDC (outline); 23/0270/REMOPDC (phase 2 reserved matters)",
+   "confidence": "high",
+   "why": "Status is from the planning authority’s own register, which may include the earlier first phase.",
+   "latest": "2026-01-31",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "OPDC, London",
+     "url": "https://www.oldoakandparkroyal.co.uk/planning/developer-contributions/section-106-obligations-and-library",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "OPDC, London",
+     "url": "https://www.london.gov.uk/moderngovopdc/documents/s60629/06.%2022-0141-REMOPDC%20Chandos%20Reserved%20Matters%20Committee%20Report.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "OPDC, London",
+     "url": "https://www.london.gov.uk/moderngovopdc/documents/s63046/08a%20Appendix%201%20-%20Development%20Management%20Update%20-%20August%20to%20January%202025_26.pdf",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "ark-former-renault-site-acton",
+   "name": "Data centre on former Renault site, Western Avenue",
+   "operator": "Ark Estates 3 Ltd",
+   "place": "Former Renault Retail Group site, Western Avenue/Concord Road, Acton W3 (London Borough of Ealing), OPDC area",
+   "region": "London",
+   "stage": "challenged",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "38,144sqm",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "22/0059/FUMOPDC; 24/0141/VAROPDC",
+   "confidence": "medium",
+   "why": "The permission was due to expire on 10 November 2026 and we found no sign that work had started.",
+   "latest": "2026-01-31",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "OPDC, London",
+     "url": "https://www.london.gov.uk/moderngovopdc/documents/s62099/05.%20Renault%20site%20S73%20Committee%20report_FINAL.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "OPDC, London",
+     "url": "https://www.oldoakandparkroyal.co.uk/planning/developer-contributions/section-106-obligations-and-library",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "OPDC, London",
+     "url": "https://www.london.gov.uk/moderngovopdc/documents/s60596/05.%20Renault%20site%20Planning%20Committee%20REPORT.pdf",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "cyrusone-southall-honey-monster",
+   "name": "CyrusOne Southall data centre (former Honey Monster factory site)",
+   "operator": "CyrusOne",
+   "place": "Former Honey Monster Food Factory site, Bridge Road, Southall, London Borough of Ealing",
+   "region": "London",
+   "stage": "approved",
+   "stageDate": "2026-07-17",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "More than 52,000 sqm",
+   "investment": "£1.4bn",
+   "investmentBy": "The View from W5 (local news, May 2025)",
+   "power": "Power sourced outside the existing local grid, says CyrusOne; earlier reported plan for a private connection to the new Elstree B substation; 7,000 sqm photovoltaic facade",
+   "aigz": "",
+   "opening": "2030",
+   "ref": "",
+   "confidence": "medium",
+   "why": "Committee approval. We found no record of the Mayor of London’s decision.",
+   "latest": "2026-07-21",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2026/07/cyrusone-data-centre-approved-in-southall-amid-london-grid-concerns/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "The View from W5",
+     "url": "https://theviewfromw5.substack.com/p/gtr-southall-data-centre-ealing",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "gtr-southall-international-trading-estate",
+   "name": "GTR data centre campus, International Trading Estate, Southall",
+   "operator": "Global Technology Realty (GTR)",
+   "place": "International Trading Estate, Trident Way, Southall, London Borough of Ealing",
+   "region": "London",
+   "stage": "approved",
+   "stageDate": "2025-10",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Estimated demand 1,610,528 MWh a year, to be sourced via the National Grid, per GTR (as reported) and the council report",
+   "aigz": "",
+   "opening": "",
+   "ref": "250949FUL",
+   "confidence": "low",
+   "why": "Approval is reported by a campaign group quoting the council’s papers. Referral to the Mayor not confirmed.",
+   "latest": "2025-11-07",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Foxglove (campaign group)",
+     "url": "https://www.foxglove.org.uk/2025/11/07/london-council-approves-data-centre-using-power-for-half-a-million-homes/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "The View from W5",
+     "url": "https://theviewfromw5.substack.com/p/gtr-southall-data-centre-ealing",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "heathrow-estate-silver-jubilee-way-hounslow",
+   "name": "Heathrow Estate data centre, Silver Jubilee Way",
+   "operator": "",
+   "place": "Heathrow Estate, Silver Jubilee Way (TW4 6NF), London Borough of Hounslow",
+   "region": "London",
+   "stage": "approved",
+   "stageDate": "2026-08-06",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Up to 50,000 sq m (GEA)",
+   "investment": "",
+   "investmentBy": "",
+   "power": "80MVA connection, imported from Laleham Grid Supply Point, per planning documents as reported",
+   "aigz": "",
+   "opening": "",
+   "ref": "P/2025/3669",
+   "confidence": "low",
+   "why": "Outline approval, subject to referral to the Mayor of London. Applicant not named.",
+   "latest": "2026-08-17",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Hounslow Herald",
+     "url": "https://hounslowherald.com/green-light-for-new-hounslow-data-centre-despite-concerns-p33611-95.htm",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "manor-farm-poyle-road",
+   "name": "Manor Farm data centre and BESS, Poyle Road",
+   "operator": "Tritax Big Box",
+   "place": "Manor Farm and land north of Wraysbury Reservoir, Poyle Road, Slough",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "2026-06-10",
+   "mw": 107,
+   "mwNote": "Potential 107MW in phase one, as reported by Property Week; not stated whether IT or total",
+   "mwCounts": true,
+   "floor": "448,000 sq ft",
+   "investment": "£365m",
+   "investmentBy": "Property Week, reporting Tritax's plans when it bought the site",
+   "power": "Battery energy storage system (BESS) and ancillary substation as part of the scheme",
+   "aigz": "",
+   "opening": "",
+   "ref": "P/10076/013; APP/J0350/W/25/3366043",
+   "confidence": "high",
+   "why": "Allowed by ministers on appeal. Size and cost are from trade press, not the decision.",
+   "latest": "2026-06-10",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Property Week",
+     "url": "https://www.propertyweek.com/news/reed-approves-tritaxs-448000-sq-ft-slough-data-centre",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Slough Council",
+     "url": "https://www.slough.gov.uk/planning/public-inquiry-manor-farm",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "equinix-wexham-road-slough",
+   "name": "Equinix data centre, former AkzoNobel site, Wexham Road",
+   "operator": "Equinix",
+   "place": "Former AkzoNobel site, Wexham Road, Slough",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "2025-11-26",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "90,614sqm GEA",
+   "investment": "£1.2bn",
+   "investmentBy": "Figure given to Slough councillors at committee, as reported by the Henley Standard",
+   "power": "Existing incoming supply covers the early stages; council report says power for Stage 3 in 2033 and for Stage 4 likely by 2038",
+   "aigz": "",
+   "opening": "Full build could take up to 20 years; officers said potentially within 10 years",
+   "ref": "P/00072/152",
+   "confidence": "medium",
+   "why": "Committee backing, subject to a legal agreement.",
+   "latest": "2025-11-29",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Henley Standard",
+     "url": "https://www.henleystandard.co.uk/news/planning/701854/green-light-for-monster-data-centre-at-former-akzonobel-site.html",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Council meeting record",
+     "url": "https://civico.net/slough/documents/74234090/download",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "sdc-m40-campus-wapseys-wood",
+   "name": "SDC M40 Campus (Wapseys Wood)",
+   "operator": "Slough Holdings UK Limited (SDC)",
+   "place": "Wapseys Wood landfill site, Gerrards Cross, Buckinghamshire",
+   "region": "South East",
+   "stage": "proposed",
+   "stageDate": "2026-03-16",
+   "mw": 300,
+   "mwNote": "Up to c.300MW IT load across three buildings, per the applicant's request as summarised in the s35 direction",
+   "mwCounts": true,
+   "floor": "Approximately 240,000 sqm total floor area",
+   "investment": "About £2bn (data centres); about £3bn with the energy centre",
+   "investmentBy": "Applicant's section 35 request",
+   "power": "On-site gas turbine energy centre of c.270MW to 350MW, itself needing development consent; a later move to a grid connection is being considered",
+   "aigz": "",
+   "opening": "",
+   "ref": "EN0110030",
+   "confidence": "high",
+   "why": "Will be decided by ministers as a national project. No application lodged as far as we can find.",
+   "latest": "2026-12-10",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/data-centre-campus-wapseys-wood-buckinghamshire-section-35-direction-planning-act-2008",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://assets.publishing.service.gov.uk/media/69b7eb62b84f01b2be53a27e/Section_35_Direction_Wapseys_Wood.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Shattered",
+     "url": "https://shattered.io/uk-data-centre-nsip-wapseys-wood-2-billion-whitehall-2026/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://assets.publishing.service.gov.uk/media/69b7ece3ba47c264e6c8cfba/Request_Document_-_SDC_M40_Campus_-_Section_35_Direction.pdf",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "woodlands-park-iver",
+   "name": "Woodlands Park data centre (West London Technology Park), Iver",
+   "operator": "Greystoke Land and Altrad UK Limited",
+   "place": "Woodlands Park landfill site, land south of Slough Road, Iver",
+   "region": "South East",
+   "stage": "challenged",
+   "stageDate": "2025-07-09",
+   "mw": 90,
+   "mwNote": "Says Greystoke; not stated whether IT or total",
+   "mwCounts": true,
+   "floor": "72,000 sqm (GEA)",
+   "investment": "£1bn+",
+   "investmentBy": "Greystoke",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "PL/24/0754/OA; APP/N0410/W/24/3347353",
+   "confidence": "medium",
+   "why": "Ministers allowed this on appeal in July 2025, then accepted in January 2026 that the decision should be quashed.",
+   "latest": "2026-04",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Slough Council",
+     "url": "https://www.slough.gov.uk/downloads/file/5111/cd-7-01-appeal-decision-relating-to-woodlands-park-landfill-site-dated-9-july-2025-reference-3347353-",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Gowling WLG",
+     "url": "https://gowlingwlg.com/en/insights-resources/articles/2026/government-concedes-buckinghamshire-data-centre-judicial-review",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Leigh Day",
+     "url": "https://www.leighday.co.uk/news/press-releases/2026-news/government-admits-to-serious-error-as-permission-granted-for-legal-case-opposing-hyperscale-data-centre-in-buckinghamshire/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Greystoke",
+     "url": "https://www.greystoke.co.uk/data-centres",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "court-lane-iver",
+   "name": "Court Lane Industrial Estate data centre, Iver",
+   "operator": "Affinius Capital LLC",
+   "place": "Court Lane Industrial Estate, Court Lane, Iver",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "2024-12-06",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "65,000sqm (GEA), excluding generator yard",
+   "investment": "",
+   "investmentBy": "",
+   "power": "140MW grid connection reserved; power expected from the proposed Uxbridge Moor National Grid substation",
+   "aigz": "",
+   "opening": "",
+   "ref": "PL/22/4145/OA; APP/N0410/W/24/3337981; PL/26/02874/DE (reserved matters)",
+   "confidence": "high",
+   "why": "Outline permission from ministers. Detailed plans were with the council in May 2026.",
+   "latest": "2026-05-19",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Slough Council",
+     "url": "https://www.slough.gov.uk/downloads/file/5110/cd-7-03-appealdecisionrelatingtocourtlaneindustrialestatecourtlaneiversl0-9hl-dated-6-december-2024-reference-3337981-",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Ivers Parish Council",
+     "url": "https://www.iversparishcouncil.gov.uk/wp-content/uploads/sites/55/2026/06/Appendix-4.-Minutes-of-Planning-Commitee-19-May-2026.pdf",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/recovered-appeal-court-lane-industrial-estate-court-lane-iver-ref-3337981-6-december-2024",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "amazon-ridgeway-iver",
+   "name": "Amazon data centre, Ridgeway industrial complex, Iver",
+   "operator": "Amazon",
+   "place": "Ridgeway industrial complex, Iver",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "27 backup generators, mainly on processed vegetable fuel with diesel as fallback",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "One report from October 2026. Approval date not given.",
+   "latest": "2026-10-07",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "TechRadar",
+     "url": "https://www.techradar.com/pro/need-for-data-centres-outweighs-other-considerations-local-council-in-the-london-commuter-belt-approves-amazons-massive-m25-hub-despite-air-quality-fears",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "pinewood-studios-data-centre",
+   "name": "Pinewood Studios data centre (Pinewood South)",
+   "operator": "Pinewood Group",
+   "place": "Land south of Pinewood Studios, Iver",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "2025-12-11",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "55,030sqm",
+   "investment": "More than £1bn (estimated construction cost)",
+   "investmentBy": "Pinewood Group's planning application",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "The council resolved to grant; we have not seen the issued decision.",
+   "latest": "2025-12-11",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Pinewood Group",
+     "url": "https://pinewoodgroup.com/news/pinewood-studios-data-centre-resolution-to-grant-planning-permission-by-buckinghamshire-council/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Maidenhead Advertiser",
+     "url": "https://www.maidenhead-advertiser.co.uk/news/planning/201989/pinewood-studios-group-plans-a-new-data-centre-on-its-site.html",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "thorney-business-park-iver",
+   "name": "Thorney Business Park data centres, Thorney Lane North",
+   "operator": "",
+   "place": "Thorney Business Park, Thorney Lane North, Iver",
+   "region": "South East",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "PL/25/4316/FA",
+   "confidence": "low",
+   "why": "Known only from a consultation response. Developer and size not given.",
+   "latest": "2026-03-05",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Colne Valley Regional Park",
+     "url": "https://www.colnevalleypark.org.uk/wp-content/uploads/2026/03/PL254316FA-Thorney-Business-Park.pdf",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "thames-valley-park-earley",
+   "name": "Thames Valley Park Data Centre (former Microsoft campus)",
+   "operator": "FH Trustees Limited and FH Trustees 2 Limited, trustees of the Mapeley Beta HL Unit Trust",
+   "place": "Thames Valley Park, Earley",
+   "region": "South East",
+   "stage": "in planning",
+   "stageDate": "2026-09-28",
+   "mw": 72,
+   "mwNote": "IT load; applicant's Energy Strategy estimates about 110MW peak demand",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "More than £200m construction investment",
+   "investmentBy": "Project website (applicant); its Economic Benefits Statement estimates £165.7m to £208.4m",
+   "power": "On-site natural-gas fuel cells as a bridge until a larger grid connection, expected from 2037; substation proposed",
+   "aigz": "",
+   "opening": "Main construction February 2028 to August 2031 (indicative, applicant's Environmental Statement)",
+   "ref": "262274",
+   "confidence": "medium",
+   "why": "Outline application. No decision yet.",
+   "latest": "2026-10-03",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/thames-valley-park-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "dromenagh-farm-iver-heath",
+   "name": "CyrusOne LON6, Dromenagh Farm, Iver Heath",
+   "operator": "CyrusOne (applicant CyrusOne UK6 Limited)",
+   "place": "Dromenagh Farm, Sevenhills Road, Iver Heath",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "2025-06",
+   "mw": 108,
+   "mwNote": "IT capacity, says CyrusOne now (90MW when announced in June 2025)",
+   "mwCounts": true,
+   "floor": "63,267sqm",
+   "investment": "More than £1.2bn",
+   "investmentBy": "CyrusOne",
+   "power": "160 MVA via 132kV feeds; initial power due mid 2027, says CyrusOne",
+   "aigz": "",
+   "opening": "First capacity early 2028",
+   "ref": "PL/24/2130/FA",
+   "confidence": "low",
+   "why": "Permission rests on one local news report. No start on site found.",
+   "latest": "2025-06-17",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Maidenhead Advertiser",
+     "url": "https://www.maidenhead-advertiser.co.uk/news/planning/201771/60-000sqm-data-centre-approved-for-iver-heath.html",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "CyrusOne",
+     "url": "https://www.cyrusone.com/data-centers/emea/london-uk-lon6",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "CyrusOne",
+     "url": "https://www.cyrusone.com/resources/press-releases/cyrusone-plans-pioneering-new-london-facility-with-sustainability-at-its-core",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://assets.publishing.service.gov.uk/media/69b7ece3ba47c264e6c8cfba/Request_Document_-_SDC_M40_Campus_-_Section_35_Direction.pdf",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "culham-ai-growth-zone",
+   "name": "Culham AI Growth Zone data centre (UKAEA Culham Campus)",
+   "operator": "UK Atomic Energy Authority (investment partner being sought)",
+   "place": "Culham Campus, Culham, Oxfordshire",
+   "region": "South East",
+   "stage": "proposed",
+   "stageDate": "2025-01-13",
+   "mw": 100,
+   "mwNote": "About 100MW steady-state power available initially, says UKAEA; not stated whether IT",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Existing connections to 132kV and 400kV grids",
+   "aigz": "Culham AI Growth Zone",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "The UK Atomic Energy Authority has been seeking a partner. No planning application found.",
+   "latest": "2026-03-16",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/Notice/005218-2025",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/45m-for-uks-first-ai-supercomputer-to-accelerate-fusion-energy",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "ebbsfleet-ai-data-centre-campus",
+   "name": "Ebbsfleet AI Data Centre Campus, New Barn Road",
+   "operator": "Clearstone",
+   "place": "Land adjacent to New Barn Road, south of Ebbsfleet, Dartford",
+   "region": "South East",
+   "stage": "proposed",
+   "stageDate": "2026-07-01",
+   "mw": 240,
+   "mwNote": "Up to 240MW IT load, 300MW total power load, per the applicant's request as summarised in the s35 direction",
+   "mwCounts": true,
+   "floor": "Up to 180,000 square metres",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Connection to the transmission network through Northfleet East substation",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "Will be decided by ministers as a national project. Not yet applied for.",
+   "latest": "2026-07-03",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/data-centre-campus-new-barn-road-dartford-section-35-direction-planning-act-2008",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Kent Current",
+     "url": "https://www.kentcurrent.news/the-data-centre-that-skipped-dartford/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://assets.publishing.service.gov.uk/media/6a44f717065c5aec12a4e4e7/Direction_Granted.pdf",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "era4-shelford-canterbury",
+   "name": "Era4 Shelford data centre",
+   "operator": "Era4",
+   "place": "Near Shelford Landfill, Broad Oak, Canterbury",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "13,000 square foot",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Primary power from landfill methane via the neighbouring Valencia Energy Centre, National Grid as top-up",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "",
+   "latest": "2026-10-27",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Silicon UK",
+     "url": "https://www.silicon.co.uk/cloud/datacenter/kent-methane-data-centre-632033",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "galaxy-redhill-expansion",
+   "name": "Galaxy Redhill data centre campus expansion",
+   "operator": "Castleforge and Galaxy Data Centers (joint venture)",
+   "place": "Foxboro Business Park, Redhill",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": 15,
+   "mwNote": "Per Castleforge and Galaxy Data Centers; not stated whether IT",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£200m follow-on investment (gross project value around £500m)",
+   "investmentBy": "Castleforge and Galaxy Data Centers joint venture",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "",
+   "latest": "2026-05-07",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Construction Management",
+     "url": "https://constructionmanagement.co.uk/new-data-centre-approved-for-redhill-to-meet-surging-london-demand/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Construction Enquirer",
+     "url": "https://www.constructionenquirer.com/2026/05/07/go-ahead-for-another-giant-data-centre-at-redhill/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "cody-technology-park-farnborough",
+   "name": "Cody Technology Park redevelopment (data centre zones)",
+   "operator": "Phoenix DevCo S.a R.l",
+   "place": "Cody Technology Park and Ball Hill, Ively Road, Farnborough",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "2026-06-17",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Up to 143,000 sqm of employment space in all; data centre share not given",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "25/00537/OUTPP",
+   "confidence": "high",
+   "why": "The committee cleared officers to grant it once a legal agreement is signed. Two of four zones are for data centres.",
+   "latest": "2026-06-17",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Rushmoor Council",
+     "url": "https://democracy.rushmoor.gov.uk/documents/s16267/Section%20C%20-%20Item%20ix%20-%20Land%20at%20Cody%20Technology%20Park%20and%20Ball%20Hill%20Ively%20Road%20Farnborough%20-%202500537.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Rushmoor Council",
+     "url": "https://democracy.rushmoor.gov.uk/documents/g1573/Printed%20minutes%2017th-Jun-2026%2019.00%20Development%20Management%20Committee.pdf?T=1",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "virtus-saunderton",
+   "name": "VIRTUS Saunderton campus",
+   "operator": "VIRTUS Data Centres (ST Telemedia Global Data Centres)",
+   "place": "Saunderton, Buckinghamshire",
+   "region": "South East",
+   "stage": "under construction",
+   "stageDate": "2025-04",
+   "mw": 78,
+   "mwNote": "IT load across four data centres, says VIRTUS (75MW when announced in 2024)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£1.4bn",
+   "investmentBy": "VIRTUS chief executive Adam Eaton, as reported by Data Centre Review",
+   "power": "National Grid contract for 120MVA",
+   "aigz": "",
+   "opening": "First data centre complete August 2027, whole campus December 2028",
+   "ref": "PL/25/6761/VRC (application to vary the 2008 planning conditions, undecided)",
+   "confidence": "high",
+   "why": "",
+   "latest": "2026-11-30",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "VIRTUS",
+     "url": "https://virtusdatacentres.com/press-releases/virtus-unveils-new-data-centre-development-in-saunderton-buckinghamshire",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "VIRTUS",
+     "url": "https://www.virtuscommunityhub.com/index.php/en/locations/uk/saunderton",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "VIRTUS",
+     "url": "https://virtusdatacentres.com/locations/uk/london/saunderton-campus",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2026/09/virtus-secures-2-45bn-financing-to-fund-uk-european-expansion/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "dc01uk-south-mimms",
+   "name": "Equinix Hertfordshire Campus (formerly DC01UK)",
+   "operator": "Equinix",
+   "place": "East of South Mimms services, Hertsmere",
+   "region": "East of England",
+   "stage": "approved",
+   "stageDate": "2025-01-23",
+   "mw": 250,
+   "mwNote": "To run the servers, says CPRE Hertfordshire, a campaign group; Equinix has not given a figure that we can find",
+   "mwCounts": false,
+   "floor": "Up to 187,000 square metres",
+   "investment": "£3.9bn",
+   "investmentBy": "Equinix",
+   "power": "Own direct National Grid connection, says Equinix; 400MVA reserved, said the council in January 2025",
+   "aigz": "",
+   "opening": "From 2032; construction expected to start in 2027",
+   "ref": "24/1152/OUTEI",
+   "confidence": "high",
+   "why": "Outline permission. The 250MW comes from a campaign group, not Equinix. First detailed plans went in during August 2026.",
+   "latest": "2026-12-15",
+   "change": "",
+   "free": true,
+   "links": [
+    {
+     "label": "Hertsmere Council",
+     "url": "https://www.hertsmere.gov.uk/news/data-centre-in-hertsmere-given-outline-permission-by-planning-committee",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Equinix",
+     "url": "https://equinixtogether.com/hertfordshire/frequently-asked-questions/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Equinix",
+     "url": "https://equinixtogether.com/hertfordshire/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "CPRE Hertfordshire",
+     "url": "https://www.cpreherts.org.uk/wp-content/uploads/sites/30/2026/04/Data-Centres-April-2026-Final.pdf",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "bedmond-road-abbots-langley",
+   "name": "Land off Bedmond Road hyperscale data centre",
+   "operator": "Greystoke Land",
+   "place": "Bedmond Road, Abbots Langley, Three Rivers",
+   "region": "East of England",
+   "stage": "approved",
+   "stageDate": "2025-05-12",
+   "mw": 96,
+   "mwNote": "Up to 96MW capacity, per FTB Chambers (appellant's counsel) summary of the decision",
+   "mwCounts": true,
+   "floor": "84,000 sq m (GEA)",
+   "investment": "Around £1bn",
+   "investmentBy": "Appellant's figure, reported by FTB Chambers",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "23/1068/OUT; appeal APP/P1940/W/24/3346061",
+   "confidence": "high",
+   "why": "Allowed by ministers on appeal after the council refused it.",
+   "latest": "2025-07-15",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Slough Council",
+     "url": "https://www.slough.gov.uk/downloads/file/5107/cd-7-02-appeal-decision-relating-to-land-off-bedmond-road-abbotts-langley-dated-12-may-2025-reference-3346061-",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Three Rivers Council",
+     "url": "https://www.threerivers.gov.uk/news/council-leader-responds-abbots-langley-data-centre",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "FTB Chambers",
+     "url": "https://www.ftbchambers.co.uk/news/news-view/hyperscale-data-centre-approval-on-grey-belt-site-in-hertfordshire",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/recovered-appeal-land-off-bedmond-road-abbots-langley-ref-3346061-12-may-2025",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "amazon-hemel-hempstead-tape",
+   "name": "Amazon tape storage data centre, Hemel Hempstead",
+   "operator": "Amazon",
+   "place": "Hemel Hempstead, Dacorum",
+   "region": "East of England",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "1,935 sq m (20,840 sq ft) footprint",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "One trade report from February 2026. A decision was expected later in the year.",
+   "latest": "2026-02-17",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2026/02/amazon-lodges-plans-for-new-tape-data-centre-in-hemel-hempstead/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "45-maylands-avenue-hemel",
+   "name": "45 Maylands Avenue data centre",
+   "operator": "Northtree Investment Management",
+   "place": "45 Maylands Avenue, Hemel Hempstead",
+   "region": "East of England",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "5,000 sq m",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "Known from the architect’s announcement in August 2025.",
+   "latest": "2025-08-29",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Specification Online",
+     "url": "https://specificationonline.co.uk/articles/2025-08-29/scott-brownrigg/outline-planning-approved-for-new-data-centre-in-hemel-hempstead",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "google-waltham-cross",
+   "name": "Google Waltham Cross data centre",
+   "operator": "Google",
+   "place": "Waltham Cross, Broxbourne",
+   "region": "East of England",
+   "stage": "opened",
+   "stageDate": "2025-09-16",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "$1bn",
+   "investmentBy": "Google (site investment announcement); the £5bn figure is Google's UK-wide two-year total, not this site",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "",
+   "latest": "2025-09-16",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Google",
+     "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/waltham-cross-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Google Cloud",
+     "url": "https://www.googlecloudpresscorner.com/2025-09-16-Google-Opens-Waltham-Cross-Data-Centre-as-Part-of-Two-year-GBP5-Billion-Investment-in-the-UK-to-Help-Power-its-AI-Economy?asPDF=1",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Google",
+     "url": "https://datacenters.google/locations/waltham-cross/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "nscale-loughton",
+   "name": "Nscale Loughton AI data centre",
+   "operator": "Nscale",
+   "place": "Alandale Scaffolding, Langston Road, Loughton, Epping Forest",
+   "region": "East of England",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": 50,
+   "mwNote": "AI and HPC capacity, able to scale to 90MW, says Nscale (Jan 2025)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£2bn",
+   "investmentBy": "Nscale",
+   "power": "Grid connection delayed to the 2030s; Nscale says it is looking at other power sources for the site",
+   "aigz": "",
+   "opening": "",
+   "ref": "EPF/1165/22; EPF/0388/26 (s73); EPF/1288/26 and EPF/1344/26 (conditions)",
+   "confidence": "high",
+   "why": "Microsoft, its named customer, is reported to have pulled out in October 2026 after the grid connection slipped to the 2030s. Nscale says it remains committed.",
+   "latest": "2026-10-20",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Loughton Town Council",
+     "url": "https://www.loughton-tc.gov.uk/_UserFiles/Files/_Minutes/209753-5_Planning_Confirmed_Minutes_-_20_Jul_26.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Nscale",
+     "url": "https://www.nscale.com/press-releases/ai-hyperscaler-nscale-to-invest-gbp-2-billion-in-the-uk-data-centre-industry",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/us-uk-pact-will-boost-advances-in-drug-discovery-create-tens-of-thousands-of-jobs-and-transform-lives",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Business Matters",
+     "url": "https://bmmagazine.co.uk/ai/microsoft-exits-loughton-data-centre/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "google-north-weald",
+   "name": "Google North Weald Airfield data centre",
+   "operator": "Google",
+   "place": "North Weald Airfield, Epping Forest",
+   "region": "East of England",
+   "stage": "approved",
+   "stageDate": "2025-12-10",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Up to 77,148 sq m (GEA)",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "EPF/0849/25",
+   "confidence": "high",
+   "why": "Approved by committee; energy and climate conditions went back to officers in April 2026. We have not seen an issued decision.",
+   "latest": "2026-05-10",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "North Weald Parish Council",
+     "url": "https://www.northweald-pc.gov.uk/google-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2025/12/googles-latest-uk-data-centre-gains-planning-approval-despite-local-opposition/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "LocalGov",
+     "url": "https://www.localgov.co.uk/Epping-Forest-DC-approves-Google-data-centre-outline-plans/63587",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Your Harlow",
+     "url": "https://www.yourharlow.com/2026/05/10/update-on-huge-google-data-centre-in-north-weald-as-energy-use-questioned/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "kao-data-harlow-klon-03",
+   "name": "Kao Data KLON-03, Harlow",
+   "operator": "Kao Data",
+   "place": "Kao Data Harlow campus, Harlow",
+   "region": "East of England",
+   "stage": "under construction",
+   "stageDate": "2025-03-12",
+   "mw": 17.6,
+   "mwNote": "Says Kao Data",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "2026 ('ready for service next year', said in Mar 2025)",
+   "ref": "",
+   "confidence": "high",
+   "why": "We have not found confirmation that it has opened.",
+   "latest": "2026-06-08",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Kao Data",
+     "url": "https://kaodata.com/discover/news/kao-data-announces-construction-of-a-new-17-6mw-liquid-cooled-ai-data-centre-in-harlow-2/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Kao Data",
+     "url": "https://kaodata.com/discover/news/nebius-chooses-kao-datas-harlow-campus-for-major-ai-infrastructure-deployment/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "google-thurrock-arena-essex",
+   "name": "Thurrock Data Centre Campus (former Arena Essex Raceway)",
+   "operator": "Google",
+   "place": "Arena Essex, Arterial Road, Purfleet-on-Thames (West Thurrock), Thurrock",
+   "region": "East of England",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Up to 130,500 sq m (GEA) across up to four buildings, plus office up to 4,000 sq m",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "25/00573/OUT",
+   "confidence": "high",
+   "why": "Outline application from July 2025. No decision found.",
+   "latest": "2026-08-09",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Thurrock Council",
+     "url": "https://www.thurrock.gov.uk/public-notices/town-and-country-planning-402",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Thurrock Council",
+     "url": "https://www.thurrock.gov.uk/public-notices/town-and-country-planning-422",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Thurrock Nub News",
+     "url": "https://thurrock.nub.news/news/local-news/spotlight-turned-on-huge-environmental-impact-of-borough-datacentre-plan-that-will-be-equal-to-500-plane-flights-a-week-272170",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Buglife",
+     "url": "https://www.buglife.org.uk/blog/race-to-the-bottom-a-thurrock-data-centre-story/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "caineal-wickford",
+   "name": "Caineal Wickford AI data centre",
+   "operator": "Caineal",
+   "place": "A127 / Old Nevendon Road, Wickford, Basildon",
+   "region": "East of England",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "27,000 sq m data halls and offices",
+   "investment": "£1.3bn",
+   "investmentBy": "Reported by IT Pro, Construction Enquirer and ACE; source of figure not stated",
+   "power": "4,500 sq m on-site substation fed by underground cables",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "",
+   "latest": "2025-09-29",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "IT Pro",
+     "url": "https://www.itpro.com/infrastructure/data-centres/plans-for-basildon-data-centre-approved",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "ACE",
+     "url": "https://www.acenet.co.uk/news/infrastructure-intelligence/1-3bn-essex-data-centre-receives-planning-approval/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Construction Enquirer",
+     "url": "https://www.constructionenquirer.com/2025/09/29/1-3bn-essex-ai-data-centre-gains-outline-planning/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "tritax-chelmsford-beaulieu",
+   "name": "Tritax Big Box Chelmsford data centres",
+   "operator": "Tritax Big Box",
+   "place": "near Beaulieu Park, Chelmsford",
+   "region": "East of England",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": 125,
+   "mwNote": "As Tritax Big Box puts it",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "The committee decision has moved to the new year.",
+   "latest": "2026-12-16",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "ResultSense",
+     "url": "https://www.resultsense.com/news/2026-12-16-chelmsford-tritax-data-centres-postponed/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "questpit-quest-park-stewartby",
+   "name": "Quest Park Data Centre Campus",
+   "operator": "Questpit Ltd",
+   "place": "Ampthill Road, Stewartby, Central Bedfordshire",
+   "region": "East of England",
+   "stage": "proposed",
+   "stageDate": "2026-06-15",
+   "mw": 720,
+   "mwNote": "Up to c.720MW IT load (1GW total), per Questpit's s35 request as noted by the Secretary of State",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Linked to a proposed on-site gas generating station; grid connection expected 2034, per Questpit",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "Will be decided by ministers as a national project. Not yet applied for.",
+   "latest": "2026-06-15",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/data-centre-campus-ampthill-road-bedford-in-central-bedfordshire-section-35-direction-planning-act-2008",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://assets.publishing.service.gov.uk/media/6a2fcaea15f2a70fac7e5f54/260615_QuestPit_Data_Centre_Campus_s35_Direction.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://assets.publishing.service.gov.uk/media/6a2fc930c39255c595b5084f/Request_Statement_on_behalf_of_Questpit_Limited.pdf",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "houghton-regis-linmere",
+   "name": "Houghton Regis data centre",
+   "operator": "Amazon (reported)",
+   "place": "Houghton Regis, Central Bedfordshire",
+   "region": "East of England",
+   "stage": "approved",
+   "stageDate": "2026-10-27",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "CB/24/03164/FULL",
+   "confidence": "medium",
+   "why": "A campaign group has begun a legal challenge to the approval.",
+   "latest": "2026-12-10",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/houghton-regis-data-centre/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Local Government Lawyer",
+     "url": "https://localgovernmentlawyer.co.uk/planning/401-planning-news/102501-council-threatened-with-legal-challenge-over-approval-for-amazon-data-centre",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Foxglove (campaign group)",
+     "url": "https://www.foxglove.org.uk/2025/06/06/foxglove-and-global-action-plan-second-uk-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "longmarsh-green-energy-kings-lynn",
+   "name": "Longmarsh Green Energy data centre campus",
+   "operator": "EPL Norfolk Ltd",
+   "place": "near King's Lynn, Norfolk",
+   "region": "East of England",
+   "stage": "proposed",
+   "stageDate": "2026-12-02",
+   "mw": 1000,
+   "mwNote": "Campus (basis not stated), per EPL Norfolk's request as noted by the Secretary of State",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Linked to a proposed solar NSIP near King's Lynn",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "Will be decided by ministers as a national project. Not yet applied for.",
+   "latest": "2026-12-04",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/data-centre-campus-longmarsh-green-energy-norfolk-section-35-direction-planning-act-2008",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://assets.publishing.service.gov.uk/media/6b11807dfa2e7c5afc3d1916/Longmarsh_S35_Direction.pdf",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "norwich-apex-keswick",
+   "name": "Norwich Apex data centre",
+   "operator": "Norwich Apex Ltd",
+   "place": "off the A140 Ipswich Road, Keswick, on the southern edge of Norwich",
+   "region": "East of England",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": 150,
+   "mwNote": "As reported by the BBC (IT or total load not stated)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Plan is to draw power from offshore wind through a nearby substation, says the developer",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "No application number found. The site’s earlier permission is for a business park.",
+   "latest": "2026-11-16",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "ResultSense",
+     "url": "https://www.resultsense.com/news/2026-10-09-keswick-data-centre-norwich-noise-wildlife/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Silicon UK",
+     "url": "https://www.silicon.co.uk/cloud/datacenter/norfolk-data-centre-630645",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "ResultSense",
+     "url": "https://www.resultsense.com/news/2026-11-16-norwich-protest-keswick-data-centre/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "xlinks-devon-data-campus",
+   "name": "Xlinks Devon Data Campus",
+   "operator": "Xlinks",
+   "place": "Alverdiscott, near Great Torrington, Torridge",
+   "region": "South West",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 1500,
+   "mwNote": "Up to 1.5GW AI compute capacity, plus 1.8GW battery storage, says Xlinks",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£12.2bn-£13.8bn",
+   "investmentBy": "Xlinks",
+   "power": "On-site 1.8GW battery storage; spare capacity at Alverdiscott substation, says Xlinks",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "No planning application yet.",
+   "latest": "2026-12-16",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Xlinks",
+     "url": "https://xlinks.co/devon-data-campus/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "ResultSense",
+     "url": "https://www.resultsense.com/news/2026-12-16-chelmsford-tritax-data-centres-postponed/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Silicon UK",
+     "url": "https://www.silicon.co.uk/cloud/datacenter/north-devon-data-centre-protest-631673",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "avonmouth-data-centre",
+   "name": "Avonmouth AI data centre",
+   "operator": "Rivington Energy, with Viridor Energy",
+   "place": "Avonmouth, Bristol",
+   "region": "South West",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": 40,
+   "mwNote": "Compute capacity, says Viridor",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Connection to the neighbouring energy-from-waste plant, plus solar and diesel back-up",
+   "aigz": "",
+   "opening": "As early as 2027, subject to planning approval",
+   "ref": "",
+   "confidence": "medium",
+   "why": "The Environment Agency and Natural England are reported to object. No decision yet.",
+   "latest": "2026-12-07",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "ResultSense",
+     "url": "https://www.resultsense.com/news/2026-12-07-avonmouth-data-centre-objections-darren-jones/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/bs11-0yu-avonmouth-data-centre-limited-environmental-permit-application-advertisement-eprzp3925mpa001",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Viridor",
+     "url": "https://www.viridor.co.uk/news-and-insights/viridor-energy-rivington-energy-partnership/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "ark-bushey-mercure",
+   "name": "Ark Bushey data centre campus (former Mercure Hotel)",
+   "operator": "Ark Estates 5 Ltd (Ark Data Centres)",
+   "place": "Tylers Way, Bushey, Hertsmere",
+   "region": "East of England",
+   "stage": "refused",
+   "stageDate": "2026-11-26",
+   "mw": 168,
+   "mwNote": "Proposed IT load, per the council officer report",
+   "mwCounts": true,
+   "floor": "131,040 sq m internal floor area",
+   "investment": "£2.5bn",
+   "investmentBy": "Press reports; source of the figure not stated",
+   "power": "Two on-site substations proposed",
+   "aigz": "",
+   "opening": "",
+   "ref": "25/1781/FUL",
+   "confidence": "medium",
+   "why": "Refused 8-5 against officers’ advice. No appeal reported.",
+   "latest": "2026-12-08",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/bushey-data-centre-rejected/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Data Phoenix",
+     "url": "https://dataphoenix.info/news/ark-watford-planning-rejection",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Digital Watch",
+     "url": "https://dig.watch/updates/hertsmere-council-defers-data-centre-decision",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "hertfordshire-data-centre-mundells",
+   "name": "Hertfordshire Data Centre, Mundells (replacement)",
+   "operator": "",
+   "place": "Mundells, Welwyn Garden City, Welwyn Hatfield",
+   "region": "East of England",
+   "stage": "approved",
+   "stageDate": "2024-07-02",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "6/2023/1618/MAJ",
+   "confidence": "high",
+   "why": "Replaces an existing data centre. Nothing newer than November 2024 found.",
+   "latest": "2024-11-07",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Welwyn Hatfield Council",
+     "url": "https://planning.welhat.gov.uk/Planning/Display/6/2023/1618/MAJ",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Welwyn Hatfield Council",
+     "url": "https://planning.welhat.gov.uk/Planning/Display/6/2024/1482/COND",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "qts-cambois",
+   "name": "QTS Cambois Data Centre Campus",
+   "operator": "QTS (Blackstone)",
+   "place": "Cambois, near Blyth, Northumberland",
+   "region": "North East",
+   "stage": "under construction",
+   "stageDate": "2025-10-09",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "540,000 sq m",
+   "investment": "Up to £10bn",
+   "investmentBy": "QTS",
+   "power": "",
+   "aigz": "North East AI Growth Zone",
+   "opening": "2028",
+   "ref": "",
+   "confidence": "high",
+   "why": "Site works are under way; the first data centre building has not been reported started.",
+   "latest": "2026-09-02",
+   "change": "",
+   "free": true,
+   "links": [
+    {
+     "label": "Construction Enquirer",
+     "url": "https://www.constructionenquirer.com/2025/03/05/planning-green-light-for-10bn-northumberland-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "North East Combined Authority",
+     "url": "https://www.northeast-ca.gov.uk/news/education-skills-and-inclusion/qts-launches-social-value-programme-during-cambois-data-centre-enabling-works-celebration",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/north-east-england-set-for-billions-in-investment-and-thousands-of-jobs-as-uk-and-us-ink-tech-partnership",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "LBC",
+     "url": "https://www.lbc.co.uk/article/data-centre-ai-northumberland-cambois-westsleekburn-qts-5HjdgqJ_2/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "stargate-uk-cobalt-park",
+   "name": "Stargate UK at Cobalt Park",
+   "operator": "Nscale with OpenAI and NVIDIA (Stargate UK)",
+   "place": "Cobalt Park, North Tyneside",
+   "region": "North East",
+   "stage": "paused",
+   "stageDate": "2026-04",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "North East AI Growth Zone",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "OpenAI said in April 2026 it had paused the project, citing energy costs and regulation.",
+   "latest": "2026-06-23",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/north-east-england-set-for-billions-in-investment-and-thousands-of-jobs-as-uk-and-us-ink-tech-partnership",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "North East Combined Authority",
+     "url": "https://www.northeast-ca.gov.uk/news/finance-and-investment/north-east-england-set-for-billions-in-investment-and-thousands-of-jobs-through-new-ai-growth-zone",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Place North East",
+     "url": "https://www.placenortheast.co.uk/plans-in-for-west-sleekburn-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Tech.eu",
+     "url": "https://tech.eu/2026/04/09/openai-hits-pause-on-flagship-uk-data-centre-scheme/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "west-sleekburn",
+   "name": "West Sleekburn data centre campus",
+   "operator": "Wansbeck Regeneration Ltd",
+   "place": "West Sleekburn, near Blyth, Northumberland",
+   "region": "North East",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "3.9m sq ft GIA",
+   "investment": "£3.8bn",
+   "investmentBy": "LBC report (not attributed to the developer)",
+   "power": "Ancillary gas generation up to 49.9MW as a bridge until full grid load; developer says it has bought an existing power connection agreement",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "No decision yet.",
+   "latest": "2026-09-02",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North East",
+     "url": "https://www.placenortheast.co.uk/plans-in-for-west-sleekburn-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "LBC",
+     "url": "https://www.lbc.co.uk/article/data-centre-ai-northumberland-cambois-westsleekburn-qts-5HjdgqJ_2/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "teesworks-foundry-data-centre",
+   "name": "Teesworks data centre (Foundry site)",
+   "operator": "South Tees Group (Teesworks)",
+   "place": "Teesworks, Redcar, Redcar and Cleveland",
+   "region": "North East",
+   "stage": "approved",
+   "stageDate": "2025",
+   "mw": 1000,
+   "mwNote": "'more than a gigawatt of computing power' potential on the Teesworks site, per CMS legal update",
+   "mwCounts": false,
+   "floor": "462,419 sq m",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "R/2025/0382/ESM",
+   "confidence": "medium",
+   "why": "The gigawatt is the potential of the whole Teesworks site. No tenant is named.",
+   "latest": "2025-12-08",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "CMS (law firm)",
+     "url": "https://cms.law/en/gbr/legal-updates/h2teesside-vs-south-tees-data-centre-government-prioritisation-and-overlapping-consents",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Planning Inspectorate",
+     "url": "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN070009-002119-STG%20Letter%20to%20SoS%20re%20H2T%20[27%20June%202025](33225633.1).pdf",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "latos-stockton",
+   "name": "Latos Stockton neural edge data centre",
+   "operator": "Latos Data Centres",
+   "place": "Preston Farm Industrial Estate, Stockton-on-Tees",
+   "region": "North East",
+   "stage": "under construction",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "1,750 sq m (two data halls)",
+   "investment": "£100m",
+   "investmentBy": "Latos (as reported by Construction Enquirer, ACE, UKTN)",
+   "power": "",
+   "aigz": "",
+   "opening": "Early 2027",
+   "ref": "",
+   "confidence": "low",
+   "why": "The September 2025 approval is well reported; the start on site rests on one report.",
+   "latest": "2026-11-27",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Construction Enquirer",
+     "url": "https://www.constructionenquirer.com/2025/09/24/green-light-for-100m-tees-valley-ai-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "ResultSense",
+     "url": "https://www.resultsense.com/news/2026-11-27-latos-kingmoor-park-carlisle-ai-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "UKTN",
+     "url": "https://www.uktech.news/ai/approval-secured-for-100m-stockton-data-centre-20250922",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "ACE",
+     "url": "https://www.acenet.co.uk/news/infrastructure-intelligence/tees-valley-100m-ai-data-centre-gets-green-light/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "microsoft-skelton-grange",
+   "name": "Microsoft Skelton Grange data centre campus",
+   "operator": "Microsoft",
+   "place": "Skelton Grange (former power station), Stourton, Leeds",
+   "region": "Yorkshire and the Humber",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "424,000 sq ft (three data centre buildings)",
+   "investment": "More than £4bn (whole Skelton Grange scheme)",
+   "investmentBy": "Harworth estimate (2024), covering the wider Skelton Grange development",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "The council resolved to grant. The £4bn covers the whole site, not just Microsoft’s part.",
+   "latest": "2026-04-27",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place Yorkshire",
+     "url": "https://www.placeyorkshire.co.uk/microsoft-gets-the-go-ahead/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Construction Enquirer",
+     "url": "https://www.constructionenquirer.com/2026/04/27/go-ahead-for-microsofts-4bn-leeds-data-hub-push/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Construction Enquirer",
+     "url": "https://www.constructionenquirer.com/2024/06/28/microsoft-to-build-hyperscale-datacentre-near-leeds/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "drax-selby-data-centre",
+   "name": "Drax Power Station data centre",
+   "operator": "Drax, with Brookfield and Radiant",
+   "place": "Drax Power Station, near Selby, North Yorkshire",
+   "region": "Yorkshire and the Humber",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 100,
+   "mwNote": "First phase up to 100MW; site could eventually host more than 1GW, says Drax",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£20bn (total, including chips); £2.5bn first phase",
+   "investmentBy": "Brookfield estimate",
+   "power": "First phase from the national grid; Drax working to repurpose its 100MW connection; later phase power from Drax generators needs government consent",
+   "aigz": "",
+   "opening": "First phase from the first quarter of 2028",
+   "ref": "",
+   "confidence": "high",
+   "why": "Not yet applied for. Consultation ran to 3 December 2026.",
+   "latest": "2026-11-04",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "The Next Web",
+     "url": "https://thenextweb.com/news/drax-brookfield-radiant-ai-data-centre-north-yorkshire-20bn",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2025/12/drax-outlines-100mw-data-centre-plan-at-selby-power-station/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/drax-data-centre/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Drax",
+     "url": "https://www.drax.com/what-we-do/ai-data-centres/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "mountpark-ferrybridge",
+   "name": "Mountpark Ferrybridge data centre (Zone A)",
+   "operator": "Mountpark",
+   "place": "Former Ferrybridge C coal stock yard, between Castleford and Knottingley, Wakefield",
+   "region": "Yorkshire and the Humber",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "One report from October 2025. The site’s existing permission is for industrial units.",
+   "latest": "2025-10-20",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place Yorkshire",
+     "url": "https://www.placeyorkshire.co.uk/mountpark-ramps-up-ferrybridge-intentions/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "elsham-tech-park",
+   "name": "Elsham Tech Park",
+   "operator": "Elsham Tech Park Ltd (Greystoke)",
+   "place": "Former RAF Elsham Wolds airfield, North Lincolnshire",
+   "region": "Yorkshire and the Humber",
+   "stage": "approved",
+   "stageDate": "2026-03-11",
+   "mw": 1000,
+   "mwNote": "Up to 1GW if fully built, as reported by Data Centre Review and in the council report",
+   "mwCounts": true,
+   "floor": "Up to 905,000 square metres of data centre space (gross internal)",
+   "investment": "Up to £10bn",
+   "investmentBy": "Project figures reported by Data Centre Review",
+   "power": "On-site energy centre up to 49.9MW, battery storage and substations",
+   "aigz": "",
+   "opening": "First phase 2029",
+   "ref": "PA/2025/643",
+   "confidence": "medium",
+   "why": "Outline. Councillors backed it subject to a legal agreement and a National Highways objection being settled.",
+   "latest": "2026-03-12",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2026/03/north-lincolnshire-approves-plans-for-major-ai-data-centre-campus/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "North Lincolnshire Council",
+     "url": "https://northlincolnshire.moderngov.co.uk/documents/s26464/PA_2025_643%20-%20major%20applications.pdf",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "humber-tech-park",
+   "name": "Humber Tech Park",
+   "operator": "Greystoke (developer company Humber Tech Park)",
+   "place": "South Killingholme, North Lincolnshire",
+   "region": "Yorkshire and the Humber",
+   "stage": "approved",
+   "stageDate": "2024-08",
+   "mw": 384,
+   "mwNote": "Says Greystoke, not stated whether IT or total (the 2024 application gave 386MW of IT power, per Construction Enquirer)",
+   "mwCounts": true,
+   "floor": "3m sq ft",
+   "investment": "£3bn+",
+   "investmentBy": "Greystoke",
+   "power": "New electricity substation on site",
+   "aigz": "Northern Lincolnshire AI Growth Zone (proposed)",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "Outline permission. The developer says detailed plans are under way.",
+   "latest": "2025-07",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Construction Enquirer",
+     "url": "https://www.constructionenquirer.com/2024/08/05/giant-3bn-humber-data-centre-campus-approved/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Greystoke",
+     "url": "https://www.greystoke.co.uk/data-centres",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "kao-data-stockport",
+   "name": "Kao Data Greater Manchester (Kenwood Point)",
+   "operator": "Kao Data",
+   "place": "Kenwood Point, Reddish, Stockport",
+   "region": "North West",
+   "stage": "under construction",
+   "stageDate": "2024-10",
+   "mw": 40,
+   "mwNote": "Says Kao Data (Place North West reported 36MW of IT power from the council meeting)",
+   "mwCounts": true,
+   "floor": "280,000 sq ft",
+   "investment": "£350m",
+   "investmentBy": "Kao Data, citing a Nicol Economics report",
+   "power": "",
+   "aigz": "",
+   "opening": "2026 (as planned in 2024; no sign it has opened)",
+   "ref": "",
+   "confidence": "medium",
+   "why": "Work began in October 2024. We found no sign that the 2026 opening was met.",
+   "latest": "2026-06-08",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "IT Pro",
+     "url": "https://www.itpro.com/infrastructure/data-centres/kao-data-kicks-off-construction-of-new-stockport-data-center",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Kao Data",
+     "url": "https://kaodata.com/discover/news/kao-data-announces-planning-approved-for-new-350m-greater-manchester-data-centre-2/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/planning-stockport-greenlights-350m-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2024/10/kao-commences-work-on-greater-manchester-data-centre/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "halo-west-salford",
+   "name": "Halo West data centre (former White's reclamation site)",
+   "operator": "Digital Land & Development (landowner Peel Waters)",
+   "place": "Off Liverpool Road, between Eccles and Irlam, Salford",
+   "region": "North West",
+   "stage": "approved",
+   "stageDate": "2025-02",
+   "mw": 13.5,
+   "mwNote": "Up to 13.5MW drawn from the National Grid, as reported by Salford Now",
+   "mwCounts": true,
+   "floor": "56,000 sq ft data hall, 12,000 sq ft offices, 63,500 sq ft plant",
+   "investment": "£250m",
+   "investmentBy": "Peel Waters (as investment from Digital Land & Development)",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "PA/2024/1810",
+   "confidence": "high",
+   "why": "",
+   "latest": "2026-11-10",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Peel Waters",
+     "url": "https://www.peelwaters.co.uk/news/unanimous-approval-for-critical-data-centre-peel-waters-site/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/salford-paves-way-for-250m-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Salford Now",
+     "url": "https://www.salfordnow.co.uk/2026/11/10/salford-residents-question-new-data-centre-in-irlam/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Invest Manchester",
+     "url": "https://www.investmanchester.co.uk/news/salford-paves-way-for-250m-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "future-point-manchester",
+   "name": "Future Point Manchester",
+   "operator": "Carlton Power and Eclipse Power Optimise",
+   "place": "Carrington, Trafford",
+   "region": "North West",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 1400,
+   "mwNote": "Energy park grid connection, say the developers; not a stated IT load",
+   "mwCounts": false,
+   "floor": "",
+   "investment": "£10.7bn",
+   "investmentBy": "Carlton Power and Eclipse Power Optimise (developers)",
+   "power": "Grid connection in 2028 via a bilateral link; more than 500MW on-site low-carbon generation planned",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "The 1.4GW is the energy park’s grid connection, not the data centre’s load. No planning application found.",
+   "latest": "2025-07-29",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2025/07/manchesters-future-point-clinches-1-4-gw-connection-to-woo-hyperscalers/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Electrical Review",
+     "url": "https://www.electricalreview.co.uk/posts/manchesters-future-point-clinches-1-4-gw-connection-to-woo-hyperscalers",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "lg-trafford-park-data-centre",
+   "name": "Trafford Park (former BMW site) data centre option",
+   "operator": "L&G (for the BMW pension fund)",
+   "place": "Trafford Park, Trafford",
+   "region": "North West",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": 36,
+   "mwNote": "Data centre option in the outline application, per Place North West",
+   "mwCounts": false,
+   "floor": "280,000 sq ft",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "118338/OUT/26",
+   "confidence": "low",
+   "why": "The application is for either a warehouse or a data centre, so it may not be built.",
+   "latest": "2026-02-26",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/lg-tables-industrial-overhaul-with-potential-for-280000-sq-ft-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "latos-manchester-newton-heath",
+   "name": "Latos Manchester neural edge data centre",
+   "operator": "Latos Data Centres",
+   "place": "Off Bower Street, Newton Heath, Manchester",
+   "region": "North West",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "28,000 sq ft",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "By 2030",
+   "ref": "PLA-2026-001350",
+   "confidence": "medium",
+   "why": "No decision yet.",
+   "latest": "2026-08-20",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/manchester-ai-ready-data-centre-proposal-tabled/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "platform-dc-bank-quay",
+   "name": "Warrington Bank Quay data centre",
+   "operator": "Platform DC",
+   "place": "Former Unilever Crosfields site, Bank Quay, Warrington",
+   "region": "North West",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "260,000 sq ft",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Grid plus on-site fuel cells, using supplies already serving the old factory",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "No decision yet.",
+   "latest": "2026-10-23",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/platform-dc-lodges-plans-for-warrington-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "ResultSense",
+     "url": "https://www.resultsense.com/news/2026-10-23-warrington-unilever-site-ai-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "spodegreen-data-centre",
+   "name": "Spodegreen data centre campus",
+   "operator": "Innova",
+   "place": "Little Bollington, near Lymm, Cheshire East (Tatton Estate land)",
+   "region": "North West",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Solar farm proposed for training facility, offices and district heating centre",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "Green belt site. An application is expected early in 2027.",
+   "latest": "2026-10-06",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/rural-cheshire-data-centre-put-forward/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Silicon UK",
+     "url": "https://www.silicon.co.uk/ai-2/cheshire-data-centre-631775",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "silicon-sands-first-data-centre",
+   "name": "Silicon Sands first data centre (technology exemplar building)",
+   "operator": "Blackpool Council (with Lancaster University)",
+   "place": "Off Squires Gate Lane, Blackpool Airport Enterprise Zone, Fylde",
+   "region": "North West",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": 6,
+   "mwNote": "Capacity, per Place North West and Blackpool Council",
+   "mwCounts": true,
+   "floor": "34,000 sq ft",
+   "investment": "",
+   "investmentBy": "",
+   "power": "SP Electricity North West to build a 330,000-volt substation for Silicon Sands",
+   "aigz": "",
+   "opening": "",
+   "ref": "25/0646",
+   "confidence": "medium",
+   "why": "Outline permission.",
+   "latest": "2026-05-01",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/first-silicon-sands-data-centre-gets-green-light/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Lancashire Combined Authority",
+     "url": "https://lancashire-cca.gov.uk/news/2025/major-step-taken-first-data-centre-part-silicon-sands",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "peel-park-fylde-data-centre",
+   "name": "Peel Park data centre",
+   "operator": "Elite UK REIT",
+   "place": "Off Brunel Way, next to DWP Peel Park campus, Fylde (near Blackpool)",
+   "region": "North West",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "240,000 sq ft (indicative gross external)",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "24/0516",
+   "confidence": "low",
+   "why": "Outline permission, from one report.",
+   "latest": "2026-02-13",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/fylde-unanimously-approves-240000-sq-ft-co-location-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "salt-ayre-lancaster",
+   "name": "Salt Ayre Leisure Centre data centre",
+   "operator": "Lancaster City Council",
+   "place": "Salt Ayre Leisure Centre, Lancaster",
+   "region": "North West",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Linked to the leisure centre's solar and heat pump systems with on-site battery storage",
+   "aigz": "",
+   "opening": "Was due by the end of March 2026; not met, no new date found",
+   "ref": "",
+   "confidence": "high",
+   "why": "A small council facility that will heat a swimming pool. Its March 2026 target was missed.",
+   "latest": "2026-09-16",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Lancaster City Council",
+     "url": "https://www.lancaster.gov.uk/news/2025/jul/plans-for-new-data-centre-get-the-green-light-from-city-councillors",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Lancaster City Council",
+     "url": "https://www.lancaster.gov.uk/assets/attach/18294/BPP-Agenda-Public.version0001.pdf",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Lancaster City Council",
+     "url": "https://lancaster.gov.uk/assets/attach/18070/Statement-of-Accounts-2025-26-DRAFT.pdf",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "latos-kingmoor-park-carlisle",
+   "name": "Latos Kingmoor Park sovereign AI data centre",
+   "operator": "Latos Data Centres (with Kingmoor Park)",
+   "place": "Kingmoor Park enterprise zone, Carlisle, Cumberland",
+   "region": "North West",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "2028",
+   "ref": "",
+   "confidence": "medium",
+   "why": "Detailed permission for the data centre is still needed.",
+   "latest": "2026-11-27",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/carlisle-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "ResultSense",
+     "url": "https://www.resultsense.com/news/2026-11-27-latos-kingmoor-park-carlisle-ai-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "l51-bootle",
+   "name": "L51 Bootle data centre (Bridle Road)",
+   "operator": "L51 Developments",
+   "place": "Off Bridle Road, Bootle, Sefton",
+   "region": "North West",
+   "stage": "proposed",
+   "stageDate": "2025-07",
+   "mw": 28,
+   "mwNote": "IT load, per L51's EIA screening request as reported by Place North West",
+   "mwCounts": true,
+   "floor": "Up to 485,000 sq ft",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "Full operation by 2029",
+   "ref": "DC/2025/01117",
+   "confidence": "low",
+   "why": "Known from a July 2025 request for an environmental ruling, not an application.",
+   "latest": "2025-07-14",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/large-bootle-data-centre-scoped-by-l51-developments/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "LBN Daily",
+     "url": "https://lbndaily.co.uk/planners-approve-new-70m-merseyside-tech-hub/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "ratcliffe-on-soar-ldo",
+   "name": "Ratcliffe-on-Soar power station land",
+   "operator": "Uniper (landowner)",
+   "place": "Former Ratcliffe-on-Soar power station, land south of the A453, Rushcliffe, Nottinghamshire",
+   "region": "East Midlands",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "The council’s planning order for the site now allows a data centre. No developer is named.",
+   "latest": "2026-06-04",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "East Midlands Combined Authority",
+     "url": "https://www.eastmidlands-cca.gov.uk/news/ratcliffe-demolition-partner/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Rushcliffe Council",
+     "url": "https://www.rushcliffe.gov.uk/news-area/have-your-say-on-latest-plans-for-ratcliffe-on-soar-power-station-site/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "cottam-nuclear-data-centre",
+   "name": "Cottam data centre campus",
+   "operator": "Holtec International, EDF UK and Tritax",
+   "place": "Former Cottam power station, near Retford, Bassetlaw, Nottinghamshire",
+   "region": "East Midlands",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 1000,
+   "mwNote": "Data centre project, says EDF; Place Midlands reports 1.3GW of reactor power planned",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£11bn",
+   "investmentBy": "East Midlands Combined County Authority",
+   "power": "Up to four Holtec SMR-300 small modular reactors proposed on site",
+   "aigz": "",
+   "opening": "By the end of the decade",
+   "ref": "",
+   "confidence": "high",
+   "why": "Would be powered by small nuclear reactors. No planning application for the data centre found.",
+   "latest": "2026-06-25",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "EDF",
+     "url": "https://www.edfenergy.com/media-centre/holtec-international-edf-uk-and-tritax-announce-plans-develop-cottam-site-data-centres-and",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "East Midlands Combined Authority",
+     "url": "https://www.eastmidlands-cca.gov.uk/news/former-cottam-power-station-to-become-uks-first-nuclear-powered-data-centre/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Place Midlands",
+     "url": "https://www.placemidlands.co.uk/nuclear-powered-launch-for-cottam-data-centre-plans/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "greenweaver-spode-works",
+   "name": "GreenWeaver AI data centre, Spode Works",
+   "operator": "GreenWeaver AI Ltd with Spode Works Regeneration Ltd",
+   "place": "Buildings 4A and 4B, Spode Works, Stoke-on-Trent",
+   "region": "West Midlands",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "One local report from October 2025. No decision found.",
+   "latest": "2025-10-24",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Stoke Nub News",
+     "url": "https://stoke.nub.news/news/local-news/former-pottery-building-to-become-ai-data-centre-276546",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "datavita-lanarkshire-aigz",
+   "name": "DataVita Lanarkshire AI Growth Zone campus (DV1 expansion and DV3)",
+   "operator": "DataVita",
+   "place": "Chapelhall / Airdrie, North Lanarkshire",
+   "region": "Scotland",
+   "stage": "under construction",
+   "stageDate": "",
+   "mw": 100,
+   "mwNote": "AI-ready data centre capacity expected across the Growth Zone site, per Data Centre Review (Jan 2026); DV1/DV3 sizes not given",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£8.2bn private investment (whole Growth Zone); c.£300m debt facility for DV1 expansion and DV3",
+   "investmentBy": "DataVita figures published by UK Government (Jan 2026); debt facility per National Wealth Fund (Aug 2026)",
+   "power": "DataVita plans more than 500MW of on-site power generation; over 1GW of renewables via private wire reported",
+   "aigz": "Lanarkshire AI Growth Zone",
+   "opening": "First facility completes in 2026 (DataVita, Aug 2026)",
+   "ref": "",
+   "confidence": "high",
+   "why": "The first buildings are going up. Scottish Ministers will decide the separate application for Chapelhall. The £8.2bn is for the whole Growth Zone.",
+   "latest": "2026-12-08",
+   "change": "Chapelhall application called in, 8 December 2026",
+   "free": false,
+   "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/more-than-3400-jobs-and-targeted-support-for-local-communities-to-help-tackle-the-cost-of-living-as-lanarkshire-named-latest-ai-growth-zone",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "North Lanarkshire Council",
+     "url": "https://www.northlanarkshire.gov.uk/news/plans-welcomed-north-lanarkshire-become-one-worlds-most-advanced-ai-sites",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "National Wealth Fund",
+     "url": "https://www.nationalwealthfund.org.uk/news-and-publications/news/datavita-secures-300-million-for-data-centre-rollout-in-scotland-s-ai-growth-zone-with-backing-from-national-wealth-fund-and-major-lenders/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "apatura-ravenscraig",
+   "name": "Apatura Ravenscraig green data centre",
+   "operator": "Apatura",
+   "place": "Former Ravenscraig steelworks, North Lanarkshire",
+   "region": "Scotland",
+   "stage": "called in",
+   "stageDate": "2026-12",
+   "mw": 550,
+   "mwNote": "Grid connections expected by 2030, says Apatura (STV); STV later calls it a 550MW centre",
+   "mwCounts": false,
+   "floor": "",
+   "investment": "£3.9bn",
+   "investmentBy": "Apatura (estimate reported by STV News)",
+   "power": "550MW of grid connections expected online by 2030, with battery energy storage on site",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "Scottish Ministers will decide this one, not the council. 550MW is the grid connection.",
+   "latest": "2026-12-10",
+   "change": "Applied for, then called in, December 2026",
+   "free": false,
+   "links": [
+    {
+     "label": "STV News",
+     "url": "https://news.stv.tv/west-central/new-ravenscraig-data-centre-plans-to-be-considered-by-scottish-ministers",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/ravenscraig-data-centre/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "STV News",
+     "url": "https://news.stv.tv/west-central/ravenscraig-160-acre-ai-data-bank-and-battery-store-planned-for-former-steelworks",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "STV News",
+     "url": "https://news.stv.tv/east-central/you-dont-want-this-where-you-live-fears-over-plans-for-massive-ai-data-centre-in-larbert",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "apatura-larbert-glenbervie",
+   "name": "Larbert Data Centre Campus (Glenbervie)",
+   "operator": "Apatura",
+   "place": "Glenbervie Business Park, Bellsdyke Road, Larbert, Falkirk",
+   "region": "Scotland",
+   "stage": "called in",
+   "stageDate": "2026-12-08",
+   "mw": 300,
+   "mwNote": "Says Apatura in its application (as reported)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "Almost £1bn",
+   "investmentBy": "Apatura",
+   "power": "Confirmed grid connections via nearby Denny substation; link to Apatura's consented battery storage site two miles north",
+   "aigz": "",
+   "opening": "First power and operations 2028 (Apatura); STV reports completion 2028 and operations 2029",
+   "ref": "P/26/0237/FUL",
+   "confidence": "high",
+   "why": "Scottish Ministers will decide this one, not the council.",
+   "latest": "2026-12-08",
+   "change": "Called in by Scottish Ministers, 8 December 2026",
+   "free": false,
+   "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Scottish Construction Now",
+     "url": "https://www.scottishconstructionnow.com/articles/plans-submitted-for-industry-leading-green-data-centre-in-larbert",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "STV News",
+     "url": "https://news.stv.tv/east-central/you-dont-want-this-where-you-live-fears-over-plans-for-massive-ai-data-centre-in-larbert",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "FutureScot",
+     "url": "https://futurescot.com/falkirk-could-be-site-of-one-of-largest-datacentres-in-the-uk-with-plans-for-development-submitted-to-council/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "ili-rufus-hurlford",
+   "name": "Rufus data centre, Purroch Farm, Hurlford",
+   "operator": "ILI Group (ILI Rufus Limited)",
+   "place": "Purroch Farm, Mauchline Road, Hurlford, East Ayrshire",
+   "region": "Scotland",
+   "stage": "proposed",
+   "stageDate": "2025-12",
+   "mw": 540,
+   "mwNote": "ILI Group figure as reported by Data Centre Review",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "Known from an early enquiry to the council, not an application.",
+   "latest": "2026-06-05",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "The Construction Index",
+     "url": "https://www.theconstructionindex.co.uk/planning-leads/Kilmarnock/view/1224537",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2026/06/ili-group-submits-plans-for-5bn-fife-ai-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "slate-island-spango-valley",
+   "name": "Spango Valley data centre (former IBM site)",
+   "operator": "Slate Island Developments Ltd",
+   "place": "Spango Valley, off Inverkip Road, Greenock, Inverclyde",
+   "region": "Scotland",
+   "stage": "called in",
+   "stageDate": "2026-12-08",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Around 80,000 sq m",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Part of a wider project with a separately proposed battery energy storage system",
+   "aigz": "",
+   "opening": "",
+   "ref": "26/0136/IC",
+   "confidence": "high",
+   "why": "Scottish Ministers will decide this one, not the council.",
+   "latest": "2026-12-08",
+   "change": "Called in by Scottish Ministers, 8 December 2026",
+   "free": false,
+   "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Scottish Construction Now",
+     "url": "https://www.scottishconstructionnow.com/articles/plans-submitted-to-transform-former-ibm-greenock-site-into-data-centre",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Project Scotland",
+     "url": "https://projectscot.com/2026/09/plans-unveiled-for-data-centre-development-at-former-greenock-ibm-site/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Construction Enquirer",
+     "url": "https://www.constructionenquirer.com/2026/09/01/data-centre-plan-unveiled-for-former-ibm-site/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "ili-cato-auchtertool",
+   "name": "Cato data centre, Auchtertool",
+   "operator": "ILI Group",
+   "place": "Land north of Camilla Road, Gleniston, Auchtertool, Fife",
+   "region": "Scotland",
+   "stage": "called in",
+   "stageDate": "2026-12-08",
+   "mw": 600,
+   "mwNote": "Hyperscale data centre, says ILI Group (Data Centre Review)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£5bn",
+   "investmentBy": "ILI Group",
+   "power": "600MW grid connection at maximum capacity; approved Gate 2 grid position, says ILI Group",
+   "aigz": "",
+   "opening": "",
+   "ref": "26/01243/PPP",
+   "confidence": "high",
+   "why": "Scottish Ministers will decide this one, not the council. They ruled in August 2026 that it needs a full environmental assessment.",
+   "latest": "2026-12-08",
+   "change": "Called in by Scottish Ministers, 8 December 2026",
+   "free": false,
+   "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Scottish planning appeals",
+     "url": "https://dpea.scotland.gov.uk/CaseDetails.aspx?ID=128778",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Scottish Government",
+     "url": "https://www.gov.scot/news/data-centre-planning-direction/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2026/06/ili-group-submits-plans-for-5bn-fife-ai-data-centre/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "apatura-wester-hermiston",
+   "name": "Wester Hermiston Data Centre Campus",
+   "operator": "Apatura",
+   "place": "Wester Hermiston, west Edinburgh",
+   "region": "Scotland",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 200,
+   "mwNote": "Around 200MW of electricity, per a campaign petition (not the developer)",
+   "mwCounts": false,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "The size comes from a campaign petition, not the developer. Scottish Ministers have ruled on its environmental assessment; no full application confirmed.",
+   "latest": "2026-08-17",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Scottish Government",
+     "url": "https://www.gov.scot/news/data-centre-planning-direction/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "FutureScot",
+     "url": "https://futurescot.com/falkirk-could-be-site-of-one-of-largest-datacentres-in-the-uk-with-plans-for-development-submitted-to-council/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Cockburn Association",
+     "url": "https://www.cockburnassociation.org.uk/news/data-centres-green-claims-and-edinburghs-western-edge/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Petition",
+     "url": "https://www.change.org/p/stop-hyperscale-ai-data-centre-at-hermiston-edinburgh",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "shelborn-redheughs-avenue",
+   "name": "Edinburgh green data centre, 1 Redheughs Avenue (former RBS HQ)",
+   "operator": "Shelborn Asset Management (appellant Shelborn Drummond Ltd)",
+   "place": "1 Redheughs Avenue, South Gyle, Edinburgh",
+   "region": "Scotland",
+   "stage": "appeal",
+   "stageDate": "2026-03-31",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "25/04239/PPP (appeal PPA-230-2794)",
+   "confidence": "high",
+   "why": "Edinburgh refused it. Scottish Ministers will now decide the appeal themselves.",
+   "latest": "2026-08-17",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Cockburn Association",
+     "url": "https://www.cockburnassociation.org.uk/news/data-centres-green-claims-and-edinburghs-western-edge/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Holyrood",
+     "url": "https://www.holyrood.com/news/view,edinburgh-council-refuses-planning-permission-for-ai-data-centre",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Scottish planning appeals",
+     "url": "https://dpea.scotland.gov.uk/CaseDetails.aspx?ID=128582",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Scottish Government",
+     "url": "https://www.gov.scot/news/data-centre-planning-direction/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "blackdog-ai-campus",
+   "name": "Blackdog data centre and AI campus",
+   "operator": "Ashfield Land and TechRE",
+   "place": "Blackdog, north of Aberdeen, Aberdeenshire",
+   "region": "Scotland",
+   "stage": "proposed",
+   "stageDate": "2026-04",
+   "mw": 600,
+   "mwNote": "Per developers as reported in April 2026; a September 2026 report calls it a multi-gigawatt campus",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Possible private-wire link to offshore wind (Cerulean Winds' planned Aspen farm) and subsea cables; in discussion",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "Reports that it is approved refer to a 2017 permission for business use. No data centre application found.",
+   "latest": "2026-09-04",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "DIGIT",
+     "url": "https://www.digit.fyi/aberdeen-tipped-for-600mw-ai-campus-powered-by-offshore-wind/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Aberdeen Chamber of Commerce",
+     "url": "https://www.agcc.co.uk/news-article/multi-billion-pound-data-centre-and-ai-campus-in-aberdeenshire-progressing",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Aberdeen Business News",
+     "url": "https://aberdeenbusinessnews.co.uk/campaigners-against-blackdog-data-centre-join-mass-protest/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Scottish Government",
+     "url": "https://www.gov.scot/publications/planning-decision-na-abs-045/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "vantage-bridgend-cwl4",
+   "name": "Vantage Bridgend campus (former Ford engine plant)",
+   "operator": "Vantage Data Centers",
+   "place": "Former Ford engine plant, Waterton, Bridgend",
+   "region": "Wales",
+   "stage": "approved",
+   "stageDate": "2025-10-02",
+   "mw": 600,
+   "mwNote": "Around 600MW, says Senedd Research, from planned developments (July 2026)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "New substations proposed with the first building",
+   "aigz": "South Wales AI Growth Zone",
+   "opening": "First building: construction from early 2026, two-year build",
+   "ref": "",
+   "confidence": "medium",
+   "why": "The 600MW is a Senedd Research figure, not Vantage’s. Start of building not confirmed.",
+   "latest": "2026-07-31",
+   "change": "",
+   "free": true,
+   "links": [
+    {
+     "label": "Nation.Cymru",
+     "url": "https://nation.cymru/news/plans-approved-for-new-data-centre-at-former-ford-engine-plant",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/ai-to-power-national-renewal-as-government-announces-billions-of-additional-investment-and-new-plans-to-boost-uk-businesses-jobs-and-innovation",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Senedd Research",
+     "url": "https://research.senedd.wales/research-articles/data-centres-in-wales-how-will-wales-manage-a-rapidly-growing-industry/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "vantage-bro-tathan-cwl2",
+   "name": "Vantage Bro Tathan data centre",
+   "operator": "Vantage Data Centers (applicant VDC CWL21 Limited)",
+   "place": "Land north of Ffordd Bro Tathan, St Athan, Vale of Glamorgan",
+   "region": "Wales",
+   "stage": "approved",
+   "stageDate": "2024-06-13",
+   "mw": 120,
+   "mwNote": "Up to 120MW, per Vantage's planning consultant CarneySweeney (via St Athan Community Council)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "On-site sub-stations and back-up generators in the approved scheme",
+   "aigz": "",
+   "opening": "",
+   "ref": "2023/00780/FUL",
+   "confidence": "high",
+   "why": "Approved subject to a legal agreement. No start on site found.",
+   "latest": "2026-03-20",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Vale of Glamorgan Council",
+     "url": "https://www.bromorgannwg.gov.uk/Documents/_Committee%20Reports/Planning/2024/24-06-13/Minutes.pdf",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "St Athan Community Council",
+     "url": "https://stathancommunitycouncil.gov.uk/news/vantage-data-centre-bro-tathan-vale-of-glamorgan/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Nation.Cymru",
+     "url": "https://nation.cymru/news/plans-approved-for-new-data-centre-at-former-ford-engine-plant",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "microsoft-newport-celtic-way",
+   "name": "Microsoft Newport data centre (Imperial Park, Celtic Way)",
+   "operator": "Microsoft",
+   "place": "Former Quinn Radiators site, Celtic Way, Newport",
+   "region": "Wales",
+   "stage": "under construction",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Upgrades to existing substations, says the Welsh Government trade site",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "The Welsh Government’s trade site said in July 2026 that work was under way.",
+   "latest": "2026-07-13",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "IT Pro",
+     "url": "https://www.itpro.com/infrastructure/data-centres/microsoft-ramps-up-uk-data-center-expansion-with-plans-for-new-yorkshire-site",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Nation.Cymru",
+     "url": "https://nation.cymru/news/tech-giant-microsoft-to-create-120-jobs-at-new-data-centre",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Trade and Invest Wales",
+     "url": "https://tradeandinvest.wales/inside-story/microsoft",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "carbon3-newport-steelworks",
+   "name": "Carbon3.AI data centre, former Liberty Steel site, Newport",
+   "operator": "Carbon3.AI",
+   "place": "Liberty Steel site, east bank of the River Usk, Newport",
+   "region": "Wales",
+   "stage": "approved",
+   "stageDate": "2026-04",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "A small scheme, from one report.",
+   "latest": "2026-04-18",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Nation.Cymru",
+     "url": "https://nation.cymru/news/backing-for-new-data-centre-on-steelworks-site/",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "prosperity-parc-anglesey",
+   "name": "Prosperity Parc technology park and data centre",
+   "operator": "Anglesey Land Holdings (Stena Line)",
+   "place": "Former Anglesey Aluminium site, Holyhead, Isle of Anglesey",
+   "region": "Wales",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "2.5m sq ft (data centre)",
+   "investment": "£1bn",
+   "investmentBy": "Oxalis Planning, applicant's planning consultant",
+   "power": "Existing grid connection; battery energy storage system with 349MW target capacity",
+   "aigz": "North Wales AI Growth Zone",
+   "opening": "",
+   "ref": "OP/2025/2",
+   "confidence": "medium",
+   "why": "Outline permission. A full application is still to come.",
+   "latest": "2025-11-13",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Business News Wales",
+     "url": "https://businessnewswales.com/north-wales-technology-park-plans-take-major-step-forward/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/lift-off-for-angleseys-1bn-prosperity-parc/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/ai-growth-zones-to-create-thousands-of-jobs-and-unlock-up-to-100-billion-in-investment-as-new-site-confirmed-for-north-wales",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "cardiff-east-park-and-ride",
+   "name": "Cardiff East Park and Ride data centre",
+   "operator": "Curtis Hall Ltd",
+   "place": "Cardiff East Park and Ride, Pentwyn, Cardiff",
+   "region": "Wales",
+   "stage": "called in",
+   "stageDate": "2026-11-11",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Up to 30,292 square metres",
+   "investment": "",
+   "investmentBy": "",
+   "power": "49.9MW temporary energy centre; developer may use gas until a national grid connection",
+   "aigz": "",
+   "opening": "",
+   "ref": "26/00109/HYB",
+   "confidence": "medium",
+   "why": "Officers had recommended approval. Welsh Ministers will now decide.",
+   "latest": "2026-11-12",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Nation.Cymru",
+     "url": "https://nation.cymru/news/huge-data-centre-planned-for-cardiff-called-in-by-welsh-government/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Nation.Cymru",
+     "url": "https://nation.cymru/news/data-centre-plans-recommended-for-approval/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Senedd petition",
+     "url": "https://petitions.senedd.wales/petitions/246935",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "wbe-tyn-y-caeau-port-talbot",
+   "name": "Tyn-y-Caeau data centre, Port Talbot",
+   "operator": "Welsh Bio-Enterprise (WBE)",
+   "place": "Tyn-y-Caeau, west of A48 Margam Road, near Port Talbot",
+   "region": "Wales",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 12,
+   "mwNote": "Per pre-planning submission as reported",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "Early enquiry only. No full application found.",
+   "latest": "2026-06-04",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Nation.Cymru",
+     "url": "https://nation.cymru/news/plans-for-12-mw-data-centre-on-derelict-site/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "Nation.Cymru",
+     "url": "https://nation.cymru/news/pre-planning-application-submitted-for-data-centre",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "chapelcross-cx-tech-annan",
+   "name": "Chapelcross data centre campus (CX Technology Campus)",
+   "operator": "CX Tech",
+   "place": "land north of the former Chapelcross nuclear power station, near Annan, Dumfries and Galloway",
+   "region": "Scotland",
+   "stage": "called in",
+   "stageDate": "2026-12-08",
+   "mw": 1000,
+   "mwNote": "Around 1GW potential campus capacity, says CX Tech; eight buildings of about 120MW each (basis not stated)",
+   "mwCounts": true,
+   "floor": "Up to 162,000 square metres",
+   "investment": "£16.5bn",
+   "investmentBy": "CX Tech (potential investment estimate)",
+   "power": "Next to a 132kV grid supply point; CX Tech is seeking direct renewable connections, with the grid for balancing",
+   "aigz": "",
+   "opening": "Phased construction from 2027 to 2035, subject to consents",
+   "ref": "26/1649/PIP",
+   "confidence": "high",
+   "why": "Scottish Ministers will decide this one, not the council.",
+   "latest": "2026-12-08",
+   "change": "Called in by Scottish Ministers, 8 December 2026",
+   "free": true,
+   "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/chapelcross-data-centre/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "DIGIT",
+     "url": "https://www.digit.fyi/16-5bn-data-centre-campus-proposed-in-dumfries-and-galloway/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "telehouse-west-two-docklands",
+   "name": "Telehouse West Two",
+   "operator": "Telehouse International Corporation of Europe (KDDI)",
+   "place": "Telehouse London Docklands campus",
+   "region": "London",
+   "stage": "under construction",
+   "stageDate": "2025-10",
+   "mw": 33,
+   "mwNote": "Overall building capacity, of which 22MW IT, says Telehouse",
+   "mwCounts": true,
+   "floor": "32,000m² gross, including 11,292m² of white space",
+   "investment": "£275m",
+   "investmentBy": "Telehouse",
+   "power": "Two new 132kV substations, says Telehouse",
+   "aigz": "",
+   "opening": "2028",
+   "ref": "",
+   "confidence": "high",
+   "why": "",
+   "latest": "2026-12-01",
+   "change": "",
+   "free": true,
+   "links": [
+    {
+     "label": "Telehouse",
+     "url": "https://www.telehouse.net/news/telehouse-breaks-ground-on-new-275m-data-centre-telehouse-west-two/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Telehouse",
+     "url": "https://www.telehouse.net/campus-updates/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "virtus-london19-slough",
+   "name": "VIRTUS LONDON19",
+   "operator": "VIRTUS Data Centres",
+   "place": "Slough Trading Estate, Slough",
+   "region": "South East",
+   "stage": "approved",
+   "stageDate": "",
+   "mw": 32.5,
+   "mwNote": "IT load, says VIRTUS",
+   "mwCounts": true,
+   "floor": "Over 8,500m2 of technical space",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "high",
+   "why": "Allowed under the estate’s own planning zone, so there is no application number. No start reported.",
+   "latest": "2026-09-24",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "VIRTUS",
+     "url": "https://virtusdatacentres.com/press-releases/virtus-announces-expansion-with-the-addition-of-london19",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "VIRTUS",
+     "url": "https://virtusdatacentres.com/locations/slough-data-centres-london19",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "amazon-didcot-north",
+   "name": "Didcot North Data Centre Campus",
+   "operator": "Amazon Data Services UK Limited",
+   "place": "former Didcot A Power Station, Didcot",
+   "region": "South East",
+   "stage": "in planning",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "Last reported as awaiting a decision in February 2026, so this may have moved on.",
+   "latest": "2026-08-03",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2026/02/amazon-lodges-plans-for-new-tape-data-centre-in-hemel-hempstead/",
+     "read": "2026-12-18"
+    },
+    {
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/ox11-7bf-amazon-data-services-uk-limited-environmental-permit-issued-eprgp3127lva001",
+     "read": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "statera-tilbury",
+   "name": "Tilbury Data Centre and Ecology Park",
+   "operator": "Statera Energy",
+   "place": "land by Marshfoot Road and the Dock Approach Road (A1089), Tilbury, Thurrock",
+   "region": "East of England",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 500,
+   "mwNote": "Campus, as described in the submission to the council (IT or total load not stated)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Battery energy storage system proposed on site",
+   "aigz": "",
+   "opening": "Construction from 2028, complete by 2033",
+   "ref": "",
+   "confidence": "medium",
+   "why": "No planning application found. The council says it needs an environmental assessment.",
+   "latest": "2026-10-14",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Thurrock Nub News",
+     "url": "https://thurrock.nub.news/news/local-news/data-centre-proposed-on-tilbury-farmland-and-flood-plain-307364",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Electrace",
+     "url": "https://electrace.uk/compute/uk-data-centres/projects/GRID8-TILBURY-STATERA",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "meridian-one-hickstead",
+   "name": "Meridian One",
+   "operator": "",
+   "place": "Northlands Farm Enterprise Site, Hickstead, Mid Sussex",
+   "region": "South East",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 100,
+   "mwNote": "As stated by CPRE Sussex (IT or total load not stated)",
+   "mwCounts": false,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "low",
+   "why": "From a campaign group opposed to the plan. No developer named.",
+   "latest": "2026-11-10",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "CPRE Sussex",
+     "url": "https://www.cpresussex.org.uk/resources/sounding-the-alarm-over-sussex-data-centre/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "tract-stockton-technology-park",
+   "name": "Stockton technology park (Tract)",
+   "operator": "Tract",
+   "place": "farmland near Darlington Back Lane and Yarm Back Lane, Stockton-on-Tees",
+   "region": "North East",
+   "stage": "proposed",
+   "stageDate": "2026-11",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "£10.3bn",
+   "investmentBy": "Press reports; who gave the figure is not stated",
+   "power": "On-site substation proposed, intended to connect to the existing Norton substation",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "No application lodged as of late November 2026.",
+   "latest": "2026-11-27",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/stockton-data-centre/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "tract-durham-technology-park",
+   "name": "Durham Technology Park",
+   "operator": "Tract",
+   "place": "land between South Hetton, Murton and Easington Lane, County Durham",
+   "region": "North East",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": 500,
+   "mwNote": "Up to 500MW maximum electrical capacity for the whole campus, not IT load (Review North, reporting Tract)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Would connect through an on-site substation to the new 400kV Hawthorn Pit substation; connection arrangements not finalised",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "The 500MW is the campus’s maximum electrical capacity, not IT load. No application lodged as far as we can find.",
+   "latest": "2026-11-03",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Review North",
+     "url": "https://www.reviewnorth.co.uk/p/durham-technology-park-data-centre-tract",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Place North East",
+     "url": "https://www.placenortheast.co.uk/plans-in-for-ashington-industrial-expansion-2/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "sembcorp-digital-reef-wilton",
+   "name": "Wilton International Data Centre (phase 1)",
+   "operator": "Sembcorp Energy UK and Digital Reef",
+   "place": "former Invista site, Wilton International, south-west of Redcar",
+   "region": "North East",
+   "stage": "approved",
+   "stageDate": "2026-10-29",
+   "mw": 280,
+   "mwNote": "Up to 280MW for the first phase, says Sembcorp Energy UK (IT or total load not stated)",
+   "mwCounts": true,
+   "floor": "Up to 75,000 square metres",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Existing large grid connection and behind-the-meter power at Wilton, says Digital Reef; on-site high-voltage substation. The approval does not show that all capacity is secured",
+   "aigz": "",
+   "opening": "",
+   "ref": "R/2026/0337/FFM",
+   "confidence": "medium",
+   "why": "No start on site reported.",
+   "latest": "2026-11-03",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/wilton-data-centre/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Review North",
+     "url": "https://www.reviewnorth.co.uk/p/durham-technology-park-data-centre-tract",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Data Centre Review",
+     "url": "https://datacentrereview.com/2026/05/sembcorp-energy-uk-plans-280-mw-data-centre-at-wilton-international-teesside/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "conesby-scunthorpe-rivington",
+   "name": "Conesby Data Centre Campus",
+   "operator": "Rivington Energy",
+   "place": "off Normanby Road, Scunthorpe",
+   "region": "Yorkshire and the Humber",
+   "stage": "proposed",
+   "stageDate": "",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "Approximately 12,500m² footprint per building",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Partly powered by an associated solar farm, says Rivington Energy",
+   "aigz": "",
+   "opening": "Construction 2027/2028",
+   "ref": "",
+   "confidence": "high",
+   "why": "Consultation held in 2026. Not yet applied for.",
+   "latest": "2026-07-11",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "Rivington Energy",
+     "url": "https://rivingtonenergy.co.uk/conesby-data-centre-campus/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "yondr-slough-third-building",
+   "name": "Yondr Slough campus (third data centre)",
+   "operator": "Yondr Group",
+   "place": "Slough",
+   "region": "South East",
+   "stage": "opened",
+   "stageDate": "",
+   "mw": 40,
+   "mwNote": "For the third building; 100MW for the whole campus, says Yondr (IT or total load not stated)",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "The third building was announced ready for customers in May 2026.",
+   "latest": "2026-05-12",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "W.Media",
+     "url": "https://w.media/yondr-groups-third-slough-data-center-is-ready-for-service/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "greenscale-derry",
+   "name": "GreenScale Derry Campus (formerly Atlantic Hub)",
+   "operator": "GreenScale",
+   "place": "Foyle Port, Derry/Londonderry",
+   "region": "Northern Ireland",
+   "stage": "approved",
+   "stageDate": "2024-10",
+   "mw": 100,
+   "mwNote": "Secured grid connections for the campus, says GreenScale (not IT load)",
+   "mwCounts": false,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "Grid connections of 100MW secured, says GreenScale",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "confidence": "medium",
+   "why": "100MW is the grid connection secured. No start on site reported.",
+   "latest": "2024-11-12",
+   "change": "",
+   "free": false,
+   "links": [
+    {
+     "label": "GreenScale",
+     "url": "https://greenscaledc.com/insights/greenscale-new-data-centre-platform/",
+     "read": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "menai-ferodo",
+   "name": "Menai data centre (former Ferodo site)",
+   "operator": "Gwelyfenai",
+   "place": "Former Ferodo factory, near Caernarfon, Gwynedd",
+   "region": "Wales",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "3.2m sq ft",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "latest": "2026-12-14",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/menai-data-centre-withdrawn/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/developer-withdraws-plans-for-3-2m-sq-ft-north-wales-data-centre-campus/",
+     "read": "2026-12-21"
+    }
+   ],
+   "stage": "withdrawn",
+   "stageDate": "2026-12-10",
+   "ref": "C25/0740/20/EIA",
+   "confidence": "medium",
+   "change": "Withdrawn 10 December 2026",
+   "why": "Council officers had recommended refusal."
+  },
+  {
+   "key": "pace-thurleigh",
+   "operator": "PACE DC",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "To link to a separately consented solar farm and battery project next door, keeping a grid connection, says PACE",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "stage": "proposed",
+   "stageDate": "",
+   "latest": "2026-11-17",
+   "why": "Shown to residents in November 2026. No application lodged as far as we can find.",
+   "change": "",
+   "confidence": "low",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/thurleigh-data-centre/",
+     "read": "2026-12-21"
+    }
+   ],
+   "name": "Thurleigh data centre",
+   "place": "Off Thurleigh Road, between Milton Ernest and Thurleigh, Bedford",
+   "region": "East of England"
+  },
+  {
+   "key": "follingsby-park-gateshead",
+   "operator": "",
+   "mw": 12,
+   "mwNote": "Reported by Place North East",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "15 MVA available, says agent HTA Real Estate",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "stage": "proposed",
+   "stageDate": "",
+   "latest": "2026-11-19",
+   "why": "The site is being marketed to data centre developers. No application lodged as far as we can find.",
+   "change": "",
+   "confidence": "low",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North East",
+     "url": "https://www.placenortheast.co.uk/data-centre-plotted-at-follingsby-park/",
+     "read": "2026-12-21"
+    }
+   ],
+   "name": "Follingsby Park data centre",
+   "place": "Follingsby Park, Gateshead",
+   "region": "North East"
+  }
+ ],
+ "summary": [
+  "With ministers: Scottish Ministers called in all five live data centre applications on 8 December, at Larbert, Auchtertool, Greenock, Chapelcross and Chapelhall, then Ravenscraig the same week.",
+  "Withdrawn: Gwelyfenai dropped its data centre application at the former Ferodo site near Caernarfon on 10 December, days before councillors were due to consider it.",
+  "Refused: Hertsmere councillors turned down Ark’s campus at the former Mercure Hotel in Bushey on 26 November, against their officers’ advice.",
+  "With ministers: Welsh Ministers took over the decision on the Cardiff East Park and Ride data centre on 11 November.",
+  "National route: a 1GW campus planned near King’s Lynn was moved into the national planning system on 2 December.",
+  "Delayed: Chelmsford’s decision on Tritax Big Box’s 125MW scheme, due on 8 December, has moved into the new year.",
+  "New: Latos and Kingmoor Park announced a data centre for Carlisle on 26 November, and Tract has been consulting on up to 13 data halls at Stockton-on-Tees.",
+  "Being built: the steel frame is going up at Telehouse West Two in London Docklands, due in 2028.",
+  "This is the first edition, so it covers November and December."
+ ],
+ "zones": [
+  {
+   "name": "Culham, Oxfordshire",
+   "announced": "Announced January 2025",
+   "what": "The first zone, at the UK Atomic Energy Authority’s campus. It has been seeking a partner for an AI data centre.",
+   "url": "https://www.gov.uk/government/news/45m-for-uks-first-ai-supercomputer-to-accelerate-fusion-energy"
+  },
+  {
+   "name": "North East England",
+   "announced": "Announced 16 September 2025",
+   "what": "Includes Blyth, where Blackstone has committed £10bn, and Cobalt Park. The government says it could bring more than 5,000 jobs.",
+   "url": "https://www.gov.uk/government/news/north-east-england-set-for-billions-in-investment-and-thousands-of-jobs-as-uk-and-us-ink-tech-partnership"
+  },
+  {
+   "name": "North Wales",
+   "announced": "Announced 13 November 2025",
+   "what": "The government says it could bring more than 3,400 jobs.",
+   "url": "https://www.gov.uk/government/news/ai-growth-zones-to-create-thousands-of-jobs-and-unlock-up-to-100-billion-in-investment-as-new-site-confirmed-for-north-wales"
+  },
+  {
+   "name": "South Wales",
+   "announced": "Announced 20 November 2025",
+   "what": "Several sites along the M4 from Newport to Bridgend. The government says it could reach over 1GW by the early 2030s.",
+   "url": "https://www.gov.uk/government/news/ai-to-power-national-renewal-as-government-announces-billions-of-additional-investment-and-new-plans-to-boost-uk-businesses-jobs-and-innovation"
+  },
+  {
+   "name": "Lanarkshire",
+   "announced": "Announced 29 January 2026",
+   "what": "Led by DataVita with CoreWeave at Airdrie. The government says it will bring more than 3,400 jobs.",
+   "url": "https://www.gov.uk/government/news/more-than-3400-jobs-and-targeted-support-for-local-communities-to-help-tackle-the-cost-of-living-as-lanarkshire-named-latest-ai-growth-zone"
+  }
+ ]
+}
