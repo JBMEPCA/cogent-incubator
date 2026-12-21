@@ -157,12 +157,12 @@ function scheduledExtras(now) {
   // The contract list (lib/contract-leads.js, switched in App settings). Every
   // morning it reads the day's public notices, which is a few seconds' work and
   // means the day itself starts with the week in hand. On Tuesday (FM Weekly),
-  // Wednesday (Smart SME) and Thursday (Stadium) it also
+  // Wednesday (Smart SME), Thursday (Stadium) and Friday (MEPCA) it also
   // checks, publishes and emails the list. That outlasts one request, because
   // the government's register makes callers wait, so it has eight goes and each
   // carries on from the last. The 16:00 call only asks whether it finished: a
   // long request ends in a 524 that nobody is told about, and this one does not.
-  const listDay = weekday === "Tue" || weekday === "Wed" || weekday === "Thu";
+  const listDay = weekday === "Tue" || weekday === "Wed" || weekday === "Thu" || weekday === "Fri";
   if (hour === 8 || (listDay && hour >= 9 && hour <= 15)) extra.push("/api/cron/contract-leads");
   if (listDay && hour === 16) extra.push("/api/cron/contract-leads?check=1");
 
