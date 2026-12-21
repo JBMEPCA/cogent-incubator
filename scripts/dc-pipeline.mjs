@@ -2,9 +2,9 @@
 //
 //   node --env-file=<.env> scripts/dc-pipeline.mjs --load <edition.json> [--dry-run]
 //
-// The edition is made by hand each month (see reports/dc-pipeline-*.json): every row
-// traced to a source page read that week, with an exact quote proved by script, and a
-// random sample rechecked by a person. The site refuses the whole edition if any row is
+// The edition is put together each month (see reports/dc-pipeline-*.json): every row is
+// traced to source pages we have read, each fact held by an exact quote that a script
+// finds again in the saved page. The site refuses the whole edition if any row is
 // not sound (no source, a size or sum with nobody claiming it, an unknown stage, fewer
 // than 60 projects), so a bad edition never half-loads and the last one stays up.
 import fs from "node:fs";
