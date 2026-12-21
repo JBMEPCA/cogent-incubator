@@ -191,6 +191,14 @@ function scheduledExtras(now) {
   if (hour >= 10 && hour <= 15) extra.push("/api/cron/airport-league");
   if (hour === 16) extra.push("/api/cron/airport-league?check=1");
 
+  // The Haircut Price Tracker (lib/barber-prices.js, switched in App settings).
+  // On the first Thursday of the month it rereads about 180 barbershop websites,
+  // politely, with every hour from 10:00 to 15:00 to finish; the call that reads
+  // the last one publishes the list. The 16:00 call only asks whether it did.
+  const firstThursday = weekday === "Thu" && Number(ukPart(now, { day: "numeric" })) <= 7;
+  if (firstThursday && hour >= 10 && hour <= 15) extra.push("/api/cron/barber-prices");
+  if (firstThursday && hour === 16) extra.push("/api/cron/barber-prices?check=1");
+
   // The Farm Grants Tracker (lib/farm-grants.js, switched in App settings).
   // Mondays: the first call reads the government pages and publishes the list,
   // and the later hours only try again if it could not. The 16:00 call says
@@ -441,6 +449,7 @@ async function runAll(env, now = new Date(), steps = null) {
     "/api/cron/contract-leads",
     "/api/cron/inspection-watch",
     "/api/cron/fleet-prices",
+    "/api/cron/barber-prices",
   ];
   const stillWorking = (r) => r.status === 524 && LONG_RUNNING.some((path) => r.path.startsWith(path));
   const failures = results.filter((r) => (r.error || r.status >= 400) && !stillWorking(r));
