@@ -44,6 +44,9 @@ const FEEDS = [
   ...["www.placenorthwest.co.uk", "www.placemidlands.co.uk", "www.placeyorkshire.co.uk", "constructionmanagement.co.uk", "projectscot.com", "futurescot.com", "www.digit.fyi", "aberdeenbusinessnews.co.uk", "www.planninggeek.co.uk", "bmmagazine.co.uk", "enfielddispatch.co.uk", "www.yourharlow.com", "www.salfordnow.co.uk", "www.investmanchester.co.uk", "lbndaily.co.uk", "www.foxglove.org.uk", "www.cpreherts.org.uk", "www.cpresussex.org.uk", "www.cockburnassociation.org.uk", "kaodata.com", "greenscaledc.com"].map((h) => [h, "/?s=%22data+centre%22&feed=rss2&paged={n}"]),
 ];
 
+// Pages that list decisions on many projects. What is new on them is always read.
+const WATCH = ["https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/"];
+
 // ---- reading ----
 
 const UA = "Mozilla/5.0 (compatible; DCPipelineCheck/1.0; monthly check of public announcements)";
@@ -104,6 +107,7 @@ async function check() {
   const keysOf = (url) => Object.keys(state.facts).filter((k) => state.facts[k].some((f) => f.url === url) && last.rows.some((r) => r.key === k));
   const out = { month: MONTH, checked: today, since, read: 0, marks: {}, reread: [], notes: { gone: [], quotes: [], person: [], unread: [], feeds: [] } };
   const toRead = [];
+  const changed = [];
   const WORTH = /data[- ]?cent|planning|permission|approv|refus|appeal|inquiry|construct|decision|committee|consult|megawatt|\d ?[MG]W|substation|grid/i;
 
   // 1. Every web page behind the list, read again. A PDF is a finished document, so it is not.
@@ -125,11 +129,21 @@ async function check() {
         else out.reread.push(`${key} ${url}`);
       }
       const fresh = P.newLines(got.text, before.marks).filter((l) => WORTH.test(l));
-      if (!fresh.length || !keys.length) return;
-      if (got.noModel) out.notes.person.push({ url, keys, what: fresh.slice(0, 5).map((l) => l.slice(0, 200)) });
-      else toRead.push({ url, key: keys.join(", "), title: got.text.split("\n")[0].slice(0, 140), published: "", text: got.text, passage: fresh.join("\n").slice(0, 2500) });
+      if (fresh.length && (keys.length || WATCH.includes(url))) changed.push({ url, keys, got, fresh });
     })
-  );
+  ).then(() => {
+    // A line new on two or more pages of one site is its sidebar, not news of a project.
+    const seen = {};
+    const at = (url, l) => `${new URL(url).host} ${P.norm(l)}`;
+    for (const c of changed) for (const l of new Set(c.fresh)) seen[at(c.url, l)] = (seen[at(c.url, l)] || 0) + 1;
+    for (const { url, keys, got, fresh } of changed) {
+      const own = fresh.filter((l) => seen[at(url, l)] === 1);
+      if (got.noModel) {
+        const named = own.filter((l) => P.ABOUT.test(l));
+        if (named.length) out.notes.person.push({ url, keys, what: named.slice(0, 5).map((l) => l.slice(0, 200)) });
+      } else if (own.length) toRead.push({ url, key: keys.join(", "), title: got.text.split("\n")[0].slice(0, 140), published: "", text: got.text, passage: own.join("\n").slice(0, 2500) });
+    }
+  });
 
   // 2. News since last time.
   const stories = new Map();
@@ -170,9 +184,12 @@ async function check() {
   const { default: Anthropic } = await import("@anthropic-ai/sdk");
   const { costOf } = await import("../lib/agents/registry.js");
   const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 4 });
-  const think = async ({ model, maxTokens, system, user }) => {
-    const res = await client.messages.stream({ model, max_tokens: maxTokens, thinking: { type: "adaptive" }, system, messages: [{ role: "user", content: user }] }).finalMessage();
-    cost += costOf(model, res.usage);
+  const spent = {};
+  const think = async ({ step, model, maxTokens, system, user }) => {
+    const res = await client.messages.stream({ model, max_tokens: maxTokens, ...(model.includes("haiku") ? {} : { thinking: { type: "adaptive" } }), system: [{ type: "text", text: system, cache_control: { type: "ephemeral" } }], messages: [{ role: "user", content: user }] }).finalMessage();
+    const paid = costOf(model, res.usage, undefined, "5m");
+    cost += paid;
+    spent[step] = (spent[step] || 0) + paid;
     if (res.stop_reason === "max_tokens") throw new Error("a reply was cut off");
     return res.content.filter((b) => b.type === "text").map((b) => b.text).join("");
   };
@@ -180,6 +197,7 @@ async function check() {
   const picked = stories.size ? await P.triage([...stories.values()], think) : [];
   console.log(`${picked.length} may be about a named UK site`);
   out.stories = {};
+  out.weighed = [];
   const readStories = Promise.all(
     [...picked, ...also.map((url) => ({ url, title: url, date: today, hand: true }))].map(async (s) => {
       const got = await read(s.url).catch((e) => ({ error: e.message }));
@@ -187,19 +205,26 @@ async function check() {
       out.read++;
       out.stories[s.url] = P.marksOf(got.text);
       if (got.noModel) return out.notes.person.push({ url: s.url, keys: [], what: [s.title] });
+      out.weighed.push({ url: s.url, title: s.title });
       toRead.push({ url: s.url, title: s.hand ? got.text.split("\n")[0].slice(0, 140) : s.title, published: s.hand ? "" : s.date, text: got.text, passage: P.article(got.text) });
     })
   );
   await Promise.all([pages, readStories]);
   console.log(`${out.read} pages read, ${toRead.length} with something new to weigh up`);
 
-  const { proposals, refused } = await P.propose(toRead, last.rows, think);
+  // Stories were sorted by their headlines; changed pages are sorted by what is new on them.
+  const older = toRead.filter((p) => state.pages[p.url]);
+  const worth = [...(await P.sift(older, last.rows, think)), ...toRead.filter((p) => !state.pages[p.url])];
+  console.log(`${older.length} known pages changed; ${worth.length} pages in all worth a close read`);
+  if (process.env.OUT) fs.writeFileSync(path.join(DIR, "pages.json"), JSON.stringify(toRead));
+
+  const { proposals, refused } = await P.propose(worth, last.rows, think);
   Object.assign(out, { proposals, refused, cost: Math.round(cost * 100) / 100 });
   const old = new Date(Date.now() - 270 * 864e5).toISOString().slice(0, 10);
   out.notes.quiet = last.rows.filter((r) => !["opened", "refused", "withdrawn", "quashed"].includes(r.stage) && (r.latest || "") < old && !proposals.some((p) => p.key === r.key)).map((r) => ({ name: r.name, place: r.place, stage: r.stage, latest: r.latest, url: r.links[0].url }));
   fs.writeFileSync(path.join(DIR, "check.json"), JSON.stringify(out));
   fs.writeFileSync(path.join(DIR, "review.html"), review(out, last));
-  console.log(`${proposals.length} proposals, ${refused.length} turned down by the checks, $${cost.toFixed(2)}\nOpen ${path.join(DIR, "review.html")}`);
+  console.log(`${proposals.length} proposals, ${refused.length} turned down by the checks, $${cost.toFixed(2)} (${Object.entries(spent).map(([k, v]) => `${k} ${v.toFixed(2)}`).join(", ")})\nOpen ${path.join(DIR, "review.html")}`);
 }
 
 // ---- the page a person answers on ----
@@ -228,6 +253,7 @@ ${o.proposals.map(card).join("") || "<p>Nothing proposed this month. Save the an
 ${part("Wording we relied on has gone from the page", n.quotes, (x) => `${e(name(x.key))}, ${a(x.url)}<br>${x.quotes.map(e).join("<br>")}`, "The page has been rewritten. See whether the project has moved on.")}
 ${part("Source pages that no longer exist", n.gone, (x) => `${x.keys.map((k) => e(name(k))).join(", ") || e(x.title || "")}: ${a(x.url, x.url)}`, "Readers who click these get an error.")}
 ${part("Pages for you to read: the site asks to be kept from Claude", n.person, (x) => `${x.keys.map((k) => e(name(k))).join(", ")} ${a(x.url, x.url)}<br>${x.what.map(e).join("<br>")}`, "These have new wording. Nothing on them was sent to Claude.")}
+${part("Stories read that led to no change", (o.weighed || []).filter((x) => !o.proposals.some((p) => [p, ...p.also].some((q) => q.url === x.url))), (x) => a(x.url, x.title), "Glance down the headlines. One that covers several projects without naming them is easy to miss.")}
 ${part("National planning system", n.nsip, (x) => `${e(x.name)}, ${e(x.who)}: ${x.was ? `${e(x.was)} to ` : "new, "}${e(x.stage)}<br>${e(x.place)}`, "New or moved on in the Planning Inspectorate's own file.")}
 ${part("Quiet projects: no news for nine months", n.quiet, (x) => `${a(x.url, x.name)}, ${e(x.place)}: ${e(x.stage)}, last heard of ${e(x.latest || "never")}`, "Worth a look at the council's planning register, a few each month.")}
 ${part("Pages that would not open", n.unread, (x) => `${x.keys.map((k) => e(name(k))).join(", ") || e(x.title || "")}: ${a(x.url, x.url)}, ${e(x.why)}`, "Not read this month, so they keep their old date.")}

@@ -2,7 +2,7 @@
  "month": "2026-12",
  "label": "December 2026",
  "built": "2026-12-21",
- "read": 353,
+ "read": 358,
  "rows": [
   {
    "key": "colt-hayes-digital-park-lon6-8",
@@ -1602,7 +1602,7 @@
    "place": "Houghton Regis, Central Bedfordshire",
    "region": "East of England",
    "stage": "approved",
-   "stageDate": "",
+   "stageDate": "2026-10-27",
    "mw": null,
    "mwNote": "",
    "mwCounts": true,
@@ -1612,13 +1612,18 @@
    "power": "",
    "aigz": "",
    "opening": "",
-   "ref": "",
+   "ref": "CB/24/03164/FULL",
    "confidence": "medium",
    "why": "A campaign group has begun a legal challenge to the approval.",
    "latest": "2026-12-10",
    "change": "",
    "free": false,
    "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/houghton-regis-data-centre/",
+     "read": "2026-12-21"
+    },
     {
      "label": "Local Government Lawyer",
      "url": "https://localgovernmentlawyer.co.uk/planning/401-planning-news/102501-council-threatened-with-legal-challenge-over-approval-for-amazon-data-centre",
@@ -2836,11 +2841,16 @@
    "opening": "First facility completes in 2026 (DataVita, Aug 2026)",
    "ref": "",
    "confidence": "high",
-   "why": "The first buildings are going up. The £8.2bn is for the whole Growth Zone.",
-   "latest": "2026-08-18",
-   "change": "",
+   "why": "The first buildings are going up. Scottish Ministers will decide the separate application for Chapelhall. The £8.2bn is for the whole Growth Zone.",
+   "latest": "2026-12-08",
+   "change": "Chapelhall application called in, 8 December 2026",
    "free": false,
    "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
     {
      "label": "GOV.UK",
      "url": "https://www.gov.uk/government/news/more-than-3400-jobs-and-targeted-support-for-local-communities-to-help-tackle-the-cost-of-living-as-lanarkshire-named-latest-ai-growth-zone",
@@ -2855,11 +2865,6 @@
      "label": "National Wealth Fund",
      "url": "https://www.nationalwealthfund.org.uk/news-and-publications/news/datavita-secures-300-million-for-data-centre-rollout-in-scotland-s-ai-growth-zone-with-backing-from-national-wealth-fund-and-major-lenders/",
      "read": "2026-12-18"
-    },
-    {
-     "label": "Data Centre Review",
-     "url": "https://datacentrereview.com/2026/01/lanarkshire-becomes-scotlands-first-ai-growth-zone-uks-fifth/",
-     "read": "2026-12-18"
     }
    ]
   },
@@ -2869,8 +2874,8 @@
    "operator": "Apatura",
    "place": "Former Ravenscraig steelworks, North Lanarkshire",
    "region": "Scotland",
-   "stage": "proposed",
-   "stageDate": "",
+   "stage": "called in",
+   "stageDate": "2026-12",
    "mw": 550,
    "mwNote": "Grid connections expected by 2030, says Apatura (STV); STV later calls it a 550MW centre",
    "mwCounts": false,
@@ -2882,11 +2887,21 @@
    "opening": "",
    "ref": "",
    "confidence": "medium",
-   "why": "550MW is the grid connection. No planning application confirmed.",
-   "latest": "2026-06-19",
-   "change": "",
+   "why": "Scottish Ministers will decide this one, not the council. 550MW is the grid connection.",
+   "latest": "2026-12-10",
+   "change": "Applied for, then called in, December 2026",
    "free": false,
    "links": [
+    {
+     "label": "STV News",
+     "url": "https://news.stv.tv/west-central/new-ravenscraig-data-centre-plans-to-be-considered-by-scottish-ministers",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/ravenscraig-data-centre/",
+     "read": "2026-12-21"
+    },
     {
      "label": "STV News",
      "url": "https://news.stv.tv/west-central/ravenscraig-160-acre-ai-data-bank-and-battery-store-planned-for-former-steelworks",
@@ -2895,11 +2910,6 @@
     {
      "label": "STV News",
      "url": "https://news.stv.tv/east-central/you-dont-want-this-where-you-live-fears-over-plans-for-massive-ai-data-centre-in-larbert",
-     "read": "2026-12-18"
-    },
-    {
-     "label": "Scottish Construction Now",
-     "url": "https://www.scottishconstructionnow.com/articles/plans-submitted-for-industry-leading-green-data-centre-in-larbert",
      "read": "2026-12-18"
     }
    ]
@@ -2910,8 +2920,8 @@
    "operator": "Apatura",
    "place": "Glenbervie Business Park, Bellsdyke Road, Larbert, Falkirk",
    "region": "Scotland",
-   "stage": "in planning",
-   "stageDate": "",
+   "stage": "called in",
+   "stageDate": "2026-12-08",
    "mw": 300,
    "mwNote": "Says Apatura in its application (as reported)",
    "mwCounts": true,
@@ -2921,13 +2931,18 @@
    "power": "Confirmed grid connections via nearby Denny substation; link to Apatura's consented battery storage site two miles north",
    "aigz": "",
    "opening": "First power and operations 2028 (Apatura); STV reports completion 2028 and operations 2029",
-   "ref": "",
-   "confidence": "medium",
-   "why": "Goes to a hearing before the council decides.",
-   "latest": "2026-06-19",
-   "change": "",
+   "ref": "P/26/0237/FUL",
+   "confidence": "high",
+   "why": "Scottish Ministers will decide this one, not the council.",
+   "latest": "2026-12-08",
+   "change": "Called in by Scottish Ministers, 8 December 2026",
    "free": false,
    "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
     {
      "label": "Scottish Construction Now",
      "url": "https://www.scottishconstructionnow.com/articles/plans-submitted-for-industry-leading-green-data-centre-in-larbert",
@@ -2987,8 +3002,8 @@
    "operator": "Slate Island Developments Ltd",
    "place": "Spango Valley, off Inverkip Road, Greenock, Inverclyde",
    "region": "Scotland",
-   "stage": "in planning",
-   "stageDate": "",
+   "stage": "called in",
+   "stageDate": "2026-12-08",
    "mw": null,
    "mwNote": "",
    "mwCounts": true,
@@ -2998,13 +3013,18 @@
    "power": "Part of a wider project with a separately proposed battery energy storage system",
    "aigz": "",
    "opening": "",
-   "ref": "",
-   "confidence": "medium",
-   "why": "Permission in principle is sought. No decision yet.",
-   "latest": "2026-09-01",
-   "change": "",
+   "ref": "26/0136/IC",
+   "confidence": "high",
+   "why": "Scottish Ministers will decide this one, not the council.",
+   "latest": "2026-12-08",
+   "change": "Called in by Scottish Ministers, 8 December 2026",
    "free": false,
    "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
     {
      "label": "Scottish Construction Now",
      "url": "https://www.scottishconstructionnow.com/articles/plans-submitted-to-transform-former-ibm-greenock-site-into-data-centre",
@@ -3028,8 +3048,8 @@
    "operator": "ILI Group",
    "place": "Land north of Camilla Road, Gleniston, Auchtertool, Fife",
    "region": "Scotland",
-   "stage": "in planning",
-   "stageDate": "",
+   "stage": "called in",
+   "stageDate": "2026-12-08",
    "mw": 600,
    "mwNote": "Hyperscale data centre, says ILI Group (Data Centre Review)",
    "mwCounts": true,
@@ -3041,11 +3061,16 @@
    "opening": "",
    "ref": "26/01243/PPP",
    "confidence": "high",
-   "why": "Scottish Ministers ruled in August 2026 that it needs a full environmental assessment.",
-   "latest": "2026-08-17",
-   "change": "",
+   "why": "Scottish Ministers will decide this one, not the council. They ruled in August 2026 that it needs a full environmental assessment.",
+   "latest": "2026-12-08",
+   "change": "Called in by Scottish Ministers, 8 December 2026",
    "free": false,
    "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
     {
      "label": "Scottish planning appeals",
      "url": "https://dpea.scotland.gov.uk/CaseDetails.aspx?ID=128778",
@@ -3479,8 +3504,8 @@
    "operator": "CX Tech",
    "place": "land north of the former Chapelcross nuclear power station, near Annan, Dumfries and Galloway",
    "region": "Scotland",
-   "stage": "in planning",
-   "stageDate": "2026-09-28",
+   "stage": "called in",
+   "stageDate": "2026-12-08",
    "mw": 1000,
    "mwNote": "Around 1GW potential campus capacity, says CX Tech; eight buildings of about 120MW each (basis not stated)",
    "mwCounts": true,
@@ -3491,12 +3516,17 @@
    "aigz": "",
    "opening": "Phased construction from 2027 to 2035, subject to consents",
    "ref": "26/1649/PIP",
-   "confidence": "medium",
-   "why": "Permission in principle is sought. No decision yet.",
-   "latest": "2026-10-05",
-   "change": "",
+   "confidence": "high",
+   "why": "Scottish Ministers will decide this one, not the council.",
+   "latest": "2026-12-08",
+   "change": "Called in by Scottish Ministers, 8 December 2026",
    "free": true,
    "links": [
+    {
+     "label": "Scottish Government planning",
+     "url": "https://blogs.gov.scot/planning-architecture/2026/12/08/planning-directorate-rolling-blog-update/",
+     "read": "2026-12-21"
+    },
     {
      "label": "Planning Geek",
      "url": "https://www.planninggeek.co.uk/2026/chapelcross-data-centre/",
@@ -3884,9 +3914,109 @@
      "read": "2026-12-21"
     }
    ]
+  },
+  {
+   "key": "menai-ferodo",
+   "name": "Menai data centre (former Ferodo site)",
+   "operator": "Gwelyfenai",
+   "place": "Former Ferodo factory, near Caernarfon, Gwynedd",
+   "region": "Wales",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "3.2m sq ft",
+   "investment": "",
+   "investmentBy": "",
+   "power": "",
+   "aigz": "",
+   "opening": "",
+   "latest": "2026-12-14",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/menai-data-centre-withdrawn/",
+     "read": "2026-12-21"
+    },
+    {
+     "label": "Place North West",
+     "url": "https://www.placenorthwest.co.uk/developer-withdraws-plans-for-3-2m-sq-ft-north-wales-data-centre-campus/",
+     "read": "2026-12-21"
+    }
+   ],
+   "stage": "withdrawn",
+   "stageDate": "2026-12-10",
+   "ref": "C25/0740/20/EIA",
+   "confidence": "medium",
+   "change": "Withdrawn 10 December 2026",
+   "why": "Council officers had recommended refusal."
+  },
+  {
+   "key": "pace-thurleigh",
+   "operator": "PACE DC",
+   "mw": null,
+   "mwNote": "",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "To link to a separately consented solar farm and battery project next door, keeping a grid connection, says PACE",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "stage": "proposed",
+   "stageDate": "",
+   "latest": "2026-11-17",
+   "why": "Shown to residents in November 2026. No application lodged as far as we can find.",
+   "change": "",
+   "confidence": "low",
+   "free": false,
+   "links": [
+    {
+     "label": "Planning Geek",
+     "url": "https://www.planninggeek.co.uk/2026/thurleigh-data-centre/",
+     "read": "2026-12-21"
+    }
+   ],
+   "name": "Thurleigh data centre",
+   "place": "Off Thurleigh Road, between Milton Ernest and Thurleigh, Bedford",
+   "region": "East of England"
+  },
+  {
+   "key": "follingsby-park-gateshead",
+   "operator": "",
+   "mw": 12,
+   "mwNote": "Reported by Place North East",
+   "mwCounts": true,
+   "floor": "",
+   "investment": "",
+   "investmentBy": "",
+   "power": "15 MVA available, says agent HTA Real Estate",
+   "aigz": "",
+   "opening": "",
+   "ref": "",
+   "stage": "proposed",
+   "stageDate": "",
+   "latest": "2026-11-19",
+   "why": "The site is being marketed to data centre developers. No application lodged as far as we can find.",
+   "change": "",
+   "confidence": "low",
+   "free": false,
+   "links": [
+    {
+     "label": "Place North East",
+     "url": "https://www.placenortheast.co.uk/data-centre-plotted-at-follingsby-park/",
+     "read": "2026-12-21"
+    }
+   ],
+   "name": "Follingsby Park data centre",
+   "place": "Follingsby Park, Gateshead",
+   "region": "North East"
   }
  ],
  "summary": [
+  "With ministers: Scottish Ministers called in all five live data centre applications on 8 December, at Larbert, Auchtertool, Greenock, Chapelcross and Chapelhall, then Ravenscraig the same week.",
+  "Withdrawn: Gwelyfenai dropped its data centre application at the former Ferodo site near Caernarfon on 10 December, days before councillors were due to consider it.",
   "Refused: Hertsmere councillors turned down Ark’s campus at the former Mercure Hotel in Bushey on 26 November, against their officers’ advice.",
   "With ministers: Welsh Ministers took over the decision on the Cardiff East Park and Ride data centre on 11 November.",
   "National route: a 1GW campus planned near King’s Lynn was moved into the national planning system on 2 December.",

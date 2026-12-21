@@ -47,6 +47,11 @@ assert.deepEqual(P.newLines(page + "\nThe committee has now refused the applicat
 assert.deepEqual(P.feedItems("<rss><item><title><![CDATA[A data centre &amp; more]]></title><link>https://x.uk/a</link><pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate></item></rss>").map((x) => [x.title, x.url, x.date]), [["A data centre & more", "https://x.uk/a", "2026-12-21"]]);
 assert.deepEqual(P.csvRows('"a","b"\n"x, ""y""",2\n'), [{ a: 'x, "y"', b: "2" }]);
 
+// One site under two names, from the rehearsal of 21 December 2026
+const menai = { name: "Menai data centre (former Ferodo factory)", operator: "Gwelyfenai Ltd", place: "Former Ferodo factory, Gwynedd", region: "Wales", ref: "" };
+assert.equal(P.sameSite(menai, { ...menai, name: "North Wales data centre campus", operator: "Gwelyfenai", place: "Ferodo site, Caernarfon" }), true);
+assert.equal(P.sameSite(menai, { ...menai, name: "Cardiff campus", operator: "Vantage", place: "Cardiff" }), false);
+
 // The next edition
 const props = P.together([
   { ...change(), name: row.name, date: "2027-01-14", label: "Approved 14 January 2027", line: "Councillors approved it.", url: "https://www.example.gov.uk/a", published: "2027-01-15" },
