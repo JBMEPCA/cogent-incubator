@@ -1,0 +1,354 @@
+{
+ "issue": "2026-12-18",
+ "headline": "%d venue and event contracts you can bid for now",
+ "subject": "Your venue and events contract list: %d open now",
+ "intro": "Building, fitting out, equipping and running stadiums, arenas, theatres, concert halls and events across the UK, worth up to %s in total.",
+ "picked": "Chosen by Stadium and Arena Business from notices on Find a Tender, the official register, and checked against it on 18 December 2026.",
+ "picks": [
+  {
+   "title": "Run markets, events, a banqueting suite and exhibition hall, Melton Borough Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119504-2026",
+   "where": "Melton Mowbray",
+   "value": 3000000,
+   "gross": false,
+   "end": "2027-01-15T12:00:00Z",
+   "lat": 52.762,
+   "lng": -0.885,
+   "why": "Long term concession to run markets, events, a banqueting suite and exhibition hall from June 2027."
+  },
+  {
+   "title": "Design, install and operate audio systems for the BBC Proms, BBC",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118118-2026",
+   "where": "London",
+   "value": 3780000,
+   "gross": false,
+   "end": "2027-01-15T14:00:00Z",
+   "lat": 51.519,
+   "lng": -0.144,
+   "why": "Design, install and operate audio for the BBC Proms at the Royal Albert Hall, with scope for other UK venues."
+  },
+  {
+   "title": "Install floodlights for a football pitch and running track, Derry City and Strabane District Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115817-2026",
+   "where": "Derry",
+   "value": 350000,
+   "gross": false,
+   "end": "2027-01-08T12:00:00Z",
+   "lat": 55.005,
+   "lng": -7.321,
+   "why": "Install floodlight columns to a grass football pitch and athletic track at Melvin Arena, a four month job."
+  },
+  {
+   "title": "Catering contract for the Sun Pavilion wedding and events venue, North Yorkshire Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112718-2026",
+   "where": "Harrogate, North Yorkshire",
+   "value": 3900000,
+   "gross": false,
+   "end": "2027-01-04T12:00:00+00:00",
+   "lat": 54.333,
+   "lng": -1.439,
+   "why": "Long term catering contract for the Sun Pavilion wedding and events venue in Harrogate."
+  },
+  {
+   "title": "Destination marketing and convention bureau service for Aberdeen, Aberdeen City Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110343-2026",
+   "where": "Aberdeen",
+   "value": 6100000,
+   "gross": false,
+   "end": "2027-01-15T12:00:00Z",
+   "lat": 57.153,
+   "lng": -2.148,
+   "why": "Single contractor to run Aberdeen's destination marketing and Convention Bureau service, initial three years plus extension."
+  }
+ ],
+ "groups": [
+  {
+   "name": "Venue building and refits",
+   "rows": [
+    {
+     "title": "Repair and upgrade a bandstand used for performances and events, Wellington Town Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/119770-2026",
+     "where": "Wellington",
+     "value": 70000,
+     "gross": false,
+     "end": "2027-01-29T12:00:00Z",
+     "lat": 50.978,
+     "lng": -3.228,
+     "length": "2 months"
+    },
+    {
+     "title": "Replacing huts at Dorking Halls venue, Mole Valley District Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/115574-2026",
+     "where": "Dorking",
+     "value": 900000,
+     "gross": false,
+     "end": "2027-02-08T12:00:00Z",
+     "lat": 51.236,
+     "lng": -0.325,
+     "length": "5 months"
+    },
+    {
+     "title": "Replacing the ice rink's chillers and cooling circuit, Oxford City Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/112223-2026",
+     "where": "Oxford",
+     "value": 1000000,
+     "gross": false,
+     "end": "2026-12-22T12:00:00+00:00",
+     "lat": 51.752,
+     "lng": -1.257,
+     "length": "9 months"
+    }
+   ]
+  },
+  {
+   "name": "Pitches, seating and floodlights",
+   "rows": [
+    {
+     "title": "Replace a 3G artificial turf pitch and warm-up area, Cardiff University",
+     "url": "https://www.find-tender.service.gov.uk/Notice/117822-2026",
+     "where": "Cardiff",
+     "value": 360000,
+     "gross": false,
+     "end": "2027-01-27T12:00:00+00:00",
+     "lat": 51.493,
+     "lng": -3.184,
+     "length": "2 months"
+    },
+    {
+     "title": "Replace and upgrade a 3G sports pitch, Nottingham Trent University",
+     "url": "https://www.find-tender.service.gov.uk/Notice/116255-2026",
+     "where": "Nottingham",
+     "value": 720000,
+     "gross": true,
+     "end": "2027-01-15T12:00:00+00:00",
+     "lat": 52.958,
+     "lng": -1.151,
+     "length": "4 months"
+    },
+    {
+     "title": "Install floodlights for a football pitch and running track, Derry City and Strabane District Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/115817-2026",
+     "where": "Derry",
+     "value": 350000,
+     "gross": false,
+     "end": "2027-01-08T12:00:00Z",
+     "lat": 55.005,
+     "lng": -7.321,
+     "length": "4 months"
+    }
+   ]
+  },
+  {
+   "name": "Sound, lighting and screens",
+   "rows": [
+    {
+     "title": "Supply audio-visual equipment for City Hall and council buildings, Leicester City Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/119303-2026",
+     "where": "Leicester",
+     "value": 800000,
+     "gross": false,
+     "end": "2027-01-27T12:00:00Z",
+     "lat": 52.634,
+     "lng": -1.13,
+     "length": "5 to 10 years"
+    },
+    {
+     "title": "Design, install and operate audio systems for the BBC Proms, BBC",
+     "url": "https://www.find-tender.service.gov.uk/Notice/118118-2026",
+     "where": "London",
+     "value": 3780000,
+     "gross": false,
+     "end": "2027-01-15T14:00:00Z",
+     "lat": 51.519,
+     "lng": -0.144,
+     "length": "3 to 7 years"
+    },
+    {
+     "title": "Audio, lighting and accessibility infrastructure for a performance venue, Luminate Education Group",
+     "url": "https://www.find-tender.service.gov.uk/Notice/114393-2026",
+     "where": "Leeds",
+     "value": 514000,
+     "gross": false,
+     "end": "2027-01-08T12:00:00+00:00",
+     "lat": 53.8,
+     "lng": -1.559,
+     "length": "2 months"
+    }
+   ]
+  },
+  {
+   "name": "Events and festivals",
+   "rows": [
+    {
+     "title": "Design a pavilion for a major property and infrastructure event, Connected Places Catapult",
+     "url": "https://www.find-tender.service.gov.uk/Notice/119342-2026",
+     "where": "Leeds",
+     "value": 50000,
+     "gross": true,
+     "end": "2027-01-29T12:00:00+00:00",
+     "lat": 51.524,
+     "lng": -0.105,
+     "length": "3 months"
+    },
+    {
+     "title": "Supply hospitality enclosures and marquees for West End LIVE, Westminster City Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/116985-2026",
+     "where": "London",
+     "value": 45000,
+     "gross": false,
+     "end": "2027-01-05T15:00:00+00:00",
+     "lat": 51.498,
+     "lng": -0.137,
+     "length": "1 to 3 years"
+    },
+    {
+     "title": "Provide costumed performers and theatre shows at the Roman Baths, Bath & North East Somerset Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/116880-2026",
+     "where": "Bath",
+     "value": 909000,
+     "gross": true,
+     "end": "2027-02-05T12:00:00Z",
+     "lat": 51.382,
+     "lng": -2.359,
+     "length": "3 to 5 years"
+    },
+    {
+     "title": "Design, supply and installation of Christmas lights, Hull City Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/114049-2026",
+     "where": "Hull",
+     "value": 480000,
+     "gross": false,
+     "end": "2027-01-08T12:00:00+00:00",
+     "lat": 53.745,
+     "lng": -0.333,
+     "length": "3 to 4 years"
+    },
+    {
+     "title": "Running a Battle of the Bands programme for young people, Armagh City Banbridge and Craigavon Borough Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/113731-2026",
+     "where": "Craigavon",
+     "value": 35000,
+     "gross": false,
+     "end": "2026-12-22T23:59:59+00:00",
+     "lat": 54.45,
+     "lng": -6.387,
+     "length": "13 months"
+    },
+    {
+     "title": "Design and delivery of a neurodiverse festival, Newry, Mourne and Down District Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/113642-2026",
+     "where": "Newry",
+     "value": 19545,
+     "gross": false,
+     "end": "2026-12-22T12:00:00Z",
+     "lat": 54.158,
+     "lng": -6.33,
+     "length": "5 months"
+    },
+    {
+     "title": "Operating funfairs at Abbey Park, Leicester City Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/111908-2026",
+     "where": "Leicester",
+     "value": 400000,
+     "gross": false,
+     "end": "2027-01-05T12:00:00+00:00",
+     "lat": 52.634,
+     "lng": -1.13,
+     "length": "1 to 2 years"
+    },
+    {
+     "title": "Destination marketing and convention bureau service for Aberdeen, Aberdeen City Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/110343-2026",
+     "where": "Aberdeen",
+     "value": 6100000,
+     "gross": false,
+     "end": "2027-01-15T12:00:00Z",
+     "lat": 57.153,
+     "lng": -2.148,
+     "length": "35 months"
+    }
+   ]
+  },
+  {
+   "name": "Catering and hospitality",
+   "rows": [
+    {
+     "title": "Visitor and events catering services for the design museum, Design Dundee (V&A Dundee)",
+     "url": "https://www.find-tender.service.gov.uk/Notice/112984-2026",
+     "where": "Dundee",
+     "value": 0,
+     "gross": false,
+     "end": "2026-12-28T17:00:00Z",
+     "lat": 56.458,
+     "lng": -2.965,
+     "length": "59 months"
+    },
+    {
+     "title": "Catering contract for the Sun Pavilion wedding and events venue, North Yorkshire Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/112718-2026",
+     "where": "Harrogate, North Yorkshire",
+     "value": 3900000,
+     "gross": false,
+     "end": "2027-01-04T12:00:00+00:00",
+     "lat": 54.333,
+     "lng": -1.439,
+     "length": "5 to 10 years"
+    }
+   ]
+  },
+  {
+   "name": "Running a venue",
+   "rows": [
+    {
+     "title": "Run markets, events, a banqueting suite and exhibition hall, Melton Borough Council",
+     "url": "https://www.find-tender.service.gov.uk/Notice/119504-2026",
+     "where": "Melton Mowbray",
+     "value": 3000000,
+     "gross": false,
+     "end": "2027-01-15T12:00:00Z",
+     "lat": 52.762,
+     "lng": -0.885,
+     "length": "5 to 10 years"
+    }
+   ]
+  }
+ ],
+ "soon": [
+  {
+   "title": "Event security for the UEFA Euro 2028 festival, Newcastle City Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116395-2026",
+   "where": "Newcastle",
+   "value": 1200000,
+   "gross": false,
+   "end": "",
+   "start": "April 2027"
+  },
+  {
+   "title": "Event medical cover for the UEFA Euro 2028 festival, Newcastle City Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115230-2026",
+   "where": "Newcastle",
+   "value": 395000,
+   "gross": false,
+   "end": "",
+   "start": "March 2027"
+  },
+  {
+   "title": "Running annual pantomime productions at the theatre, Princes Theatre",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110787-2026",
+   "where": "Clacton-on-Sea, Essex",
+   "value": 375000,
+   "gross": false,
+   "end": "",
+   "start": "April 2027"
+  }
+ ],
+ "won": [
+  {
+   "title": "First aid cover for summer events, King's Lynn and West Norfolk Borough Council",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119575-2026",
+   "value": 150000,
+   "gross": false,
+   "winner": "Medicore Ambulance Service UK"
+  }
+ ]
+}
