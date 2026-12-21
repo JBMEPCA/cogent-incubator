@@ -212,6 +212,15 @@ function scheduledExtras(now) {
   if (weekday === "Mon" && hour >= 9 && hour <= 15) extra.push("/api/cron/farm-grants");
   if (weekday === "Mon" && hour === 16) extra.push("/api/cron/farm-grants?check=1");
 
+  // The Green Fee Tracker (lib/green-fees.js, switched in App settings). On the
+  // first Wednesday of the month it rereads about 200 golf course websites,
+  // politely, a few dozen a call, so it has every hour from 08:00 to 15:00 to
+  // get through them; the call that reads the last one publishes the list. The
+  // 16:00 call only asks whether it did.
+  const firstWednesday = weekday === "Wed" && Number(new Date().toLocaleDateString("en-GB", { timeZone: "Europe/London", day: "numeric" })) <= 7;
+  if (firstWednesday && hour >= 8 && hour <= 15) extra.push("/api/cron/green-fees");
+  if (firstWednesday && hour === 16) extra.push("/api/cron/green-fees?check=1");
+
   if (hour === 9) {
     // The daily verification pass is gone. MillionVerifier ran to minus eleven
     // credits, every run answered "only -11 verification credits left, need
@@ -457,6 +466,7 @@ async function runAll(env, now = new Date(), steps = null) {
     "/api/cron/dental-inspection-watch",
     "/api/cron/fleet-prices",
     "/api/cron/barber-prices",
+    "/api/cron/green-fees",
   ];
   const stillWorking = (r) => r.status === 524 && LONG_RUNNING.some((path) => r.path.startsWith(path));
   const failures = results.filter((r) => (r.error || r.status >= 400) && !stillWorking(r));

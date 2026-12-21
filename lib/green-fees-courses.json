@@ -1,0 +1,2004 @@
+[
+ {
+  "name": "Royal Troon",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.royaltroon.co.uk/",
+  "pages": [
+   "https://www.royaltroon.co.uk/visitor-information/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Kingsbarns Golf Links",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.kingsbarns.com/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Nairn Golf Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://nairngolfclub.co.uk/",
+  "pages": [
+   "https://nairngolfclub.co.uk/visitors/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Montrose Golf Links",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.montroselinks.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Prestwick Golf Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.prestwickgc.co.uk/",
+  "pages": [
+   "https://www.prestwickgc.co.uk/visitors/",
+   "https://www.prestwickgc.co.uk/visitors/caddies/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Machrihanish Golf Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.machgolf.com/",
+  "pages": [
+   "https://www.machgolf.com/greenfees-1"
+  ],
+  "terms": "https://www.machgolf.com/terms"
+ },
+ {
+  "name": "Western Gailes",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://westerngailes.com/",
+  "pages": [
+   "https://westerngailes.com/visitors/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Carnoustie Championship Course",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.carnoustiegolflinks.com/",
+  "pages": [
+   "https://www.carnoustiegolflinks.com/play/green-fees/",
+   "https://www.carnoustiegolflinks.com/tuition-and-development/golf-tuition-prices/",
+   "https://www.carnoustiegolflinks.com/"
+  ],
+  "terms": "https://www.carnoustiegolflinks.com/legal/"
+ },
+ {
+  "name": "Dunbar Golf Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.dunbargolfclub.com/",
+  "pages": [
+   "https://www.dunbargolfclub.com/green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "North Berwick Golf Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.northberwickgolfclub.com/",
+  "pages": [
+   "https://www.northberwickgolfclub.com/green_fee_information",
+   "https://www.northberwickgolfclub.com/visitor_information"
+  ],
+  "terms": "https://www.northberwickgolfclub.com/booking_terms_and_conditions"
+ },
+ {
+  "name": "Royal Dornoch",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://royaldornoch.com/",
+  "pages": [
+   "https://royaldornoch.com/visitor-information/",
+   "https://royaldornoch.com/2021/06/02/development-begins-for-new-scottish-golf-tourism-and-visitor-strategy/",
+   "https://royaldornoch.com/2018/10/10/royal-dornoch-visitors-tee-up-20000-community-fund/"
+  ],
+  "terms": "https://royaldornoch.com/terms-conditions/"
+ },
+ {
+  "name": "Gullane No.1",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://gullanegolfclub.com/",
+  "pages": [
+   "https://gullanegolfclub.com/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Leven Links",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.leven-links.com/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Musselburgh Old Links",
+  "region": "Scotland",
+  "kind": "municipal",
+  "home": "https://www.musselburgholdlinks.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Panmure Golf Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.panmuregolfclub.co.uk/",
+  "pages": [
+   "https://www.panmuregolfclub.co.uk/visitors/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Blairgowrie Golf Club",
+  "region": "Scotland",
+  "kind": "heathland",
+  "home": "https://www.theblairgowriegolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "St Andrews Links",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.standrews.com/homepage",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Cameron House",
+  "region": "Scotland",
+  "kind": "resort",
+  "home": "https://www.cameronhouse.co.uk/",
+  "pages": [],
+  "terms": "https://www.cameronhouse.co.uk/terms-conditions/"
+ },
+ {
+  "name": "Gleneagles (King's, Queen's, PGA Centenary)",
+  "region": "Scotland",
+  "kind": "resort",
+  "home": "https://gleneagles.com/",
+  "pages": [
+   "https://gleneagles.com/golf/green-fees/"
+  ],
+  "terms": "https://gleneagles.com/terms-conditions/"
+ },
+ {
+  "name": "Downfield Golf Club",
+  "region": "Scotland",
+  "kind": "parkland",
+  "home": "https://www.downfieldgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Elie Golf House Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.golfhouseclub.co.uk/",
+  "pages": [
+   "https://www.elielinks.org/green_fees",
+   "https://www.golfhouseclub.co.uk/green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Kilspindie Golf Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://www.kilspindiegolfclub.co.uk/",
+  "pages": [
+   "https://www.kilspindiegolfclub.co.uk/green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Alyth Golf Club",
+  "region": "Scotland",
+  "kind": "parkland",
+  "home": "https://www.alythgolfclub.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Lundin Golf Club",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://lundingolfclub.co.uk/",
+  "pages": [
+   "https://lundingolfclub.co.uk/greenfees-and-booking/"
+  ],
+  "terms": "https://lundingolfclub.co.uk/terms-and-condtitions"
+ },
+ {
+  "name": "Boat of Garten Golf Club",
+  "region": "Scotland",
+  "kind": "heathland",
+  "home": "https://www.boatgolf.com/",
+  "pages": [
+   "https://www.boatgolf.com/golf/visitors/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Pitlochry Golf Club",
+  "region": "Scotland",
+  "kind": "parkland",
+  "home": "https://www.pitlochrygolf.co.uk/",
+  "pages": [
+   "https://www.pitlochrygolf.co.uk/golf-course/green-fees.php"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Royal Porthcawl",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://www.royalporthcawl.com/",
+  "pages": [
+   "https://www.royalporthcawl.com/course/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Sport Aberdeen golf (18-hole courses)",
+  "region": "Scotland",
+  "kind": "municipal",
+  "home": "https://www.sportaberdeen.co.uk/",
+  "pages": [
+   "https://www.sportaberdeen.co.uk/golf-aberdeen-bookings/visitor-green-fees/",
+   "https://www.sportaberdeen.co.uk/golf-aberdeen-bookings/visitor-bookings/"
+  ],
+  "terms": "https://www.sportaberdeen.co.uk/sport-aberdeen/terms-conditions/"
+ },
+ {
+  "name": "Edinburgh Leisure golf",
+  "region": "Scotland",
+  "kind": "municipal",
+  "home": "https://www.edinburghleisure.co.uk/",
+  "pages": [],
+  "terms": "https://www.edinburghleisure.co.uk/terms-and-conditions/"
+ },
+ {
+  "name": "Pennard Golf Club",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://www.pennardgolfclub.com/",
+  "pages": [
+   "https://www.pennardgolfclub.com/golf/visitors-green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Crail Golfing Society Balcomie",
+  "region": "Scotland",
+  "kind": "links",
+  "home": "https://crailgolfingsociety.co.uk/",
+  "pages": [
+   "https://crailgolfingsociety.co.uk/golf/2027-green-fees/"
+  ],
+  "terms": "https://crailgolfingsociety.co.uk/terms-and-conditions"
+ },
+ {
+  "name": "Aberdovey Golf Club",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://www.aberdoveygolf.co.uk/",
+  "pages": [
+   "https://www.aberdoveygolf.co.uk/visitors/green-fees/",
+   "https://www.aberdoveygolf.co.uk/visitors/stay/",
+   "https://www.aberdoveygolf.co.uk/visitors/additional-services/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Royal St David's",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://www.royalstdavids.co.uk/",
+  "pages": [
+   "https://www.royalstdavids.co.uk/visitors/visitor-information/",
+   "https://www.royalstdavids.co.uk/join/subscription-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Nefyn Golf Club",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://nefyn-golf-club.co.uk/",
+  "pages": [
+   "https://nefyn-golf-club.co.uk/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Celtic Manor",
+  "region": "Wales",
+  "kind": "resort",
+  "home": "https://www.celtic-manor.com/",
+  "pages": [
+   "https://www.celtic-manor.com/home/golf/green-fees/"
+  ],
+  "terms": "https://www.celtic-manor.com/home/terms-conditions/"
+ },
+ {
+  "name": "Conwy Golf Club",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://www.conwygolfclub.com/",
+  "pages": [
+   "https://www.conwygolfclub.com/visitors/green-fees/",
+   "https://www.conwygolfclub.com/join/subscription-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Pyle and Kenfig",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://www.pandkgolfclub.co.uk/",
+  "pages": [
+   "https://www.pandkgolfclub.co.uk/visitors/green-fees/",
+   "https://www.pandkgolfclub.co.uk/visitors/societies/",
+   "https://www.pandkgolfclub.co.uk/visitors/opens/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Tenby Golf Club",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://tenbygolf.co.uk/",
+  "pages": [
+   "https://tenbygolf.co.uk/green-fees/",
+   "https://tenbygolf.co.uk/away-win-for-visitors-from-somerset/",
+   "https://tenbygolf.co.uk/the-links-celebrates-michelin-guide-recognition-in-remarkable-first-year/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Machynys Peninsula Golf Club",
+  "region": "Wales",
+  "kind": "resort",
+  "home": "https://www.machynys.com/",
+  "pages": [
+   "https://www.machynys.com/golf/green-fees/"
+  ],
+  "terms": "https://www.machynys.com/terms-conditions/"
+ },
+ {
+  "name": "Vale Resort",
+  "region": "Wales",
+  "kind": "resort",
+  "home": "https://www.vale-hotel.com",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Ashburnham Golf Club",
+  "region": "Wales",
+  "kind": "links",
+  "home": "https://www.ashburnhamgolfclub.co.uk/",
+  "pages": [
+   "https://www.ashburnhamgolfclub.co.uk/visitors/green-fees/",
+   "https://www.ashburnhamgolfclub.co.uk/visitors/societies-groups/"
+  ],
+  "terms": "https://www.ashburnhamgolfclub.co.uk/policies/terms-and-conditions/"
+ },
+ {
+  "name": "Radyr Golf Club",
+  "region": "Wales",
+  "kind": "parkland",
+  "home": "https://www.radyrgolf.co.uk/",
+  "pages": [
+   "https://www.radyrgolf.co.uk/visitor_information"
+  ],
+  "terms": "https://www.radyrgolf.co.uk/online_payment_conditions"
+ },
+ {
+  "name": "Cardiff Golf Club",
+  "region": "Wales",
+  "kind": "parkland",
+  "home": "https://www.cardiffgolfclub.co.uk/",
+  "pages": [
+   "https://www.cardiffgolfclub.co.uk/visitors/green-fees/",
+   "https://www.cardiffgolfclub.co.uk/pro-shop/golf-simulator/simulator-prices/",
+   "https://www.cardiffgolfclub.co.uk/visitors/societiesandgroups/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Royal County Down",
+  "region": "Northern Ireland",
+  "kind": "links",
+  "home": "https://www.royalcountydown.org/",
+  "pages": [
+   "https://www.royalcountydown.org/visitor_info"
+  ],
+  "terms": "https://www.royalcountydown.org/terms_and_conditions"
+ },
+ {
+  "name": "Royal Portrush Dunluce Links",
+  "region": "Northern Ireland",
+  "kind": "links",
+  "home": "https://www.royalportrushgolfclub.com/",
+  "pages": [
+   "https://www.royalportrushgolfclub.com/visitors/",
+   "https://www.royalportrushgolfclub.com/visitors/caddies/"
+  ],
+  "terms": "https://www.royalportrushgolfclub.com/terms-conditions/"
+ },
+ {
+  "name": "Lough Erne Resort",
+  "region": "Northern Ireland",
+  "kind": "resort",
+  "home": "https://www.lougherneresort.com/",
+  "pages": [
+   "https://www.lougherneresort.com/golf/the-golf-academy-pricelist/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Portstewart Golf Club Strand Course",
+  "region": "Northern Ireland",
+  "kind": "links",
+  "home": "https://www.portstewartgc.co.uk/",
+  "pages": [
+   "https://www.portstewartgc.co.uk/booking-and-rates/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Royal Birkdale",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://www.royalbirkdale.com",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Whitchurch Cardiff Golf Club",
+  "region": "Wales",
+  "kind": "parkland",
+  "home": "https://www.whitchurchcardiffgolfclub.com",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Castlerock Golf Club Mussenden Links",
+  "region": "Northern Ireland",
+  "kind": "links",
+  "home": "https://www.castlerockgc.co.uk/",
+  "pages": [
+   "https://www.castlerockgc.co.uk/visitor_information"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Southerndown Golf Club",
+  "region": "Wales",
+  "kind": "heathland",
+  "home": "https://www.southerndowngolfclub.com/",
+  "pages": [
+   "https://www.southerndowngolfclub.com/golf-visitors-wales/green-fees/",
+   "https://www.southerndowngolfclub.com/golf-visitors-wales/society-menu/",
+   "https://www.southerndowngolfclub.com/golf-visitors-wales/accommodation/"
+  ],
+  "terms": "https://www.southerndowngolfclub.com/terms/"
+ },
+ {
+  "name": "Malone Golf Club",
+  "region": "Northern Ireland",
+  "kind": "parkland",
+  "home": "https://malonegolfclub.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Galgorm",
+  "region": "Northern Ireland",
+  "kind": "resort",
+  "home": "https://www.galgorm.com/",
+  "pages": [
+   "https://www.galgorm.com/green-fees.html"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Ardglass Golf Club",
+  "region": "Northern Ireland",
+  "kind": "links",
+  "home": "https://ardglassgolfclub.com/",
+  "pages": [
+   "https://ardglassgolfclub.com/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Royal Liverpool",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://www.royal-liverpool-golf.com/",
+  "pages": [
+   "https://www.royal-liverpool-golf.com/Visitor-Tee-Booking"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Formby Golf Club",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://www.formbygolfclub.co.uk/",
+  "pages": [
+   "https://www.formbygolfclub.co.uk/play/play-formby/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Mere Golf Resort",
+  "region": "North West",
+  "kind": "resort",
+  "home": "https://www.mere.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Wallasey Golf Club",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://wallaseygolfclub.com/",
+  "pages": [
+   "https://wallaseygolfclub.com/visitors/"
+  ],
+  "terms": "https://wallaseygolfclub.com/docs/tee-booking-terms-and-conditions.pdf"
+ },
+ {
+  "name": "Royal Lytham and St Annes",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://www.royallytham.org/",
+  "pages": [
+   "https://www.royallytham.org/golf/green-fees/",
+   "https://www.royallytham.org/golf/visitor-information/",
+   "https://www.royallytham.org/accommodation/rates-bookings/"
+  ],
+  "terms": "https://www.royallytham.org/terms-and-conditions/"
+ },
+ {
+  "name": "Delamere Forest Golf Club",
+  "region": "North West",
+  "kind": "heathland",
+  "home": "https://www.delameregolf.co.uk/",
+  "pages": [
+   "https://www.delameregolf.co.uk/golf/visitors-green-fees/"
+  ],
+  "terms": "https://www.delameregolf.co.uk/policies/terms-conditions/"
+ },
+ {
+  "name": "Hillside Golf Club",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://www.hillside-golfclub.co.uk/",
+  "pages": [
+   "https://www.hillside-golfclub.co.uk/visitors/visitors-golf/",
+   "https://www.hillside-golfclub.co.uk/visitors/open-competitions/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Heaton Park Golf",
+  "region": "North West",
+  "kind": "municipal",
+  "home": "https://www.heatonparkgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Southport and Ainsdale",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://www.sandagolfclub.co.uk/",
+  "pages": [
+   "https://www.sandagolfclub.co.uk/visitors/green-fees-offers/"
+  ],
+  "terms": "https://www.sandagolfclub.co.uk/visitors/terms-and-conditions/"
+ },
+ {
+  "name": "Carden Park",
+  "region": "North West",
+  "kind": "resort",
+  "home": "https://www.cardenpark.co.uk/",
+  "pages": [],
+  "terms": "https://www.cardenpark.co.uk/terms-and-conditions/"
+ },
+ {
+  "name": "Alwoodley Golf Club",
+  "region": "Yorkshire",
+  "kind": "heathland",
+  "home": "https://alwoodley.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "West Lancashire Golf Club",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://www.westlancashiregolf.co.uk/",
+  "pages": [
+   "https://www.westlancashiregolf.co.uk/visitors/visitors-green-fees/the-open-championship-2026/",
+   "https://www.westlancashiregolf.co.uk/visitors/visitors-green-fees/",
+   "https://www.westlancashiregolf.co.uk/visitors/open-competitions/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Silloth on Solway",
+  "region": "North West",
+  "kind": "links",
+  "home": "https://www.sillothgolfclub.co.uk/",
+  "pages": [
+   "https://www.sillothgolfclub.co.uk/green_fees",
+   "https://www.sillothgolfclub.co.uk/visitors_information",
+   "https://www.sillothgolfclub.co.uk/copy_of_visitor_index"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Pannal Golf Club",
+  "region": "Yorkshire",
+  "kind": "parkland",
+  "home": "https://www.pannalgolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Woodsome Hall Golf Club",
+  "region": "Yorkshire",
+  "kind": "parkland",
+  "home": "https://www.woodsomehall.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Wilmslow Golf Club",
+  "region": "North West",
+  "kind": "parkland",
+  "home": "https://www.wilmslowgolfclub.co.uk/",
+  "pages": [
+   "https://www.wilmslowgolfclub.co.uk/visitors/visitors-green-fees/",
+   "https://www.wilmslowgolfclub.co.uk/visitors/opens/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Ganton Golf Club",
+  "region": "Yorkshire",
+  "kind": "heathland",
+  "home": "https://www.gantongolfclub.com/",
+  "pages": [
+   "https://www.gantongolfclub.com/visitors/request-a-tee-time/",
+   "https://www.gantongolfclub.com/visitors/dormy-house-accommodation/",
+   "https://www.gantongolfclub.com/visitors/opens/"
+  ],
+  "terms": "https://www.gantongolfclub.com/terms-conditions/"
+ },
+ {
+  "name": "Oulton Hall",
+  "region": "Yorkshire",
+  "kind": "resort",
+  "home": "https://www.oultonhall.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Huddersfield Golf Club (Fixby)",
+  "region": "Yorkshire",
+  "kind": "parkland",
+  "home": "https://www.huddersfield-golf.co.uk/",
+  "pages": [
+   "https://www.huddersfield-golf.co.uk/green_fees",
+   "https://www.huddersfield-golf.co.uk/visitor_index"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Roundhay Golf Course",
+  "region": "Yorkshire",
+  "kind": "municipal",
+  "home": "https://www.roundhaygolfclub.com",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Goswick Links",
+  "region": "North East",
+  "kind": "links",
+  "home": "https://www.goswicklinksgolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Seaton Carew Golf Club",
+  "region": "North East",
+  "kind": "links",
+  "home": "https://www.seatoncarewgolfclub.co.uk/visit/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Bamburgh Castle Golf Club",
+  "region": "North East",
+  "kind": "links",
+  "home": "https://www.bamburghcastlegolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Fulford Golf Club",
+  "region": "Yorkshire",
+  "kind": "parkland",
+  "home": "https://www.fulfordgolfclub.co.uk/",
+  "pages": [
+   "https://www.fulfordgolfclub.co.uk/visitors/green-fees/"
+  ],
+  "terms": "https://www.fulfordgolfclub.co.uk/terms-and-conditions/"
+ },
+ {
+  "name": "Lindrick Golf Club",
+  "region": "Yorkshire",
+  "kind": "heathland",
+  "home": "https://www.lindrickgolfclub.co.uk/",
+  "pages": [
+   "https://www.lindrickgolfclub.co.uk/visitors/visitors-to-lindrick/",
+   "https://www.lindrickgolfclub.co.uk/lindrick-ladies-welcomed-140-visitors-from-all-over-the-u-k-to-their-amam-open/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Slaley Hall",
+  "region": "North East",
+  "kind": "resort",
+  "home": "https://www.slaleyhall.com",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Rudding Park",
+  "region": "Yorkshire",
+  "kind": "resort",
+  "home": "https://www.ruddingpark.co.uk/",
+  "pages": [
+   "https://www.ruddingpark.co.uk/golf/visitors-golf-days/"
+  ],
+  "terms": "https://www.ruddingpark.co.uk/policies/terms-and-conditions/"
+ },
+ {
+  "name": "Ponteland Golf Club",
+  "region": "North East",
+  "kind": "parkland",
+  "home": "https://www.pontelandgolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Brancepeth Castle Golf Club",
+  "region": "North East",
+  "kind": "parkland",
+  "home": "https://www.brancepethcastlegolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Hallamshire Golf Club",
+  "region": "Yorkshire",
+  "kind": "parkland",
+  "home": "https://www.hallamshiregolfclub.co.uk/",
+  "pages": [
+   "https://www.hallamshiregolfclub.co.uk/visitors/visitors-and-green-fees/"
+  ],
+  "terms": "https://www.hallamshiregolfclub.co.uk/terms-and-conditions/"
+ },
+ {
+  "name": "Ramside Hall",
+  "region": "North East",
+  "kind": "resort",
+  "home": "https://www.ramsidehallhotel.co.uk/",
+  "pages": [],
+  "terms": "https://www.ramsidehallhotel.co.uk/terms-conditions/"
+ },
+ {
+  "name": "Moortown Golf Club",
+  "region": "Yorkshire",
+  "kind": "heathland",
+  "home": "https://www.moortown-golf-club.co.uk/",
+  "pages": [
+   "https://www.moortown-golf-club.co.uk/visitors/visitors-green-fees/",
+   "https://www.moortown-golf-club.co.uk/visitors/stay-and-play/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Luffenham Heath",
+  "region": "East Midlands",
+  "kind": "heathland",
+  "home": "https://www.luffenhamheath.org/",
+  "pages": [
+   "https://www.luffenhamheath.org/our_visitors",
+   "https://www.luffenhamheath.org/visitors_archive_-_not_updated_pages"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Alnmouth Golf Club",
+  "region": "North East",
+  "kind": "links",
+  "home": "https://www.alnmouthgolfclub.com/",
+  "pages": [
+   "https://www.alnmouthgolfclub.com/visitors/visitors-green-fees/",
+   "https://www.alnmouthgolfclub.com/golf-breaks/packages-and-prices/",
+   "https://www.alnmouthgolfclub.com/visitors/society-golf/"
+  ],
+  "terms": "https://www.alnmouthgolfclub.com/visitors/online-booking-terms-and-conditions/"
+ },
+ {
+  "name": "Coxmoor Golf Club",
+  "region": "East Midlands",
+  "kind": "heathland",
+  "home": "https://www.coxmoorgolfclub.co.uk/",
+  "pages": [
+   "https://www.coxmoorgolfclub.co.uk/golf/visitors/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Burghley Park Golf Club",
+  "region": "East Midlands",
+  "kind": "parkland",
+  "home": "https://www.burghleyparkgolfclub.co.uk/",
+  "pages": [
+   "https://www.burghleyparkgolfclub.co.uk/green_fees",
+   "https://www.burghleyparkgolfclub.co.uk/visitorbooking/"
+  ],
+  "terms": "https://www.burghleyparkgolfclub.co.uk/teetime_payment_conditions"
+ },
+ {
+  "name": "Allerton Manor Golf Centre",
+  "region": "North West",
+  "kind": "municipal",
+  "home": "https://www.allertonmanorgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Kedleston Park Golf Club",
+  "region": "East Midlands",
+  "kind": "parkland",
+  "home": "https://www.kedlestonparkgolfclub.co.uk/",
+  "pages": [],
+  "terms": "https://www.kedlestonparkgolfclub.co.uk/terms_and_conditions"
+ },
+ {
+  "name": "Northamptonshire County Golf Club",
+  "region": "East Midlands",
+  "kind": "heathland",
+  "home": "https://www.countygolfclub.org.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Belton Woods",
+  "region": "East Midlands",
+  "kind": "resort",
+  "home": "https://www.beltonwoods.co.uk/",
+  "pages": [],
+  "terms": "https://www.beltonwoods.co.uk/terms-conditions/"
+ },
+ {
+  "name": "Northumberland Golf Club",
+  "region": "North East",
+  "kind": "parkland",
+  "home": "https://www.thengc.co.uk/",
+  "pages": [
+   "https://www.thengc.co.uk/visitors/information-and-green-fees/",
+   "https://www.thengc.co.uk/visitors/golf-day-packages/",
+   "https://northumberland.intelligentgolf.co.uk/competition2.php"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Humberstone Heights",
+  "region": "East Midlands",
+  "kind": "municipal",
+  "home": "https://www.humberstoneheightsgolfclub.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "The Belfry",
+  "region": "West Midlands",
+  "kind": "resort",
+  "home": "https://www.thebelfry.com/",
+  "pages": [
+   "https://www.thebelfry.com/offers/3-nights-for-the-price-of-2/",
+   "https://www.thebelfry.com/offers/4-nights-for-the-price-of-3/"
+  ],
+  "terms": "https://www.thebelfry.com/terms-and-conditions/accessibility-and-dda-information/"
+ },
+ {
+  "name": "Blackwell Golf Club",
+  "region": "West Midlands",
+  "kind": "parkland",
+  "home": "https://blackwellgolfclub.com/",
+  "pages": [
+   "https://blackwellgolfclub.com/visitors/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Woodhall Spa (National Golf Centre) Hotchkin Course",
+  "region": "East Midlands",
+  "kind": "heathland",
+  "home": "https://www.woodhallspagolf.com/",
+  "pages": [
+   "https://www.woodhallspagolf.com/visitors/green-fees/",
+   "https://www.woodhallspagolf.com/visitors/societies/",
+   "https://www.woodhallspagolf.com/visitors/accommodation/"
+  ],
+  "terms": "https://www.woodhallspagolf.com/terms-and-conditions-booking/"
+ },
+ {
+  "name": "Little Aston Golf Club",
+  "region": "West Midlands",
+  "kind": "parkland",
+  "home": "https://www.littleastongolf.co.uk/",
+  "pages": [
+   "https://www.littleastongolf.co.uk/visit-and-play/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Edgbaston Golf Club",
+  "region": "West Midlands",
+  "kind": "parkland",
+  "home": "https://www.edgbastongc.co.uk/",
+  "pages": [
+   "https://www.edgbastongc.co.uk/green_fees"
+  ],
+  "terms": "https://www.edgbastongc.co.uk/teetime_payment_conditions"
+ },
+ {
+  "name": "Close House",
+  "region": "North East",
+  "kind": "resort",
+  "home": "https://www.closehouse.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Lickey Hills Golf",
+  "region": "West Midlands",
+  "kind": "municipal",
+  "home": "https://www.lickeyhillsgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Hatchford Brook Golf",
+  "region": "West Midlands",
+  "kind": "municipal",
+  "home": "https://www.hatchfordbrookgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Hill Valley",
+  "region": "West Midlands",
+  "kind": "resort",
+  "home": "https://www.hillvalley.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Seacroft Golf Club",
+  "region": "East Midlands",
+  "kind": "links",
+  "home": "https://www.seacroft-golfclub.co.uk/",
+  "pages": [
+   "https://www.seacroft-golfclub.co.uk/green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Sherwood Forest Golf Club",
+  "region": "East Midlands",
+  "kind": "heathland",
+  "home": "https://www.sherwoodforestgolfclub.co.uk/",
+  "pages": [
+   "https://www.sherwoodforestgolfclub.co.uk/visitors/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Notts Golf Club (Hollinwell)",
+  "region": "East Midlands",
+  "kind": "heathland",
+  "home": "https://www.nottsgolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Sutton Coldfield Golf Club",
+  "region": "West Midlands",
+  "kind": "heathland",
+  "home": "https://www.suttoncoldfieldgc.com/",
+  "pages": [
+   "https://www.suttoncoldfieldgc.com/visitors/visitors-fees/",
+   "https://www.suttoncoldfieldgc.com/visitors/societies/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Sheringham Golf Club",
+  "region": "East of England",
+  "kind": "links",
+  "home": "https://www.sheringhamgolfclub.co.uk/",
+  "pages": [
+   "https://www.sheringhamgolfclub.co.uk/visitor-info.html",
+   "https://www.sheringhamgolfclub.co.uk/green-fees-and-hire-charges.html"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Woodbridge Golf Club",
+  "region": "East of England",
+  "kind": "heathland",
+  "home": "https://woodbridgegolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Royal Cromer Golf Club",
+  "region": "East of England",
+  "kind": "links",
+  "home": "https://www.royalcromergolfclub.com/",
+  "pages": [
+   "https://www.royalcromergolfclub.com/golf/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Enville Golf Club",
+  "region": "West Midlands",
+  "kind": "heathland",
+  "home": "https://www.envillegolfclub.co.uk/",
+  "pages": [
+   "https://www.envillegolfclub.co.uk/green-fees/",
+   "https://www.envillegolfclub.co.uk/opens/"
+  ],
+  "terms": "https://www.envillegolfclub.co.uk/policies/terms-conditions/"
+ },
+ {
+  "name": "Woburn Golf Club",
+  "region": "East of England",
+  "kind": "resort",
+  "home": "https://www.woburn.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Thorpeness Golf Club",
+  "region": "East of England",
+  "kind": "heathland",
+  "home": "https://www.thorpenessgolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Royal West Norfolk",
+  "region": "East of England",
+  "kind": "links",
+  "home": "https://www.rwngc.org/",
+  "pages": [
+   "https://www.rwngc.org/visitors/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Hunstanton Golf Club",
+  "region": "East of England",
+  "kind": "links",
+  "home": "https://www.hunstantongolfclub.com/",
+  "pages": [
+   "https://www.hunstantongolfclub.com/visitors/visitors-and-green-fees/"
+  ],
+  "terms": "https://www.hunstantongolfclub.com/terms-of-use/"
+ },
+ {
+  "name": "Gog Magog Golf Club",
+  "region": "East of England",
+  "kind": "parkland",
+  "home": "https://www.gogmagog.co.uk/",
+  "pages": [
+   "https://www.gogmagog.co.uk/green_fees"
+  ],
+  "terms": "https://www.gogmagog.co.uk/lagonda_terms_of_the_competition"
+ },
+ {
+  "name": "Brocket Hall",
+  "region": "East of England",
+  "kind": "resort",
+  "home": "https://brocket-hall.co.uk/",
+  "pages": [
+   "https://brocket-hall.co.uk/golf/visitor-golf/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Barnham Broom",
+  "region": "East of England",
+  "kind": "resort",
+  "home": "https://www.barnham-broom.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Richmond Park Golf",
+  "region": "London",
+  "kind": "municipal",
+  "home": "https://www.richmondparkgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Hintlesham Golf Club",
+  "region": "East of England",
+  "kind": "parkland",
+  "home": "https://www.hintleshamgolfclub.com/",
+  "pages": [
+   "https://www.hintleshamgolfclub.com/membership"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Highgate Golf Club",
+  "region": "London",
+  "kind": "parkland",
+  "home": "https://www.highgategolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Stoke by Nayland",
+  "region": "East of England",
+  "kind": "resort",
+  "home": "https://www.stokebynayland.com/",
+  "pages": [
+   "https://www.stokebynayland.com/golf/green-fees/"
+  ],
+  "terms": "https://www.stokebynayland.com/terms-and-conditions/"
+ },
+ {
+  "name": "Aldeburgh Golf Club Championship Course",
+  "region": "East of England",
+  "kind": "heathland",
+  "home": "https://www.aldeburghgolfclub.co.uk/",
+  "pages": [
+   "https://www.aldeburghgolfclub.co.uk/the-experience/green-fees/",
+   "https://members.aldeburghgolfclub.co.uk/visitorbooking/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Royal Worlington and Newmarket",
+  "region": "East of England",
+  "kind": "heathland",
+  "home": "https://royalworlington.co.uk/",
+  "pages": [
+   "https://royalworlington.co.uk/visitors/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Brent Valley Golf",
+  "region": "London",
+  "kind": "municipal",
+  "home": "https://www.brentvalleygolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Royal Blackheath Golf Club",
+  "region": "London",
+  "kind": "parkland",
+  "home": "https://www.royalblackheath.com/",
+  "pages": [
+   "https://www.royalblackheath.com/green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Hainault Forest Golf",
+  "region": "London",
+  "kind": "municipal",
+  "home": "https://www.hainaultgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Lee Valley Golf",
+  "region": "London",
+  "kind": "municipal",
+  "home": "https://www.leevalleypark.org.uk/",
+  "pages": [
+   "https://www.leevalleypark.org.uk/press-releases/the-ultimate-snowdrop-sale-celebrates-its-10th-year"
+  ],
+  "terms": "https://www.leevalleypark.org.uk/website-terms-of-use"
+ },
+ {
+  "name": "Wimbledon Park Golf Club",
+  "region": "London",
+  "kind": "parkland",
+  "home": "https://wpgc.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Dukes Meadows Golf",
+  "region": "London",
+  "kind": "municipal",
+  "home": "https://dukesmeadows.com/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Sunningdale Golf Club",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://sunningdale-golfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Felixstowe Ferry Golf Club Martello Course",
+  "region": "East of England",
+  "kind": "links",
+  "home": "https://www.felixstowegolf.co.uk/",
+  "pages": [
+   "https://www.felixstowegolf.co.uk/visitors/green-fees/",
+   "https://www.felixstowegolf.co.uk/visitors/society-days/",
+   "https://www.felixstowegolf.co.uk/visitors/pay-play/"
+  ],
+  "terms": "https://www.felixstowegolf.co.uk/terms/"
+ },
+ {
+  "name": "Dulwich and Sydenham Hill",
+  "region": "London",
+  "kind": "parkland",
+  "home": "https://www.dulwichgolf.co.uk/",
+  "pages": [
+   "https://www.dulwichgolf.co.uk/the-course/visitors-green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Muswell Hill Golf Club",
+  "region": "London",
+  "kind": "parkland",
+  "home": "https://www.muswellhillgolfclub.co.uk/",
+  "pages": [
+   "https://www.muswellhillgolfclub.co.uk/visitors/opens/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Royal Cinque Ports",
+  "region": "South East",
+  "kind": "links",
+  "home": "https://www.royalcinqueports.com",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Trent Park Golf",
+  "region": "London",
+  "kind": "municipal",
+  "home": "https://www.trentparkgolf.co.uk/",
+  "pages": [
+   "https://www.trentparkgolf.co.uk/",
+   "https://www.trentparkgolf.co.uk/book-a-tee-time"
+  ],
+  "terms": "https://www.trentparkgolf.co.uk/terms-and-conditions-27"
+ },
+ {
+  "name": "Wentworth Club",
+  "region": "South East",
+  "kind": "resort",
+  "home": "https://www.wentworthclub.com/",
+  "pages": [],
+  "terms": "https://www.wentworthclub.com/news/"
+ },
+ {
+  "name": "Royal St George's",
+  "region": "South East",
+  "kind": "links",
+  "home": "https://www.royalstgeorges.com/",
+  "pages": [
+   "https://www.royalstgeorges.com/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Frinton Golf Club Havers Course",
+  "region": "East of England",
+  "kind": "links",
+  "home": "https://frintonlinks.com/",
+  "pages": [
+   "https://frintonlinks.com/visitors/"
+  ],
+  "terms": "https://frintonlinks.com/terms-conditions/"
+ },
+ {
+  "name": "Prince's Golf Club",
+  "region": "South East",
+  "kind": "links",
+  "home": "https://princesgolfclub.co.uk/",
+  "pages": [
+   "https://princesgolfclub.co.uk/play/green-fees"
+  ],
+  "terms": "https://princesgolfclub.co.uk/terms-and-conditions"
+ },
+ {
+  "name": "Woking Golf Club",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://wokinggolfclub.co.uk/",
+  "pages": [
+   "https://wokinggolfclub.co.uk/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "West Hill Golf Club",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://www.westhillgolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "West Sussex Golf Club",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://westsussexgolf.co.uk/",
+  "pages": [
+   "https://westsussexgolf.co.uk/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Walton Heath Golf Club",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://www.waltonheath.com/",
+  "pages": [
+   "https://www.waltonheath.com/green_fees",
+   "https://www.waltonheath.com/visitor_information_and_dress_code"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Hayling Golf Club",
+  "region": "South East",
+  "kind": "links",
+  "home": "https://www.haylinggolf.co.uk/",
+  "pages": [
+   "https://www.haylinggolf.co.uk/golf/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Rye Golf Club",
+  "region": "South East",
+  "kind": "links",
+  "home": "https://www.ryegolfclub.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Littlestone Golf Club",
+  "region": "South East",
+  "kind": "links",
+  "home": "https://www.littlestonegolfclub.org.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Royal Ashdown Forest Old Course",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://www.royalashdown.co.uk/",
+  "pages": [
+   "https://royalashdown.intelligentgolf.co.uk/green_fees",
+   "https://royalashdown.intelligentgolf.co.uk/west_green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Church Stretton Golf Club",
+  "region": "West Midlands",
+  "kind": "heathland",
+  "home": "https://churchstrettongolfclub.co.uk/",
+  "pages": [
+   "https://churchstrettongolfclub.co.uk/visitors/green-fees/",
+   "https://churchstrettongolfclub.co.uk/visitors/",
+   "https://churchstrettongolfclub.co.uk/visitors/societies/"
+  ],
+  "terms": "https://churchstrettongolfclub.co.uk/terms-and-conditions/"
+ },
+ {
+  "name": "The Grove",
+  "region": "South East",
+  "kind": "resort",
+  "home": "https://www.thegrove.co.uk/",
+  "pages": [
+   "https://www.thegrove.co.uk/golf/green-fees/",
+   "https://www.thegrove.co.uk/golf/plan-your-golf-visit/"
+  ],
+  "terms": "https://www.thegrove.co.uk/legal/"
+ },
+ {
+  "name": "Burhill Golf Club",
+  "region": "South East",
+  "kind": "parkland",
+  "home": "https://burhillgolf-club.co.uk/",
+  "pages": [
+   "https://burhillgolf-club.co.uk/green-fees/"
+  ],
+  "terms": "https://burhillgolf-club.co.uk/terms-and-conditions/"
+ },
+ {
+  "name": "Hollingbury Park",
+  "region": "South East",
+  "kind": "municipal",
+  "home": "https://www.hollingburypark.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Waterhall Golf",
+  "region": "South East",
+  "kind": "municipal",
+  "home": "https://www.waterhallgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Southampton Municipal Golf",
+  "region": "South East",
+  "kind": "municipal",
+  "home": "https://www.southamptongolfcourse.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Brokenhurst Manor",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://www.brokenhurst-manor.org.uk/",
+  "pages": [
+   "https://www.brokenhurst-manor.org.uk/green_fees"
+  ],
+  "terms": "https://www.brokenhurst-manor.org.uk/teetime_payment_conditions"
+ },
+ {
+  "name": "Liphook Golf Club",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://www.liphookgolfclub.com/",
+  "pages": [
+   "https://www.liphookgolfclub.com/green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Goodwood",
+  "region": "South East",
+  "kind": "resort",
+  "home": "https://www.goodwood.com/",
+  "pages": [
+   "https://www.goodwood.com/editorial/the-goodwood-education-trust-celebrates-after-receiving-4680-from-the-cla-charitable-trust/",
+   "https://www.goodwood.com/grr/race/modern/mercedes-amg-gt3-edition-130y-motorsport-celebrates-130-years-in-racing/"
+  ],
+  "terms": "https://www.goodwood.com/legal/"
+ },
+ {
+  "name": "Hankley Common",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://hankley.co.uk/",
+  "pages": [
+   "https://hankley.co.uk/visit/green-fees/",
+   "https://hankley.co.uk/visit/"
+  ],
+  "terms": "https://hankley.co.uk/about-us/terms-and-conditions/"
+ },
+ {
+  "name": "The Berkshire",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://www.theberkshire.co.uk/",
+  "pages": [
+   "https://www.theberkshire.co.uk/green_fees",
+   "https://www.theberkshire.co.uk/visitor_information"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "East Sussex National Golf Club",
+  "region": "South East",
+  "kind": "resort",
+  "home": "https://eastsussexnational.co.uk/",
+  "pages": [
+   "https://eastsussexnational.co.uk/golf/green-fees/"
+  ],
+  "terms": "https://eastsussexnational.co.uk/terms-conditions/"
+ },
+ {
+  "name": "Saunton Golf Club",
+  "region": "South West",
+  "kind": "links",
+  "home": "https://www.sauntongolf.co.uk/green_fees_and_information",
+  "pages": [
+   "https://www.sauntongolf.co.uk/green_fees_and_information"
+  ],
+  "terms": "https://www.sauntongolf.co.uk/terms_and_conditions_of_sale"
+ },
+ {
+  "name": "Cowdray Golf Club",
+  "region": "South East",
+  "kind": "parkland",
+  "home": "https://www.cowdray.co.uk/",
+  "pages": [
+   "https://www.cowdray.co.uk/sport/golf-2/cowdray-green-fees/"
+  ],
+  "terms": "https://www.cowdray.co.uk/terms-of-use/"
+ },
+ {
+  "name": "Mannings Heath",
+  "region": "South East",
+  "kind": "resort",
+  "home": "https://www.manningsheath.com/",
+  "pages": [],
+  "terms": "https://www.manningsheath.com/terms-and-conditions-for-use"
+ },
+ {
+  "name": "Worplesdon Golf Club",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://worplesdongc.co.uk/",
+  "pages": [
+   "https://worplesdongc.co.uk/visitors/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Burnham and Berrow",
+  "region": "South West",
+  "kind": "links",
+  "home": "https://www.burnhamandberrowgolfclub.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Remedy Oak",
+  "region": "South West",
+  "kind": "parkland",
+  "home": "https://www.remedyoak.com/",
+  "pages": [
+   "https://www.remedyoak.com/visitors_information"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Ferndown Golf Club Championship Course",
+  "region": "South West",
+  "kind": "heathland",
+  "home": "https://www.ferndowngolfclub.co.uk/",
+  "pages": [
+   "https://www.ferndowngolfclub.co.uk/green_fees",
+   "https://www.ferndowngolfclub.co.uk/scott_godfrey_visitors",
+   "https://www.ferndowngolfclub.co.uk/kevin_garwood_visitors"
+  ],
+  "terms": "https://www.ferndowngolfclub.co.uk/whs_glossary_of_terms"
+ },
+ {
+  "name": "Royal North Devon",
+  "region": "South West",
+  "kind": "links",
+  "home": "https://www.royalnorthdevongolfclub.co.uk/",
+  "pages": [
+   "https://www.royalnorthdevongolfclub.co.uk/green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Perranporth Golf Club",
+  "region": "South West",
+  "kind": "links",
+  "home": "https://www.perranporthgolfclub.co.uk/",
+  "pages": [
+   "https://www.perranporthgolfclub.co.uk/the-course/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Parkstone Golf Club",
+  "region": "South West",
+  "kind": "heathland",
+  "home": "https://www.parkstonegolfclub.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Huntercombe Golf Club",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://www.huntercombegolfclub.co.uk/",
+  "pages": [
+   "https://www.huntercombegolfclub.co.uk/green_fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Manor House Castle Combe",
+  "region": "South West",
+  "kind": "resort",
+  "home": "https://www.exclusive.co.uk/the-manor-house",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "St Enodoc Church Course",
+  "region": "South West",
+  "kind": "links",
+  "home": "https://www.st-enodoc.co.uk/",
+  "pages": [
+   "https://www.st-enodoc.co.uk/visitors/green-fees-visitor-information/",
+   "https://www.st-enodoc.co.uk/visitors/societies-groups/",
+   "https://www.st-enodoc.co.uk/visitors/open-competitions/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Dartmouth Golf and Country Club",
+  "region": "South West",
+  "kind": "resort",
+  "home": "https://www.dartmouthgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Trevose Golf Club",
+  "region": "South West",
+  "kind": "links",
+  "home": "https://trevose-gc.co.uk/",
+  "pages": [],
+  "terms": "https://trevose-gc.co.uk/terms-conditions/"
+ },
+ {
+  "name": "Frilford Heath",
+  "region": "South East",
+  "kind": "heathland",
+  "home": "https://www.frilfordheath.co.uk/",
+  "pages": [
+   "https://www.frilfordheath.co.uk/visitors/information-green-fees/",
+   "https://www.frilfordheath.co.uk/visitors/societies-corporate-days/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Bude and North Cornwall Golf Club",
+  "region": "South West",
+  "kind": "links",
+  "home": "https://www.budegolf.co.uk/",
+  "pages": [
+   "https://www.budegolf.co.uk/greenfees",
+   "https://www.budegolf.co.uk/Page/CustomPage?pageId=26973",
+   "https://www.budegolf.co.uk/visitor-book-a-tee-time"
+  ],
+  "terms": "https://www.budegolf.co.uk/abnormal-course-conditions"
+ },
+ {
+  "name": "East Devon Golf Club",
+  "region": "South West",
+  "kind": "heathland",
+  "home": "https://edgc.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Broadstone Golf Club",
+  "region": "South West",
+  "kind": "heathland",
+  "home": "https://www.broadstonegolfclub.com/",
+  "pages": [
+   "https://www.broadstonegolfclub.com/visitor_information"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Isle of Purbeck Golf Club, Purbeck Course",
+  "region": "South West",
+  "kind": "heathland",
+  "home": "https://www.purbeckgolf.co.uk/",
+  "pages": [
+   "https://www.purbeckgolf.co.uk/green_fees",
+   "https://www.purbeckgolf.co.uk/visitors"
+  ],
+  "terms": "https://www.purbeckgolf.co.uk/golf_studio_booking_terms"
+ },
+ {
+  "name": "Cumberwell Park",
+  "region": "South West",
+  "kind": "parkland",
+  "home": "https://www.cumberwellpark.com/",
+  "pages": [
+   "https://www.cumberwellpark.com/golf/green-fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Bowood",
+  "region": "South West",
+  "kind": "resort",
+  "home": "https://bowood.org/",
+  "pages": [
+   "https://bowood.org/golf/visitor-golf/"
+  ],
+  "terms": "https://bowood.org/terms-conditions/"
+ },
+ {
+  "name": "Long Ashton Golf Club",
+  "region": "South West",
+  "kind": "parkland",
+  "home": "https://www.longashtongolfclub.co.uk/",
+  "pages": [
+   "https://www.longashtongolfclub.co.uk/green-fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Entry Hill Golf",
+  "region": "South West",
+  "kind": "municipal",
+  "home": "https://www.entryhillgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Ashton Court Golf",
+  "region": "South West",
+  "kind": "municipal",
+  "home": "https://www.ashtoncourtgolf.co.uk",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "St Mellion",
+  "region": "South West",
+  "kind": "resort",
+  "home": "https://www.st-mellion.co.uk/",
+  "pages": [
+   "https://www.st-mellion.co.uk/en/green-fees.html",
+   "https://www.st-mellion.co.uk/en/delegate-rates.html"
+  ],
+  "terms": "https://www.st-mellion.co.uk/en/disclaimer.html"
+ },
+ {
+  "name": "Shirehampton Park",
+  "region": "South West",
+  "kind": "parkland",
+  "home": "https://spgc.shirehamptonparkgolfclub.co.uk/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Woodbury Park",
+  "region": "South West",
+  "kind": "resort",
+  "home": "https://www.theclubcompany.com/woodbury-park",
+  "pages": [],
+  "terms": "https://www.theclubcompany.com/document/offer-terms"
+ },
+ {
+  "name": "Lansdown Golf Club",
+  "region": "South West",
+  "kind": "parkland",
+  "home": "https://www.lansdowngolfclub.co.uk/",
+  "pages": [
+   "https://www.lansdowngolfclub.co.uk/visitors/green-fees/"
+  ],
+  "terms": "https://www.lansdowngolfclub.co.uk/terms-and-conditions/"
+ },
+ {
+  "name": "Minchinhampton Golf Club",
+  "region": "South West",
+  "kind": "parkland",
+  "home": "https://www.minchinhamptongolfclub.co.uk/",
+  "pages": [
+   "https://www.minchinhamptongolfclub.co.uk/visitors/visitors-information/",
+   "https://members.minchinhamptongolfclub.co.uk/visitorbooking/"
+  ],
+  "terms": "https://www.minchinhamptongolfclub.co.uk/links/privacy-policy/"
+ },
+ {
+  "name": "Southampton Municipal Golf Course",
+  "region": "South East",
+  "kind": "municipal",
+  "home": "https://www.southampton.gov.uk/golf",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Knightswood Golf Course",
+  "region": "Scotland",
+  "kind": "municipal",
+  "home": "https://www.glasgowlife.org.uk/sport/venues/knightswood-golf-course",
+  "pages": [
+   "https://www.glasgowlife.org.uk/about-us/colleague-information/colleague-updates/uci-cycling-world-championships-and-banksy-exhibition-spark-massive-growth-in-visitor-numbers-and-spending-in-glasgow"
+  ],
+  "terms": "https://www.glasgowlife.org.uk/sport/kids-sports-activities-in-glasgow/kids-swimming/learn-to-swim-terms-and-conditions"
+ },
+ {
+  "name": "Haste Hill Golf Course",
+  "region": "London",
+  "kind": "municipal",
+  "home": "https://pre.hillingdon.gov.uk/golf",
+  "pages": [
+   "https://pre.hillingdon.gov.uk/business-rates/business-rates-revaluation-new-multipliers"
+  ],
+  "terms": "https://pre.hillingdon.gov.uk/schooladmissions/school-admissions-terms-conditions"
+ },
+ {
+  "name": "The Limes, Barnsley",
+  "region": "Yorkshire",
+  "kind": "municipal",
+  "home": "https://www.barnsley.gov.uk/services/sport-and-leisure/golf-courses",
+  "pages": [
+   "https://www.barnsley.gov.uk/services/sport-and-leisure/golf-courses",
+   "https://www.barnsley.gov.uk/services/community-and-volunteering/volunteer-as-a-visitor-for-children-and-young-people-in-care/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Dalmuir Golf Course",
+  "region": "Scotland",
+  "kind": "municipal",
+  "home": "https://west-dunbarton.gov.uk/leisure-parks-events/dalmuir-golf-course/green-fees/",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Wakefield council golf",
+  "region": "Yorkshire",
+  "kind": "municipal",
+  "home": "https://www.wakefield.gov.uk/sport-and-leisure/sport-activities-and-classes/golf/golf-prices",
+  "pages": [
+   "https://www.wakefield.gov.uk/your-district/wakefield-visitor-spend-up-as-overnight-stays-rise"
+  ],
+  "terms": "https://www.wakefield.gov.uk/about-our-website/terms-and-conditions"
+ },
+ {
+  "name": "Temple Newsam and Roundhay (Leeds council)",
+  "region": "Yorkshire",
+  "kind": "municipal",
+  "home": "https://active.leeds.gov.uk/classesandactivities/sports/golf",
+  "pages": [
+   "https://active.leeds.gov.uk/classesandactivities/sports/golf",
+   "https://active.leeds.gov.uk/classesandactivities/pricing"
+  ],
+  "terms": "https://active.leeds.gov.uk/terms-and-conditions"
+ },
+ {
+  "name": "Hartswood Golf Course",
+  "region": "East of England",
+  "kind": "municipal",
+  "home": "https://www.brentwood.gov.uk/hartswood-golf-course",
+  "pages": [
+   "https://www.brentwood.gov.uk/hartswood-golf-course"
+  ],
+  "terms": "https://www.brentwood.gov.uk/sites/default/files/2024-03/Hartswood%20Golf%20Course%20Terms%20and%20Conditions.pdf"
+ },
+ {
+  "name": "Woodham Golf and Country Club",
+  "region": "North East",
+  "kind": "parkland",
+  "home": "https://woodhamgolfandcountryclub.co.uk/woodham-golf/pages-dropdown/pricing",
+  "pages": [],
+  "terms": ""
+ },
+ {
+  "name": "Leeds Golf Centre, Wike Ridge",
+  "region": "Yorkshire",
+  "kind": "parkland",
+  "home": "https://www.leedsgolfcentre.com/play",
+  "pages": [
+   "https://www.leedsgolfcentre.com/play/fees"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Alnwick Castle Golf Club",
+  "region": "North East",
+  "kind": "parkland",
+  "home": "https://alnwickcastle.intelligentgolf.co.uk/green_fees",
+  "pages": [
+   "https://www.alnwickcastlegolfclub.co.uk/green_fees",
+   "https://alnwickcastle.intelligentgolf.co.uk/Green_fees",
+   "https://www.alnwickcastlegolfclub.co.uk/Green_fees"
+  ],
+  "terms": "https://alnwickcastle.intelligentgolf.co.uk/terms_and_conditions"
+ },
+ {
+  "name": "Rockliffe Hall",
+  "region": "North East",
+  "kind": "resort",
+  "home": "https://www.rockliffe.co.uk/golf/green-fees/",
+  "pages": [
+   "https://www.rockliffe.co.uk/golf/green-fees/"
+  ],
+  "terms": "https://www.rockliffe.co.uk/privacy-and-cookie-notice/"
+ },
+ {
+  "name": "Blackwell Grange Golf Club",
+  "region": "North East",
+  "kind": "parkland",
+  "home": "https://www.blackwellgrangegolf.com/green-fees/",
+  "pages": [
+   "https://www.blackwellgrangegolf.com/green-fees/"
+  ],
+  "terms": ""
+ },
+ {
+  "name": "Oak Leaf Golf Complex",
+  "region": "North East",
+  "kind": "municipal",
+  "home": "https://www.great-aycliffe.gov.uk/oakleafgolfcomplex/memberships-2/",
+  "pages": [
+   "https://www.great-aycliffe.gov.uk/oakleafgolfcomplex/memberships-2/",
+   "https://www.great-aycliffe.gov.uk/oakleafgolfcomplex/special-offers/",
+   "https://www.great-aycliffe.gov.uk/st-oswalds-pre-school-nursery/fees-funding/"
+  ],
+  "terms": "https://www.great-aycliffe.gov.uk/oakleafgolfcomplex/the-course/season-ticket-terms/"
+ },
+ {
+  "name": "Middlesbrough Golf Club",
+  "region": "North East",
+  "kind": "parkland",
+  "home": "https://www.middlesbroughgolfclub.co.uk/",
+  "pages": [
+   "https://www.middlesbroughgolfclub.co.uk/visitors/green-fees/",
+   "https://www.middlesbroughgolfclub.co.uk/visitors/"
+  ],
+  "terms": ""
+ }
+]
