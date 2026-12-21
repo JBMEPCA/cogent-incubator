@@ -1,0 +1,276 @@
+[
+  {
+    "n": 1, "scheme": "Audley Lingfield Grange", "operator": "Audley Villages", "place": "Lingfield",
+    "stage": "planning",
+    "opened_on_or_after_2025": false,
+    "homes": 152,
+    "opening": null,
+    "price": null,
+    "service_charge": null,
+    "tenure": null,
+    "care_home": "no",
+    "notes": "Village list page shows visible status label 'Awaiting planning', but the image alt/title text reads 'Lingfield Grange planning permission granted' - the page contradicts itself. Visible label taken. Detail page says 152 properties, list page 'around 152'. Tenure not stated (only 'property owners').",
+    "quotes": [
+      "The planned new luxury retirement village in Lingfield will offer 152 properties.",
+      "In January 2025 Audley Group completed on the new site in Lingfield.",
+      "Our newest luxury retirement village is planned for Lingfield, Surrey and will comprise around 152 properties",
+      "Awaiting planning",
+      "[image alt text] Lingfield Grange planning permission granted",
+      "with health and wellness facilities and services right on your doorstep."
+    ]
+  },
+  {
+    "n": 2, "scheme": "Mayfield Brent Cross", "operator": "Mayfield Villages", "place": "Brent Cross Town, Barnet",
+    "stage": "unclear",
+    "opened_on_or_after_2025": false,
+    "homes": null,
+    "opening": null,
+    "price": null,
+    "service_charge": null,
+    "tenure": null,
+    "care_home": "no",
+    "notes": "Labelled 'IN DEVELOPMENT'; construction hoped to start in 2026; planning status not stated, so planning vs approved can't be told from the page. Homes given only as a range 150-160 (null). The 'From £424,950' on the page belongs to Mayfield Watford, not Brent Cross. Care not stated.",
+    "quotes": [
+      "We hope to start construction on this new integrated retirement community in 2026.",
+      "IN DEVELOPMENT",
+      "The new retirement village will offer 150-160 newly built one and two bedroom apartments.",
+      "private landscaped gardens for property owners living there."
+    ]
+  },
+  {
+    "n": 3, "scheme": "Clevedon Apartments", "operator": "Churchill Living", "place": "Clevedon",
+    "stage": "planning",
+    "opened_on_or_after_2025": false,
+    "homes": null,
+    "opening": null,
+    "price": null,
+    "service_charge": null,
+    "tenure": "sale or rent (Buy or rent; leasehold 999-year lease)",
+    "care_home": "no",
+    "quotes": [
+      "We are currently awaiting planning permission, register your interest today for updates on this exciting new development.",
+      "Leasehold · 999-year lease",
+      "Buy or rent",
+      "We offer some of the lowest service charges in the retirement sector."
+    ]
+  },
+  {
+    "n": 4, "scheme": "Rustington Apartments", "operator": "Churchill Living", "place": "Rustington",
+    "stage": "planning",
+    "opened_on_or_after_2025": false,
+    "homes": null,
+    "opening": null,
+    "price": null,
+    "service_charge": null,
+    "tenure": "sale or rent (Buy or rent; leasehold 999-year lease)",
+    "care_home": "no",
+    "quotes": [
+      "We are currently awaiting planning, register your interest today for updates on this exciting new development.",
+      "a proposed collection of one and two-bedroom retirement apartments",
+      "Leasehold · 999-year lease",
+      "Buy or rent"
+    ]
+  },
+  {
+    "n": 5, "scheme": "Didsbury Apartments", "operator": "Churchill Living", "place": "Didsbury",
+    "stage": "building",
+    "opened_on_or_after_2025": false,
+    "homes": 37,
+    "opening": "coming soon (no date)",
+    "price": null,
+    "service_charge": null,
+    "tenure": "sale or rent (Buy or rent; leasehold 999-year lease)",
+    "care_home": "no",
+    "notes": "The 'From £353,950' on the page is Yates Lodge, Hampshire, not Didsbury.",
+    "quotes": [
+      "construction is underway for a collection of 37 one and two bedroom retirement apartments",
+      "Under Construction",
+      "Buy or rent",
+      "Leasehold · 999-year lease"
+    ]
+  },
+  {
+    "n": 6, "scheme": "Larkrise Lodge", "operator": "Churchill Living", "place": "Larkfield",
+    "stage": "building",
+    "opened_on_or_after_2025": false,
+    "homes": 32,
+    "opening": "Summer 2027 (timeline under review)",
+    "price": null,
+    "service_charge": null,
+    "tenure": "sale or rent (Buy or rent; leasehold 999-year lease)",
+    "care_home": "no",
+    "quotes": [
+      "construction is underway for a collection of 32 one and two bedroom apartments",
+      "Ready to move - Summer 2027",
+      "The timeline of this development is under review and may affect the launch date.",
+      "Buy or rent"
+    ]
+  },
+  {
+    "n": 7, "scheme": "Clementine Lodge", "operator": "Churchill Living", "place": "Bicester",
+    "stage": "opened",
+    "opened_on_or_after_2025": true,
+    "homes": 41,
+    "opening": "first owners welcomed, news dated 18 June 2026",
+    "price": 299950,
+    "service_charge": "£2,880.16 a year (£55.39/week) 1-bed; £4,334.09 a year (£83.35/week) 2-bed",
+    "tenure": "sale or rent (rent from £1,750/pm; leasehold 999-year lease)",
+    "care_home": "no",
+    "quotes": [
+      "Clementine Lodge is a brand-new development of 41 one and two-bedroom retirement apartments",
+      "Ready to move into",
+      "Purchase from £299,950",
+      "Rent from £1,750/pm",
+      "We've given a warm welcome to our first new Owners at Clementine Lodge in Bicester",
+      "The development itself comprises 41 one and two bedroom apartments, all of which are self-contained"
+    ]
+  },
+  {
+    "n": 8, "scheme": "Damfield Lane extra care", "operator": "Torus", "place": "Maghull",
+    "stage": "building",
+    "opened_on_or_after_2025": false,
+    "homes": 129,
+    "opening": "2028 (completion)",
+    "price": null,
+    "service_charge": null,
+    "tenure": "rent (affordable rent)",
+    "care_home": "no",
+    "notes": "Article dated 19 May 2026. Extra care stated for the 270-home programme as a whole. Site sits between an existing retirement village and a dementia care home (neighbours, not this scheme).",
+    "quotes": [
+      "Work is underway building 270 energy-efficient extra care apartments in Sefton for older people",
+      "The £44 million Maghull development sees 129 properties being built on land off Damfield Lane",
+      "Torus's development will be a mix of one and two-bed affordable rent apartments",
+      "Both will be completed in 2028."
+    ]
+  },
+  {
+    "n": 9, "scheme": "Llys Y Goetre", "operator": "Cardiff Council", "place": "St Mellons",
+    "stage": "opened",
+    "opened_on_or_after_2025": true,
+    "homes": 60,
+    "opening": "officially opened 28 January 2026 (article dated 29 Jan 2026, says 'yesterday'); tenants to move in over following weeks",
+    "price": null,
+    "service_charge": null,
+    "tenure": "rent (council apartments)",
+    "care_home": "no",
+    "notes": "Third-party news site (cardiffdaily.co.uk), not council. Housing with care scheme.",
+    "quotes": [
+      "has officially opened",
+      "60 modern, self-contained one- and two-bedroom council apartments",
+      "Opened by Council Leader Cllr Huw Thomas and Cabinet Member for Housing and Communities Cllr Lynda Thorne yesterday",
+      "expands choices beyond traditional care homes"
+    ]
+  },
+  {
+    "n": 10, "scheme": "Mowat Gardens", "operator": "Housing 21", "place": "Cleckheaton",
+    "stage": "opened",
+    "opened_on_or_after_2025": "likely - no dated text; photos on the opening article are filenamed dec2026",
+    "homes": 80,
+    "opening": "now open (no date stated); official open day held, first residents still to come per news article",
+    "price": null,
+    "service_charge": null,
+    "tenure": "rent (social rent on scheme page; affordable rent in news article)",
+    "care_home": "no",
+    "notes": "Scheme page says social rent, news says affordable rent - minor conflict on rent type. News article says 'we look forward to welcoming our first residents', so residents may not have moved in yet. Weekly costs shown but not labelled service charge.",
+    "quotes": [
+      "The scheme consists of 61 one-bedroom and 19 two-bedroom apartments which are all available for social rent.",
+      "We're excited to announce that our new Extra Care scheme in Cleckheaton is now open.",
+      "Residents will have access to welcoming communal areas and optional on-site care.",
+      "Mowat Gardens offers one- and two-bedroom apartments, which are available through affordable rent",
+      "we look forward to welcoming our first residents"
+    ]
+  },
+  {
+    "n": 11, "scheme": "Rupali Court", "operator": "Housing 21", "place": "Lozells, Birmingham",
+    "stage": "unclear",
+    "opened_on_or_after_2025": "unclear - neither page is dated",
+    "homes": 25,
+    "opening": null,
+    "price": null,
+    "service_charge": null,
+    "tenure": "rent (social rent, per older land-purchase article)",
+    "care_home": "no",
+    "notes": "Unveiling article says completed and ready for residents to move in, but neither article shows a date and neither says residents have moved in. Older article planned completion Spring 2025. 19 one-bed + 6 two-bed = 25, matches '25' in older article. Cohousing, not care.",
+    "quotes": [
+      "It's great to see our first cohousing scheme Rupali Court completed and ready for the residents to move in.",
+      "The scheme comprises 19 one-bedroom and six two-bedroom apartments",
+      "25 one- and two-bedroom apartments which will be available for social rent.",
+      "Work on the site is scheduled to commence in Autumn 2023, with a completion date of Spring 2025."
+    ]
+  },
+  {
+    "n": 12, "scheme": "The Wharf", "operator": "Anchor", "place": "Rochester",
+    "stage": "opened",
+    "opened_on_or_after_2025": true,
+    "homes": 61,
+    "opening": "practical completion week of 16 Jan 2025; first anniversary celebrated 16 April 2026 (so residents from around April 2025)",
+    "price": 73750,
+    "service_charge": null,
+    "tenure": "shared ownership (2- and 3-bed) plus rent (1-bed), per completion article",
+    "care_home": "no",
+    "notes": "£73,750 is for a 25% share of a 2-bed - not a full sale price. Anniversary article says 'two- and three-bedroom' and only shared ownership; completion article also mentions one-bed rentals.",
+    "quotes": [
+      "This week we celebrated the practical completion of our new development The Wharf in Rochester, Kent.",
+      "The Wharf offers one-bedroom apartments for rent and two and three-bedroom apartments for sale through shared ownership.",
+      "a year on from The Wharf bringing 61 affordable homes to the community",
+      "with prices starting from £73,750 for an 25% share of an 2-bedroom home"
+    ]
+  },
+  {
+    "n": 13, "scheme": "Blackberry Court", "operator": "Sanctuary", "place": "Streethay, Lichfield",
+    "stage": "opened",
+    "opened_on_or_after_2025": true,
+    "homes": 78,
+    "opening": "opened, first resident moved in (article dated 3 September 2025)",
+    "price": null,
+    "service_charge": "£123.61 a week",
+    "tenure": "rent (from £132.53/week 1-bed, £150.92/week 2-bed)",
+    "care_home": "no",
+    "notes": "138 is the wider development (78 Blackberry Court apartments + 60 bungalows in the Maples village with rent and shared ownership). Use 78 for Blackberry Court itself. Care by Radis Community Care, CQC-regulated, onsite - extra care style, not described as a care home.",
+    "quotes": [
+      "Blackberry Court, a brand-new retirement community in Streethay near Lichfield, has opened its doors for the first time",
+      "The development brings 138 new homes to the area.",
+      "78 stylish one- and two-bedroom rental apartments",
+      "Apartments and bungalows are available to rent for one or two people.",
+      "there is a weekly service charge of £123.61 which covers your 24-hour pull cord alert system",
+      "Personal care is provided by an onsite care provider, which is regulated by the Care Quality Commission"
+    ]
+  },
+  {
+    "n": 14, "scheme": "Belong Birkdale", "operator": "Belong", "place": "Southport",
+    "stage": "building",
+    "opened_on_or_after_2025": false,
+    "homes": 30,
+    "opening": "January 2027",
+    "price": null,
+    "service_charge": null,
+    "tenure": "sale or rent",
+    "care_home": "mixed - 30 independent apartments sit alongside nursing, dementia and residential care households in the same village",
+    "notes": "Article dated 27 Oct 2026. The village includes 24-hour nursing/dementia/residential care households; the 30 apartments are independent. Decide whether to count it.",
+    "quotes": [
+      "ten of the Oxford Road village's 30 one and two-bed apartments have already been reserved",
+      "counting down to its January 2027 opening",
+      "in the final stages preparing to open our new village early next year",
+      "provision for 24-hour nursing, dementia and residential care in small 'households'"
+    ]
+  },
+  {
+    "n": 15, "scheme": "Dan-y-Mynydd", "operator": "Rhondda Cynon Taf Council", "place": "Porth",
+    "stage": "opened",
+    "opened_on_or_after_2025": true,
+    "homes": 60,
+    "opening": "completed July 2026, first residents shortly after (Feb 2026 release had expected late Spring 2026)",
+    "price": null,
+    "service_charge": null,
+    "tenure": "rent (tenancy; rent and service charges, amounts not stated)",
+    "care_home": "no",
+    "notes": "Programme page calls them '60 new extra care beds' while the press release says '60 self-contained apartments' - same number, different wording. Built on site of the former Dan-y-Mynydd Residential Care Home. Programme page lists it under Completed though link sits under Ongoing.",
+    "quotes": [
+      "This new extra care accommodation has been built on the former Dan-y-Mynydd Residential Care Home",
+      "Completed in July 2026 and welcoming its first guests shortly after, it has created 60 new extra care beds",
+      "The scheme will provide 60 self-contained apartments",
+      "will welcome its first tenants by late Spring",
+      "Be able to afford rent and service charges"
+    ]
+  }
+]
