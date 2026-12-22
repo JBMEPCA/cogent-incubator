@@ -13,7 +13,7 @@ Written 22 Dec 2026.
 |---|---|---|
 | Inbound PR email intake ("the press desk") | `cogent-incubator`: `lib/press-intake.js` (2,600 lines), cron `app/api/cron/press/route.js` | The 15 fleet titles: Smart SME, Fleet, Golf, Barbering, Airports, Gym, Nursery, Farming, Retirement, Dental, FM, Data Centre, Stadium, Retail, Travel |
 | **Editorial › PR tab** | `cogent-incubator`: `app/press/page.jsx`, reads via `lib/press-desk.js`, one action in `lib/press-actions.js`, button `app/components/PressPush.jsx`. Sits in `FLEET_EDITORIAL_TABS` beside Interviews, eNewsletters and Needs an image | All 15 fleet titles |
-| Manual "PR Uploader" (drop in a doc, get a WordPress draft) | `staff-layouts-app` (this repo): `app/pr-uploader/`, `lib/pr-uploader/`, a sub-tab of each magazine in the legacy dashboard | The 5 legacy titles: MEPCA, Hotel, Bar, TGM, Care Home. No email intake at all |
+| Manual "PR Uploader" (drop in a doc, get a WordPress draft) | `staff-layouts-app` (Tom's app): `app/pr-uploader/`, `lib/pr-uploader/`, a sub-tab of each magazine in the legacy dashboard | The 5 legacy titles: MEPCA, Hotel, Bar, TGM, Care Home. No email intake at all |
 
 So the PR tab and the email intake are both in **`cogent-incubator`**. This repo only has
 the manual uploader for the legacy titles. That is the first thing for JB to confirm (Q1).
@@ -153,22 +153,11 @@ rewrite that drifted from the release, and the release is no longer rewritten. I
 
 Measured cost on real releases: see Testing below.
 
-### Legacy titles (MEPCA, Hotel, Bar, TGM, Care Home)
+### Scope: fleet titles only
 
-They have no email intake. Their PRs go through the manual uploader in this repo, which
-currently restructures the article with Claude. To cover "all titles", the uploader gets the
-same treatment: body kept, our headline, meta, standfirst, why-it-matters, related links and
-label added. Existing title rules stay (MEPCA category links and guaranteed company backlink;
-Care Home's empty category box and one pull quote).
-
-*As built (22 Dec), in `staff-layouts-app`:* a `middleGround` flag in
-`lib/pr-uploader/editorial-style.js` (on for every title), our parts asked for in the same
-Opus call that formats the release (`lib/pr-uploader/article.js`), and wrapped around the
-formatted body by `lib/pr-uploader/middle-ground.js` both in the review preview and in the
-draft the create route posts. The review screen gains Label, Our standfirst (also the
-excerpt) and Why it matters boxes, plus warnings when our text has quotation marks, a dash
-or a figure not in the release. Hotel and Bar headlines stay in capitals. Drafts only, as
-today: an editor still publishes in WordPress.
+This applies to the fleet titles in `cogent-incubator`. The five legacy titles (MEPCA,
+Hotel, Bar, TGM, Care Home) and their manual PR Uploader in `staff-layouts-app` are out
+of scope (JB, 22 Dec).
 
 ---
 
@@ -379,16 +368,11 @@ rescue. Reassign and Edit were exercised in code, not clicked through: the dev s
 would not stay up on this laptop (a Windows file-watcher fault with the nested worktree
 path). A production build of the branch compiles every page.
 
-**Legacy uploader** (staff-layouts-app): helper checks pass (body kept, dashes out, heading
-level follows the title, warnings for figures and quotation marks). Not run end to end
-against Opus or WordPress.
-
 ## Rollout (needs JB's go-ahead before anything goes live)
 
-Nothing below has been done. Each step waits for JB.
-
-**Where the code is.** `cogent-incubator`, branch `pr-pipeline` (local commit, not pushed).
-Legacy uploader: `staff-layouts-app`, its own branch, for a PR Tom merges.
+**Status, 22 Dec (each step approved by JB):** steps 1 to 5 are done. #21 and #22 merged,
+migration applied, backfill written (1,478 rows over 90 days), and `press_middle_ground`
+set to `all` from 11:34 UK.
 
 **Order, with what changes on the sites at each step**
 
@@ -409,18 +393,13 @@ Legacy uploader: `staff-layouts-app`, its own branch, for a PR Tom merges.
    (suggest `data-centre-today` or `retail-business-magazine`, the lowest volume). From the
    next release on that title only, a published PR looks like section A instead of a
    rewrite. Existing posts are not touched. Unset or `off` turns it straight back off.
-5. **Part A, all fleet titles** (`all`) after JB has looked at a day of output.
-6. **Legacy uploader PR** (MEPCA, Hotel, Bar, TGM, Care Home). Changes drafts made from the
-   uploader after merge; nothing already on those sites changes. Hotel and Bar keep capital
-   headlines, MEPCA keeps its category links and company backlink, Care Home keeps its
-   rules.
+5. **Part A, all fleet titles** (`all`). JB chose to switch on every fleet title at once.
 
 **Per title, when Part A is switched on**
 
 | Title | What changes on the site |
 |---|---|
 | All 15 fleet titles (Airport Business, Barbering Business, Data Centre Today, Dental Business News, FM Weekly, Golf Resort, Gym Business News, Nursery Daily, Retail Business, Senior Lifestyle Business, Smart Farming News, Smart SME, Stadium and Arena Business, The Fleet Magazine, Travel Business News) | New press-release posts only: our headline, a label line, our standfirst, a "Why it matters for <Title> readers" section, the release as sent, "More on <Title>" links, a source line, and a `Press release` or `Industry news` WordPress tag (created on first use). Guides, comment roundups and pitched pieces unchanged. |
-| MEPCA, Hotel, Bar, TGM, Care Home | Same parts, in uploader drafts only, after the legacy PR is merged. |
 
 Nothing touches any site's logo, brand colour or theme.
 
@@ -430,7 +409,7 @@ Nothing touches any site's logo, brand colour or theme.
 2. Auto-publish stays. Editors change our parts after a piece is live from the PR tab
    (Edit), which updates the live post in place without touching the sender's text or the
    photo strips. A post edited by hand in WordPress is refused rather than overwritten.
-3. Part A applies to the legacy uploader too.
+3. Fleet titles only. The legacy titles and their uploader are not part of this work.
 4. Releases lane only.
 5. Em dashes in the sender's text become commas (punctuation only).
 6. "No usable image" and "not UK" are codes for manual use only; nothing rejects on them
