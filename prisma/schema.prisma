@@ -149,7 +149,8 @@ model Site {
   linkedInPosts     LinkedInPost[]
   outreachEmails    OutreachEmail[]
   advertiserProspects AdvertiserProspect[]
-  launchItems       LaunchItem[]
+  enquiries         AdvertisingEnquiry[]
+  launchItems      LaunchItem[]
   researchTopics    ResearchTopic[]
   keywordTargets    KeywordTarget[]
   newsletterProspects NewsletterProspect[]
@@ -951,6 +952,84 @@ model AdvertiserProspect {
   createdAt        DateTime   @default(now())
 
   @@index([siteId])
+}
+
+// Inbound advertising enquiries: someone asking to buy. One list across the
+// fleet (the team works it as one queue), each row tied to the title it came
+// in for. Logged by hand on /enquiries, or captured from each title's inbox by
+// lib/enquiry-capture.js, which files them unassigned at stage "new".
+//
+// Fleet-wide like Advertiser, so NOT in TENANTED (lib/prisma.js): the list
+// reads every title at once. One sent to the Pipeline becomes a Lead on its
+// title and keeps that lead's id.
+enum EnquiryStage {
+  new
+  contacted
+  in_discussion
+  proposal_sent
+  won
+  lost
+}
+
+enum EnquirySource {
+  email
+  phone
+  web_form
+  linkedin
+  other
+}
+
+model AdvertisingEnquiry {
+  id             String         @id @default(cuid())
+  site           Site           @relation(fields: [siteId], references: [id], onDelete: Cascade)
+  siteId         String
+  company        String?
+  contactName    String?
+  email          String?
+  phone          String?
+  subject        String?
+  // The first message's opening lines, or what the caller said.
+  summary        String?
+  source         EnquirySource  @default(email)
+  stage          EnquiryStage   @default(new)
+  // A name from ASSIGNEES in lib/enquiries.js, not a User id: the sales team
+  // are not all dashboard accounts. Null is "unassigned".
+  assignee       String?
+  // Inbox capture only: the mailbox it was found in and Gmail's thread id
+  // there (one row per conversation), plus the RFC Message-ID, which is the
+  // same in every mailbox, so the hub's forwarded copy is recognised.
+  mailbox        String?
+  gmailThreadId  String?
+  gmailMessageId String?        @unique
+  receivedAt     DateTime       @default(now())
+  // "Not an enquiry" hides the row rather than deleting it, so the next inbox
+  // scan does not bring it straight back.
+  dismissedAt    DateTime?
+  leadId         String?
+  createdBy      String?
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+  events         EnquiryEvent[]
+
+  @@unique([mailbox, gmailThreadId])
+  @@index([stage])
+  @@index([assignee])
+  @@index([siteId])
+}
+
+// The running log on an enquiry. Notes are typed by people; stage, assignee,
+// capture and Pipeline entries are written by the app as they happen.
+model EnquiryEvent {
+  id        String             @id @default(cuid())
+  enquiry   AdvertisingEnquiry @relation(fields: [enquiryId], references: [id], onDelete: Cascade)
+  enquiryId String
+  // note | stage | assignee | created | lead | dismissed | restored | edited
+  kind      String             @default("note")
+  author    String?
+  text      String
+  createdAt DateTime           @default(now())
+
+  @@index([enquiryId, createdAt])
 }
 
 model LaunchItem {

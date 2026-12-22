@@ -35,7 +35,9 @@ export default function SubTabs({ items, active }) {
         ) : (
         <Link
           key={t.href}
-          href={`${base}${t.href}`}
+          // fleet: a fleet-wide page reached from inside a title (Enquiries on
+          // the CRM tabs), so the title prefix is left off.
+          href={t.fleet ? t.href : `${base}${t.href}`}
           className="nav-link"
           style={
             t.href === current
@@ -61,6 +63,8 @@ export default function SubTabs({ items, active }) {
 export const CRM_TABS = [
   { href: "/crm", label: "Pipeline" },
   { href: "/advertisers", label: "Advertisers" },
+  // One list for the whole fleet, so this opens the fleet page.
+  { href: "/enquiries", label: "Enquiries", fleet: true },
 ];
 
 // Measurement only. The things you send and the replies to them moved out to
@@ -110,6 +114,7 @@ export const FILES_URL = "https://drive.google.com/drive/folders/1mgveqN4PRsWVqY
 
 export const FLEET_COMMERCIAL_TABS = [
   { href: "/advertisers", label: "Advertisers" },
+  { href: "/enquiries", label: "Enquiries" },
   { href: "/campaigns", label: "Campaigns" },
   { href: "/campaigns/availability", label: "Availability" },
   { href: FILES_URL, label: "Files", external: true },
