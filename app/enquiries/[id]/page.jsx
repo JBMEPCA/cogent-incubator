@@ -164,7 +164,9 @@ export default async function EnquiryPage({ params }) {
 
         <aside className="panel stagger">
           <h2 style={{ margin: "0 0 12px", fontSize: 16 }}>Details</h2>
-          <form action={updateEnquiry.bind(null, e.id)} className="enq-edit">
+          {/* Keyed on the last change so React's post-action form reset lands
+              on the saved values, not the ones first rendered. */}
+          <form key={e.updatedAt.toISOString()} action={updateEnquiry.bind(null, e.id)} className="enq-edit">
             <label className="field">
               <span className="micro">Title</span>
               <select name="siteId" defaultValue={e.siteId}>

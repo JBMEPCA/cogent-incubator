@@ -90,8 +90,13 @@ export function EnquiryNewForm({ sites, sources, assignees }) {
  * one form and the unchanged one is simply written back as it was.
  */
 export function AutoSelect({ name, value, options, label, className = "enq-select" }) {
+  // Keyed on the saved value. React resets a form once its action finishes,
+  // back to the defaultValue it first rendered with, so without the key the
+  // select showed the OLD choice after saving, and the row's next change
+  // would have written that old choice back (unassigning someone).
   return (
     <select
+      key={value}
       name={name}
       defaultValue={value}
       aria-label={label}
