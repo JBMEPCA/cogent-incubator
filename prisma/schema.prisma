@@ -701,6 +701,15 @@ model Article {
   scheduledFor   DateTime?
   keyphrase      String?
   metaDesc       String?
+  // The press desk's middle-ground treatment (docs/pr-pipeline-spec.md). The
+  // sender's release runs as written in senderBody; these are the parts we
+  // add, kept apart so an editor can change one and the post is rebuilt
+  // without the sender's words ever going back through a model.
+  standfirst     String?
+  whyItMatters   String?
+  prLabel        String? // press_release | industry_news
+  senderBody     String?
+  middleGround   Boolean       @default(false)
   // What this article cost to produce, in USD, when it was made outside the
   // agent runtime. Agent-made articles are attributable through AgentRun.
   // articleId; the batch publisher has no AgentRun, so without this its spend
@@ -1541,4 +1550,103 @@ model AdStat {
 
   @@unique([deliverableId, assetKey, position, channel, day])
   @@index([siteId, day])
+}
+
+// ------------------------------------------------------------------ press log
+//
+// One row per email delivered to a title's press@ address, written the moment
+// the desk first sees it and BEFORE any filter, so a release that is turned
+// down, too old, or never labelled by the Gmail filter still leaves a trace.
+// Fleet-wide on purpose (not in lib/prisma.js TENANTED): a release can be
+// reassigned from one title to another, and the PR tab is a group view.
+// FeedItem and Article remain what the rest of the engine reads.
+model PressEmail {
+  id              String       @id @default(cuid())
+  siteId          String // the title it is routed to now
+  originalSiteId  String // the title whose mailbox it arrived in
+  mailbox         String // the Gmail mailbox it lives in (Gmail reads go here)
+  gmailMessageId  String       @unique
+  threadId        String?
+  receivedAt      DateTime
+  loggedAt        DateTime     @default(now())
+  fromName        String?
+  fromEmail       String?
+  senderDomain    String?
+  agencyDomain    String?
+  company         String?
+  subject         String
+  attachmentCount Int          @default(0)
+  imageCount      Int          @default(0)
+  bodyHash        String?
+  dupGroupId      String?
+  stage           PressStage   @default(received)
+  reasonCode      PressReason?
+  reasonDetail    String?
+  holdCode        String? // embargo | qa | image | pitch | error
+  lane            String? // release | guide | comment | pitch
+  label           String? // press_release | industry_news
+  scores          Json?
+  embargoUntil    DateTime?
+  embargoClear    Boolean?
+  rescued         Boolean      @default(false)
+  feedItemId      String?      @unique
+  articleId       String?
+  wpPostId        Int?
+  liveUrl         String?
+  publishedAt     DateTime?
+  pageViews       Int?
+  pageViewsAt     DateTime?
+  costUsd         Float?
+  updatedAt       DateTime     @updatedAt
+  events          PressEvent[]
+
+  @@index([siteId, stage, receivedAt])
+  @@index([receivedAt])
+  @@index([reasonCode])
+  @@index([senderDomain])
+  @@index([dupGroupId])
+}
+
+model PressEvent {
+  id        String     @id @default(cuid())
+  email     PressEmail @relation(fields: [emailId], references: [id], onDelete: Cascade)
+  emailId   String
+  at        DateTime   @default(now())
+  kind      String // stage | rescue | reassign | edit | error
+  fromStage String?
+  toStage   String?
+  actor     String // "desk", or the username of the person who did it
+  note      String?
+  data      Json?
+
+  @@index([emailId, at])
+  @@index([kind, at])
+}
+
+enum PressStage {
+  received
+  parsed
+  triaged
+  rejected
+  pitch_lead
+  queued
+  published
+}
+
+enum PressReason {
+  off_topic
+  too_salesy
+  not_a_release
+  no_news
+  duplicate
+  already_covered
+  too_thin
+  unreadable
+  no_usable_image
+  not_uk
+  embargo_problem
+  stale
+  internal
+  gmail_filter
+  other
 }
