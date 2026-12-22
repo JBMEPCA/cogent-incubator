@@ -18,7 +18,8 @@ const days = Number(args[args.indexOf("--days") + 1]) || 90;
 
 const sites = await prisma.site.findMany({ select: { id: true, slug: true } });
 const bySlug = new Map(sites.map((s) => [s.slug, s]));
-const board = await pressBoard({ days });
+// The PR tab shows the newest 500; a backfill wants every item in the window.
+const board = await pressBoard({ days, limit: 20000 });
 const mailboxes = new Map();
 const { getSiteContext } = await import("../lib/site.js");
 async function mailboxFor(slug) {
