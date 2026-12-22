@@ -3,7 +3,11 @@ import FleetNav from "@/app/components/FleetNav";
 import SubTabs, { FLEET_EDITORIAL_TABS } from "@/app/components/SubTabs";
 import Scroller from "@/app/components/Scroller";
 import PressPush from "@/app/components/PressPush";
+import { RescueForm, ReassignForm, EditPiece } from "@/app/components/PressRowTools";
 import { pressBoard, replyMode, REPLY_MODE_NOTE, OUTCOMES } from "@/lib/press-desk";
+import { STAGES, STAGE_LABEL, REASONS, REASON_LABEL, HOLD_LABEL } from "@/lib/press-codes";
+import { canRescue } from "@/lib/press-actions";
+import { prisma } from "@/lib/prisma";
 import { DEFAULT_USD_TO_GBP } from "@/lib/agents/costs";
 
 export const dynamic = "force-dynamic";
@@ -86,11 +90,23 @@ export default async function PressPage({ searchParams }) {
   const days = RANGES.includes(Number(params.get("days"))) ? Number(params.get("days")) : 30;
   const show = FILTERS.find((f) => f.key === params.get("show"))?.key || "all";
   const titleSlug = params.get("title") || null;
+  const stage = STAGE_LABEL[params.get("stage")] ? params.get("stage") : null;
+  const reason = REASON_LABEL[params.get("reason")] ? params.get("reason") : null;
+  const rescuedOnly = params.get("rescued") === "1";
 
-  const [board, mode] = await Promise.all([pressBoard({ days, titleSlug }), replyMode()]);
+  const [board, mode, rescuer, titles] = await Promise.all([
+    pressBoard({ days, titleSlug }),
+    replyMode(),
+    canRescue(),
+    prisma.site.findMany({ select: { slug: true, name: true }, orderBy: { name: "asc" } }),
+  ]);
   const { rows, totals, byTitle, lastRunAt } = board;
   const rate = DEFAULT_USD_TO_GBP;
-  const shown = rows.filter(FILTERS.find((f) => f.key === show).match);
+  const shown = rows
+    .filter(FILTERS.find((f) => f.key === show).match)
+    .filter((r) => !stage || r.stage === stage)
+    .filter((r) => !reason || r.reasonCode === reason)
+    .filter((r) => !rescuedOnly || r.rescued);
 
   return (
     <main className="fleet-wrap">
@@ -125,6 +141,7 @@ export default async function PressPage({ searchParams }) {
               <Stat label="Scheduled" value={totals.scheduled} />
               <Stat label="Held" value={totals.held} tone={totals.held ? "var(--neon-amber)" : undefined} />
               <Stat label="Not used" value={totals.rejected} />
+              <Stat label="Rescued" value={totals.rescued} />
               <Stat
                 label="Cost"
                 value={gbp(totals.spendUsd, rate)}
@@ -181,6 +198,31 @@ export default async function PressPage({ searchParams }) {
             </span>
           </div>
 
+          {/* Stage and reason, from the press log. Only the ones with rows. */}
+          <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", marginBottom: 10 }}>
+            <span className="micro" style={{ color: "var(--muted)", minWidth: 52 }}>Stage</span>
+            <Pill params={params} set={{ stage: null }}>Any</Pill>
+            {STAGES.filter((s) => totals.byStage[s.key]).map((s) => (
+              <Pill key={s.key} params={params} set={{ stage: s.key }}>
+                {s.label} <span style={{ opacity: 0.55 }}>{totals.byStage[s.key]}</span>
+              </Pill>
+            ))}
+            <Pill params={params} set={{ rescued: rescuedOnly ? null : 1 }}>
+              {rescuedOnly ? "Rescued only ✓" : "Rescued only"} <span style={{ opacity: 0.55 }}>{totals.rescued}</span>
+            </Pill>
+          </div>
+          {Object.keys(totals.byReason).length > 0 && (
+            <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", marginBottom: 14 }}>
+              <span className="micro" style={{ color: "var(--muted)", minWidth: 52 }}>Reason</span>
+              <Pill params={params} set={{ reason: null }}>Any</Pill>
+              {REASONS.filter((r) => totals.byReason[r.key]).map((r) => (
+                <Pill key={r.key} params={params} set={{ reason: r.key }}>
+                  {r.label} <span style={{ opacity: 0.55 }}>{totals.byReason[r.key]}</span>
+                </Pill>
+              ))}
+            </div>
+          )}
+
           {shown.length === 0 ? (
             <p className="micro" style={{ color: "var(--muted)", margin: 0 }}>
               Nothing here in this window.
@@ -193,7 +235,7 @@ export default async function PressPage({ searchParams }) {
                     <th style={{ padding: "6px 10px 6px 0", fontWeight: 500 }}>Received</th>
                     <th style={{ padding: "6px 10px", fontWeight: 500 }}>Title</th>
                     <th style={{ padding: "6px 10px", fontWeight: 500 }}>Release</th>
-                    <th style={{ padding: "6px 10px", fontWeight: 500 }}>Outcome</th>
+                    <th style={{ padding: "6px 10px", fontWeight: 500 }}>Stage</th>
                     <th style={{ padding: "6px 10px", fontWeight: 500 }} />
                   </tr>
                 </thead>
@@ -210,6 +252,16 @@ export default async function PressPage({ searchParams }) {
                           />
                           {r.siteName}
                         </span>
+                        {r.movedFrom && (
+                          <div className="micro" style={{ color: "var(--muted)", marginTop: 4 }}>
+                            sent to {r.movedFrom}, moved{r.movedBy ? ` by ${r.movedBy}` : ""}
+                          </div>
+                        )}
+                        {r.label && (
+                          <div className="micro" style={{ color: "var(--muted)", marginTop: 4 }}>
+                            {r.label === "industry_news" ? "Industry news" : "Press release"}
+                          </div>
+                        )}
                       </td>
                       <td style={{ padding: "10px", maxWidth: 460 }}>
                         <strong style={{ fontWeight: 600 }}>{r.subject}</strong>
@@ -233,7 +285,18 @@ export default async function PressPage({ searchParams }) {
                         )}
                       </td>
                       <td style={{ padding: "10px", whiteSpace: "nowrap" }}>
-                        <span className={`chip ${OUTCOMES[r.outcome].chip}`}>{OUTCOMES[r.outcome].label}</span>
+                        <span className={`chip ${OUTCOMES[r.outcome].chip}`}>{STAGE_LABEL[r.stage] || OUTCOMES[r.outcome].label}</span>
+                        {r.reasonCode && (
+                          <div className="micro" style={{ marginTop: 4 }}>{REASON_LABEL[r.reasonCode]}</div>
+                        )}
+                        {r.holdCode && r.stage !== "published" && (
+                          <div className="micro" style={{ color: "var(--neon-amber)", marginTop: 4 }}>{HOLD_LABEL[r.holdCode] || r.holdCode}</div>
+                        )}
+                        {r.rescued && (
+                          <div className="micro" style={{ color: "var(--neon-green)", marginTop: 4, whiteSpace: "normal", maxWidth: 220 }}>
+                            Rescued{r.rescueNote ? ` by ${r.rescueNote.by}: ${r.rescueNote.note}` : ""}
+                          </div>
+                        )}
                         {r.goLiveAt && (
                           <div className="micro" style={{ color: "var(--muted)", marginTop: 4 }}>
                             live {fmt(r.goLiveAt)}
@@ -246,6 +309,7 @@ export default async function PressPage({ searchParams }) {
                         )}
                       </td>
                       <td style={{ padding: "10px", textAlign: "right" }}>
+                        <div style={{ display: "flex", flexDirection: "column", gap: 8, alignItems: "flex-end" }}>
                         {r.pushing ? (
                           // Someone has already pressed it and the desk is
                           // writing. No button: a second click would pay to
@@ -271,9 +335,17 @@ export default async function PressPage({ searchParams }) {
                           <span className="micro" style={{ color: "var(--muted)" }}>see Pitch/ labels in Gmail</span>
                         ) : r.pitchPiece ? (
                           <span className="micro" style={{ color: "var(--muted)" }}>answer it in the Gmail thread</span>
+                        ) : r.outcome === "rejected" ? (
+                          // Overruling a "no" is a rescue: a named person and
+                          // a reason, kept on the row (lib/press-actions.js).
+                          rescuer ? (
+                            <RescueForm id={r.key} subject={r.subject} stale={r.stale} />
+                          ) : (
+                            <span className="micro" style={{ color: "var(--muted)" }}>JB or Lucas can rescue this</span>
+                          )
                         ) : (
                           <PressPush
-                            id={r.id}
+                            id={r.key}
                             subject={r.subject}
                             stale={r.stale}
                             // The unclear-embargo hold is the one a person, and
@@ -289,6 +361,11 @@ export default async function PressPage({ searchParams }) {
                             }
                           />
                         )}
+                        {r.piece && <EditPiece piece={r.piece} />}
+                        {!r.articleUrl && !r.pushing && r.outcome !== "scheduled" && (
+                          <ReassignForm id={r.key} current={r.siteSlug} titles={titles} />
+                        )}
+                        </div>
                       </td>
                     </tr>
                   ))}
@@ -298,11 +375,13 @@ export default async function PressPage({ searchParams }) {
           )}
 
           <p className="micro" style={{ color: "var(--muted)", marginTop: 14, maxWidth: 720 }}>
-            A push overrules the selection — relevance, news value, and whether another title already
-            has the story. It does not overrule the checks that every quote is the sender&rsquo;s own
-            words and every figure is in the release, so a piece can still come back held. Releases
-            the desk has never looked at are not here: they are still sitting in Gmail under
-            Topics/Press.
+            A rescue or a push overrules the selection: relevance, news value, and whether another
+            title already has the story. It does not overrule the checks on what we write, so a piece
+            can still come back held. Every email delivered to a press@ address is logged the moment
+            the desk sees it, including ones it will never read: too old, or not labelled
+            Topics/Press by the Gmail filter. Those show as rejected with that reason and can be
+            rescued like any other. Moving a release to another title runs it through that
+            title&rsquo;s desk as if it had arrived there.
           </p>
         </section>
       </div>
