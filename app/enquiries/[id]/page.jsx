@@ -9,6 +9,7 @@ import { listSites } from "@/lib/site";
 import { shortTitle } from "@/lib/black-book-labels";
 import {
   addEnquiryNote,
+  deleteEnquiry,
   dismissEnquiry,
   restoreEnquiry,
   sendEnquiryToPipeline,
@@ -133,6 +134,12 @@ export default async function EnquiryPage({ params }) {
                   label="Not an enquiry"
                 />
               )}
+              <ConfirmSubmit
+                action={deleteEnquiry.bind(null, e.id, true)}
+                question="Delete this enquiry and its log for good? It can't be undone, and the inbox check won't add it again."
+                label="Delete"
+                style={{ color: "var(--neon-red)" }}
+              />
             </div>
           </section>
 

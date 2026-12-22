@@ -5,7 +5,8 @@ import { EnquiryNewForm, AutoSelect, CheckInboxesButton } from "@/app/components
 import { prisma } from "@/lib/prisma";
 import { listSites } from "@/lib/site";
 import { shortTitle } from "@/lib/black-book-labels";
-import { setEnquiryStatus } from "@/lib/enquiry-actions";
+import { deleteEnquiry, setEnquiryStatus } from "@/lib/enquiry-actions";
+import ConfirmSubmit from "@/app/components/ConfirmSubmit";
 import {
   ASSIGNEES,
   ENQUIRY_SOURCES,
@@ -217,6 +218,7 @@ export default async function EnquiriesPage({ searchParams }) {
                 <span>Assigned to</span>
                 <span>Stage</span>
                 <span>Latest</span>
+                <span />
               </div>
               {rows.map((e) => {
                 const t = shortTitle(e.site.name);
@@ -263,6 +265,12 @@ export default async function EnquiriesPage({ searchParams }) {
                         "—"
                       )}
                     </span>
+                    <ConfirmSubmit
+                      action={deleteEnquiry.bind(null, e.id, false)}
+                      question={`Delete "${e.company || e.contactName || e.email || "this enquiry"}" for good? It can't be undone, and the inbox check won't add it again.`}
+                      label="✕"
+                      className="btn-ghost enq-delete"
+                    />
                   </div>
                 );
               })}

@@ -7165,7 +7165,7 @@ section.gc-panel {
 .enq-list { display: flex; flex-direction: column; }
 .enq-row {
   display: grid;
-  grid-template-columns: 118px 120px minmax(160px, 1.3fr) minmax(160px, 1.4fr) 130px 160px minmax(150px, 1fr);
+  grid-template-columns: 118px 120px minmax(160px, 1.3fr) minmax(160px, 1.4fr) 130px 160px minmax(150px, 1fr) 34px;
   gap: 12px;
   align-items: center;
   padding: 10px 4px;
@@ -7182,6 +7182,8 @@ section.gc-panel {
 .enq-select { width: 100%; padding: 5px 6px; font-size: 13px; }
 .enq-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
 .enq-latest { color: var(--muted); line-height: 1.4; }
+.enq-delete { padding: 4px 8px; font-size: 12px; opacity: 0.55; }
+.enq-delete:hover { opacity: 1; color: var(--neon-red); }
 .enq-detail { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
 .enq-status { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 14px; }
 .enq-summary { margin: 16px 0 0; padding: 12px 14px; border-left: 3px solid rgba(91, 141, 239, 0.5); background: rgba(255, 255, 255, 0.03); font-size: 14px; }
