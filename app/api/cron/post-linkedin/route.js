@@ -16,7 +16,10 @@ import { bridgeFor, bridgeReady, sendToBridge } from "@/lib/social-bridge";
 import { socialPictureFor } from "@/lib/social-overlay";
 
 export const dynamic = "force-dynamic";
-export const maxDuration = 60;
+// 60 was too short once each post also reads the company's own website for
+// its LinkedIn link: the 09:05 run on 22 Dec 2026 timed out after twelve of
+// fifteen titles. The titles run one after another, so this grows with the fleet.
+export const maxDuration = 300;
 
 // Publishes due posts, one per title per run - enough against an hourly cron,
 // and a bad token cannot burn the whole queue in one go. Since 25 Aug 2026
