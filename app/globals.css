@@ -7160,3 +7160,43 @@ section.gc-panel {
   .np-list { display: block; }
   .np-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------------------------------------------------------- Enquiries (/enquiries) */
+.enq-list { display: flex; flex-direction: column; }
+.enq-row {
+  display: grid;
+  grid-template-columns: 118px 120px minmax(160px, 1.3fr) minmax(160px, 1.4fr) 130px 160px minmax(150px, 1fr);
+  gap: 12px;
+  align-items: center;
+  padding: 10px 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 14px;
+}
+.enq-head { color: var(--muted); border-top: 0; padding-top: 0; }
+.enq-when { color: var(--muted); }
+.enq-who, .enq-about { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.enq-who .micro, .enq-about .micro { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.enq-name { color: var(--text); font-weight: 600; text-decoration: none; }
+.enq-name:hover { color: var(--neon-cyan); }
+.enq-controls { display: flex; align-items: center; gap: 6px; margin: 0; }
+.enq-select { width: 100%; padding: 5px 6px; font-size: 13px; }
+.enq-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.enq-latest { color: var(--muted); line-height: 1.4; }
+.enq-detail { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
+.enq-status { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 14px; }
+.enq-summary { margin: 16px 0 0; padding: 12px 14px; border-left: 3px solid rgba(91, 141, 239, 0.5); background: rgba(255, 255, 255, 0.03); font-size: 14px; }
+.enq-summary p { margin: 6px 0 0; color: var(--muted); }
+.enq-note-form { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; margin-bottom: 18px; }
+.enq-note-form textarea { width: 100%; }
+.enq-log { list-style: none; margin: 0; padding: 0; }
+.enq-log-item { display: grid; grid-template-columns: 24px 1fr; gap: 8px; padding: 10px 0; border-top: 1px solid rgba(255, 255, 255, 0.06); font-size: 14px; }
+.enq-log-icon { color: var(--muted); text-align: center; }
+.enq-log-note .enq-log-icon { color: var(--neon-cyan); }
+.enq-log-lead .enq-log-icon { color: var(--neon-green); }
+.enq-edit { display: flex; flex-direction: column; gap: 12px; }
+@media (max-width: 1000px) {
+  .enq-detail { grid-template-columns: 1fr; }
+  .enq-head { display: none; }
+  .enq-row { grid-template-columns: 1fr 1fr; }
+  .enq-who, .enq-about, .enq-latest { grid-column: 1 / -1; }
+}

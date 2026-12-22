@@ -65,6 +65,10 @@ const STEPS = [
   // the story when they reply (lib/headshots.js). Hourly, like interviews, and
   // for the same reason: it is waiting on a human's inbox.
   "/api/cron/headshots",
+  // Advertising enquiries from every title's inbox into /enquiries, unassigned
+  // at "new" (lib/enquiry-capture.js). Hourly, because someone asking to buy
+  // should be picked up the same morning. One Gmail search per title.
+  "/api/cron/enquiries",
   // Trending Topics: Google's "Trending now" feed per market and Search
   // Console spikes, matched to the title that should cover them. Also on the
   // half-past trigger, because a spike is worth catching within the hour.
